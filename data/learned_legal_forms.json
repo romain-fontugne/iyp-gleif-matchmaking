@@ -668,6 +668,10 @@
  "B8CE": [
   "sa"
  ],
+ "B8KO": [
+  "llp",
+  "lp"
+ ],
  "B8XC": [
   "llc"
  ],
@@ -1083,8 +1087,7 @@
   "l p"
  ],
  "G6VI": [
-  "lp",
-  "l p"
+  "lp"
  ],
  "G7H0": [
   "limited",
@@ -1421,9 +1424,7 @@
   "ltd"
  ],
  "LZIC": [
-  "ilp",
-  "l p",
-  "i l p"
+  "ilp"
  ],
  "LZZD": [
   "p a",
@@ -2142,7 +2143,8 @@
   "ve ticaret anonim sirketi"
  ],
  "W86L": [
-  "limited"
+  "limited",
+  "ltd"
  ],
  "WBKH": [
   "limited"
