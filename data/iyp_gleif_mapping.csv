@@ -115,7 +115,7 @@ Electronic Arts Inc.,549300O7A67PUEYKDL45,ELECTRONIC ARTS INC.,US,"209 Redwood S
 Equinix (EMEA) Acquisition Enterprises B.V.,549300PYU1L7U0OHTS42,Equinix (EMEA) Acquisition Enterprises B.V.,NL;US,,ACTIVE,BRANCH,LAPSED,legal_exact,1.0,equinix acquisition enterprises b v,,NL,,ORG-TP3-RIPE,,8
 Ericsson Inc.,5493006V1WJAQ5DU6C50,Ericsson Inc.,US,"6300 Legacy Drive, 75024 Plano, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,ericsson inc,,US,,ERICSS-5-ARIN,,8
 IBKR Financial Services AG,549300KKMY8XC2HPZ142,IBKR Financial Services AG,CH,"Gubelstrasse 28, 6300 Zug, CH",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,ibkr financial services ag,,CH,,ORG-IFSA12-RIPE;ORG-IFSA9-RIPE;ORG-THA19-RIPE,,8
-ICANN,2549008HATEG8EESS568,Internet Corporation for Assigned Names and Numbers,US,"12025 WATERFRONT DRIVE, 90094 LOS ANGELES, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,internet corporation for assigned names and numbers,alt_name,US,1228,ICANN-ARIN,https://www.icann.org,8
+ICANN,2549008HATEG8EESS568,Internet Corporation for Assigned Names and Numbers,US,"12025 WATERFRONT DRIVE, 90094 LOS ANGELES, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,internet corporation for assigned names and numbers,alt_name,US,1228,ICANN-ARIN,https://www.icann.org,8
 ING Bank N.V.,3TK20IVIUJ8J3ZU0QE75,ING BANK N.V.,NL,"BIJLMERDREEF 106, 1102 CT AMSTERDAM, NL",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,ing bank n v,general_entity,NL,19340,ORG-IBN4-RIPE,,8
 IQVIA Holdings Inc,549300W3R20NM4KQPH86,IQVIA HOLDINGS INC.,US,"2400 Ellis Road, 27703 Durham, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,iqvia holdings inc,,US,,IH-165-ARIN,,8
 Intesa Sanpaolo S.p.A.,724500ZM62VN7JH6K383,Intesa Sanpaolo S.p.A.,IT;NL,"PIAZZA SAN CARLO, 156, 10121 TORINO, IT",ACTIVE,BRANCH,ISSUED,legal_exact,1.0,intesa sanpaolo s p a,,IT,,ORG-BFS1-RIPE,,8
@@ -162,13 +162,13 @@ Morgan Stanley Management Service (Singapore) Pte. Ltd,549300UBHPD8WZIKWT14,MORG
 NTT GLOBAL NETWORKS PRIVATE LIMITED,2549000HGWYWSZNKGJ74,NTT GLOBAL NETWORKS PRIVATE LIMITED,IN,,ACTIVE,GENERAL,ISSUED,legal_exact,1.0,ntt global networks private limited,,IN,,ORG-VIPL3-AP-APNIC,,7
 National University of Singapore,549300UOO4Z667405T51,NATIONAL UNIVERSITY OF SINGAPORE,SG,"21 LOWER KENT RIDGE ROAD, 119077 SINGAPORE, SG",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,national university of singapore,,SG,1279,ORG-NUOS1-AP-APNIC,,7
 Nexthop AS,6367007WAVHOT0SMV534,NEXTHOP AS,NO,"Drammensveien 288, 0283 Oslo, NO",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,nexthop as,,NO,11367,ORG-NA502-RIPE,https://nexthop.no/,7
-"PHOENIX NAP, LLC.",549300AC0LNX8QT0G149,"PHOENIX NAP, LLC",US,"3402 East University Drive, 85034 Phoenix, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,phoenix nap llc,,US,,ORG-PNL7-RIPE,,7
+"PHOENIX NAP, LLC.",549300AC0LNX8QT0G149,"PHOENIX NAP, LLC",US,"3402 East University Drive, 85034 Phoenix, US",ACTIVE,GENERAL,PENDING_TRANSFER,legal_exact,1.0,phoenix nap llc,,US,,ORG-PNL7-RIPE,,7
 RTX Corporation,I07WOS4YJ0N7YRFE7309,RTX CORPORATION,US,"CORPORATION TRUST CENTER 1209 ORANGE ST, 19801 WILMINGTON, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,rtx corporation,,US,,RTX-ARIN,,7
 Reseaux IP Europeens Network Coordination Centre (RIPE NCC),724500OL0JBWVCO24Z34,Réseaux IP Européens Network Coordination Centre (RIPE NCC),NL,"Stationsplein 11, 1012AB Amsterdam, NL",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,reseaux ip europeens network coordination centre,,NL,,ORG-BB2-RIPE;ORG-RIEN1-RIPE,,7
 SRI International,5493001DDDHUP6EPSO87,SRI International,US,"333 Ravenswood Avenue, 94025 Menlo Park, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,sri international,,US,18800,SI-342-ARIN;SRIINT-11-ARIN;SRIINT-Z-ARIN,,7
 "Salesforce, Inc.",RCGZFPDMRW58VJ54VR07,"SALESFORCE, INC.",US,,ACTIVE,GENERAL,ISSUED,legal_exact,1.0,salesforce inc,,US,,SALES-44-ARIN;SALESF-3-ARIN,,7
 Sangoma US Inc.,2549000OCYGWTT1ML645,Sangoma US Inc.,CA;US,"100 Renfrew Drive, L3R 9R6 Markham, CA",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,sangoma us inc,,US,34871,SU-646-ARIN,,7
-Slovanet a.s.,097900CAKA0000122292,"Slovanet, a. s.",SK,"Galvaniho 19, 82104 Bratislava - mestská časť Ružinov, SK",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,slovanet a s,,SK,,ORG-SA61-RIPE,,7
+Slovanet a.s.,097900CAKA0000122292,"Slovanet, a. s.",SK,"Galvaniho 19, 821 04 Bratislava - mestská časť Ružinov, SK",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,slovanet a s,,SK,,ORG-SA61-RIPE,,7
 Telia Cygate Oy,213800V9Z8S741PAKZ66,TELIA CYGATE OY,FI,"PASILAN ASEMA-AUKIO 1, 00520 HELSINKI, FI",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,telia cygate oy,,FI,,ORG-CO72-RIPE;ORG-NNO1-RIPE,,7
 Tucows.com Co.,98450057A68DCBDFD702,TUCOWS.COM CO.,CA,"600-1741 LOWER WATER STREET, B3J 0J2 HALIFAX, CA",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,tucows com co,active_only,CA,,TUCOW-ARIN,,7
 Unisys Corporation,549300T21W22FIJJOW08,UNISYS CORPORATION,US,"801 Lakeview Drive, 19422 Blue Bell, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,unisys corporation,,US,29799,UNISYS-13-ARIN;UNISYS-2-ARIN;UNISYS-4-ARIN,,7
@@ -500,6 +500,7 @@ Bristol-Myers Squibb Company,HLYYNH7UQUORYSJQCN42,BRISTOL-MYERS SQUIBB COMPANY,U
 BusinessCom CZ spol. s r.o.,549300HX0DBZHZ1IQV32,BusinessCom CZ spol. s r.o.,CZ,"Blanicka 3, 120 00 Praha, CZ",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,businesscom cz spol s r o,,CZ,,ORG-BCSS2-RIPE,,3
 CANCOM Austria AG,5299008ARRNJFPBNTM78,CANCOM Austria AG,AT,"Wienerbergstraße 53, 1120 Wien, AT",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,cancom austria ag,,AT,,ORG-KBA27-RIPE,,3
 "CAPGEMINI AMERICA, INC.",549300VFJP26RLHQFV30,"CAPGEMINI AMERICA, INC.",US,"830 Bear Tavern Road, 08628 Ewing, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,capgemini america inc,,US,,CAPGE-1-ARIN,,3
+CCBill EU Limited,984500E0CC85D8037F57,"CCBILL EU, LIMITED",MT,,ACTIVE,GENERAL,ISSUED,legal_exact,1.0,ccbill eu limited,,MT,,ORG-CEL15-RIPE,,3
 CINECA CONSORZIO INTERUNIVERSITARIO,8156009C21866F119720,CINECA CONSORZIO INTERUNIVERSITARIO,IT,"VIA MAGNANELLI, 6/3, 40033 CASALECCHIO DI RENO, IT",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,cineca consorzio interuniversitario,,IT,,ORG-CCI2-RIPE,,3
 CONET Deutschland GmbH,39120069DUSTJZQUZN44,conet Deutschland GmbH,DE,"Bundeskanzlerplatz 2, 53113 Bonn, DE",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,conet deutschland gmbh,,DE,,ORG-BG39-RIPE,,3
 "CQG, Inc.",549300B97B5S863SGM35,"CQG, Inc.",US,"1999 Broadway, 80202 Denver, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,cqg inc,,US,,CQGINC-2-ARIN,,3
@@ -542,7 +543,7 @@ Deltatre S.p.A.,8156002D9911B010B463,DELTATRE S.P.A.,IT,"VIA FRANCESCO MILLIO, 4
 Deluxe Corporation,KWGNKB8TX9LE5TV29231,DELUXE CORPORATION,US,"801 MARQUETTE AVE, 55402 MINNEAPOLIS, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,deluxe corporation,,US,,DELUXE-1-ARIN;DELUXE-4-ARIN,,3
 Depository Trust & Clearing Corporation,MLDY5N6PZ58ZE60QU102,THE DEPOSITORY TRUST & CLEARING CORPORATION,US,"570 WASHINGTON BOULEVARD, 07310 JERSEY CITY, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,depository trust and clearing corporation,,US,40968,DTCC-4-ARIN,,3
 Dishnet Wireless Limited,335800YV9MRLXVTOW710,DISHNET WIRELESS LIMITED,IN,"OPUS CENTRE, 47, CENTRAL ROAD OPPOSITE TUNGA PARADISE MIDC ANDHERI EAST, 400093 MUMBAI, IN",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,dishnet wireless limited,,IN,5064,@family-72677,,3
-"Docusign, Inc",549300Q7PVDWRZ39JG09,"DOCUSIGN, INC.",US,"221 Main Street, 94105 San Francisco, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,docusign inc,,US,15629,DOCUS-6-ARIN,https://www.docusign.com,3
+"Docusign, Inc",549300Q7PVDWRZ39JG09,"DOCUSIGN, INC.",US,"221 Main Street, 94105 San Francisco, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,docusign inc,,US,15629,DOCUS-6-ARIN,https://www.docusign.com,3
 "Dow Jones & Company, Inc.",254900QLZNJXF34M4061,"Dow Jones & Company, Inc.",US,"1211 Avenue of the Americas, 10036 New York, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,dow jones and company inc,,GB;US,15738,DJC-13-ARIN;ORG-DJCI1-RIPE,,3
 Duke Energy Corporation,I1BZKREC126H0VB1BL91,DUKE ENERGY CORPORATION,US,"526 South Church Street, 28202 Charlotte, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,duke energy corporation,,US,,DEC-43-ARIN,,3
 E.ON Digital Technology GmbH,529900N3QGMZSLDT9N12,E.ON Digital Technology GmbH,DE,"Ricklinger Stadtweg 123, 30459 Hannover, DE",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,e on digital technology gmbh,,DE,,ORG-ELG1-RIPE,,3
@@ -813,6 +814,7 @@ American National Bank,VEQ70DCTAI4TBBHPYI39,American National Bank,US,"8990 West
 "American Traffic Solutions, Inc",549300GS79K34IXJKN64,"American Traffic Solutions, Inc.",US,"1330 West Southern Avenue, 85282 Tempe, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,american traffic solutions inc,,US,,ATS-427-ARIN,,2
 "Andelyn Biosciences, Inc.",25490043QH36A17PPK96,"Andelyn Biosciences, Inc.",US,"575 Children's Crossroad, 43215 Columbus, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,andelyn biosciences inc,,US,,AB-1675-ARIN,,2
 Andritz AG,549300VZKC61IR5U8G96,Andritz AG,AT,"Stattegger Str. 18, 8045 Graz, AT",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,andritz ag,,AT,21755,ORG-AA1338-RIPE,https://www.andritz.com,2
+"Apex Systems, LLC",9845005Q2D68752C4942,"Apex Systems, LLC",US,"4400 COX RD STE 200,, 23060 GLEN ALLEN, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,apex systems llc,,US,,APEXS-6-ARIN,,2
 Aphelion Consulting AB,213800OO3YN5IK9G3Q95,APHELION CONSULTING AB,SE,"KUNGSGATAN 2, 111 43 STOCKHOLM, SE",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,aphelion consulting ab,,SE,,ORG-AA1200-RIPE;ORG-ACA46-RIPE,,2
 "AppFolio, Inc.",529900OOUUGT6JFC0S15,"APPFOLIO, INC.",US,"50 Castilian Dr., 93117 Santa Barbara, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,appfolio inc,,US,,APPFO-2-ARIN,,2
 "Appfolio, Inc.",529900OOUUGT6JFC0S15,"APPFOLIO, INC.",US,"50 Castilian Dr., 93117 Santa Barbara, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,appfolio inc,,US,,APPFO-13-ARIN,,2
@@ -1024,7 +1026,7 @@ Fujitsu Finland Oy,213800QV3T8Y7BBXSW58,Fujitsu Finland Oy,FI,"Valimotie 16, 003
 GASCADE Gastransport GmbH,391200HSJBK7SY0YBW02,GASCADE Gastransport GmbH,DE,"Kölnische Straße 108-112, 34119 Kassel, DE",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,gascade gastransport gmbh,,DE,,ORG-GGG8-RIPE,,2
 GE Precision HealthCare LLC,549300N209ZOX3DQWV46,GE PRECISION HEALTHCARE LLC,US,"3000 NORTH GRANDVIEW BOULEVARD, 53188-1615 WAUKESHA, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,ge precision healthcare llc,,US,,GPHL-4-ARIN,,2
 "GEMINI PAYMENTS UK, LTD",2138006MHNIPTX474J89,"GEMINI PAYMENTS UK, LTD",GB,"27 Old Gloucester Street, WC1N 3AX London, GB",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,gemini payments uk ltd,,GB,,ORG-GEL9-RIPE,,2
-GENERALI zavarovalnica d.d.,485100008LBCPGNX2W91,GENERALI zavarovalnica d.d.,SI,"Kržičeva ulica 003, 1000 Ljubljana, SI",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,generali zavarovalnica d d,,SI,,ORG-GZD1-RIPE,,2
+GENERALI zavarovalnica d.d.,485100008LBCPGNX2W91,GENERALI zavarovalnica d.d.,SI,"Vilharjeva cesta 28, 1000 Ljubljana, SI",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,generali zavarovalnica d d,,SI,,ORG-GZD1-RIPE,,2
 GENUINE PARTS COMPANY,549300D46DQVEU651W04,GENUINE PARTS COMPANY,US,"2999 Wildwood Parkway, 30339 Atlanta, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,genuine parts company,,US,,GP-101-ARIN,,2
 GLASFASER RUHR GmbH & Co. KG,5299006PYT055HCCVL69,GLASFASER RUHR GmbH & Co.KG,DE,"Katharinastraße 1, 44793 Bochum, DE",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,glasfaser ruhr gmbh and co kg,,DE,,ORG-GBGC3-RIPE,,2
 GLOBALFOUNDRIES SINGAPORE PTE. LTD.,549300L7JMR7F5ZHP594,GLOBALFOUNDRIES SINGAPORE PTE. LTD.,SG,"60 WOODLANDS IND PARK D STREET 2, 738406 SINGAPORE, SG",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,globalfoundries singapore pte ltd,active_only,SG,,ORG-GFPL1-AP-APNIC,,2
@@ -1961,7 +1963,7 @@ Akuna Capital Australia Pty Ltd,549300DCHE5LHF8OZF79,AKUNA CAPITAL AUSTRALIA PTY
 Al Ahli Bank of Kuwait Egypt S.A.E,254900KZ1HSLCH4F2E74,Al Ahli Bank of Kuwait - Egypt S.A.E.,EG,,ACTIVE,GENERAL,ISSUED,legal_exact,1.0,al ahli bank of kuwait egypt s a e,,EG,,ORG-AABO1-AFRINIC,,1
 Alanata a. s.,097900CAKA0000249362,Alanata a. s.,SK,"Krasovského 14, 85101 Bratislava - mestská časť Petržalka, SK",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,alanata a s,,SK,,ORG-AAS32-RIPE,,1
 Alands Penningautomatforening,743700INEBV4SS50MB65,Ålands Penningautomatförening,FI,"LÖVDALSVÄGEN 8, FI-22150 JOMALA, FI",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,alands penningautomatforening,,FI,,ORG-AP85-RIPE,,1
-Alands Telekommunikation Ab,743700Y6981FOEA1YM49,Ålands Telekommunikation Ab,FI,"Storagatan 6, FI-22100 MARIEHAMN, FI",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,alands telekommunikation ab,,FI,,ORG-AM1-RIPE,,1
+Alands Telekommunikation Ab,743700Y6981FOEA1YM49,Ålands Telekommunikation Ab,FI,"Sparvägen 1, FI-22150 JOMALA, FI",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,alands telekommunikation ab,,FI,,ORG-AM1-RIPE,,1
 Alaska Permanent Fund,DFKMC7AUPF2H39L1JO20,Alaska Permanent Fund,US,"801 W 10th Street, 99801 Juneau, US",ACTIVE,FUND,ISSUED,legal_exact,1.0,alaska permanent fund,,US,,APF-6-ARIN,,1
 Alaska Railroad Corporation,549300SM5ZU2HV31E004,Alaska Railroad Corporation,US,"327 West Ship Creek Avenue, 99501 Anchorage, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,alaska railroad corporation,,US,,ARC-6-ARIN,,1
 Alavuden Kaupunki,743700X3N2XNLW8T1521,Alavuden kaupunki,FI,"KUULANTIE 6, FI-63300 ALAVUS, FI",ACTIVE,RESIDENT_GOVERNMENT_ENTITY,ISSUED,legal_exact,1.0,alavuden kaupunki,,FI,,ORG-AK82-RIPE,,1
@@ -2047,7 +2049,7 @@ American Association for the Advancement of Science (AAAS),5493002E7QEKH0DORG87,
 American Bankers Association,9845009C3C7A1F3F6946,American Bankers Association,US,"1333 New Hampshire Avenue NW, Suite 700, 20036 WASHINGTON, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,american bankers association,,US,,ABA-ARIN,,1
 American Bureau of Shipping,549300IZD34FIG7DKF25,AMERICAN BUREAU OF SHIPPING,US,"80 STATE STREET, 12207 ALBANY, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,american bureau of shipping,general_entity,US,,ABS-8-ARIN,,1
 "American Campus Communities, Inc",529900MR3ZXRO3W6UX26,"AMERICAN CAMPUS COMMUNITIES, INC.",US,"12700 Hill Country Boulevard, Suite T-200, 78738 Austin, US",INACTIVE,GENERAL,RETIRED,legal_exact,1.0,american campus communities inc,,US,,ACC-345-ARIN,,1
-American Chemical Society,8FL3W96L346X3ZZXY355,AMERICAN CHEMICAL SOCIETY,US,"1155 16th Street NW, 20036 Washington, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,american chemical society,,US,,ACS-ARIN,,1
+American Chemical Society,8FL3W96L346X3ZZXY355,AMERICAN CHEMICAL SOCIETY,US,"1155 16TH STREET NW, 20036 WASHINGTON, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,american chemical society,,US,,ACS-ARIN,,1
 American Dental Association,254900U37UFRGPLN8282,American Dental Association,US,"211 E Chicago Ave, 60611 Chicago, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,american dental association,,US,,ADA-4-ARIN,,1
 American Equity Investment Life Insurance Company,85LNZLR1WR9SYRVFCH09,American Equity Investment Life Insurance Company,US,"1201 Louisiana St Suite 2900, 77022 Houston, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,american equity investment life insurance company,,US,,AEILI-ARIN,,1
 "American Express Travel Related Services Company, Inc",SV60HQBVB2DXO09D8H53,"AMERICAN EXPRESS TRAVEL RELATED SERVICES COMPANY, INC.",US,"200 Vesey Street, 10285 New York, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,american express travel related services company inc,,US,,ORG-AETR1-RIPE,,1
@@ -2089,6 +2091,7 @@ Andreas Stihl AG & Co. KG,529900GM211U62AM8Q82,Andreas Stihl AG & Co. KG,DE,"Bad
 "Andrews Distributing Company of North Texas, LLC",549300SGMNL1GGMY5B70,"ANDREWS DISTRIBUTING COMPANY OF NORTH TEXAS, LLC",US,"2707 N STEMMONS FWY, 75207 DALLAS, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,andrews distributing company of north texas llc,,US,,ADNTL-ARIN,,1
 Andrews Federal Credit Union,549300D2OYT7VTDY6Z20,ANDREWS FEDERAL CREDIT UNION,US,"5711 Allentown Rd, 20746 Suitland, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,andrews federal credit union,,US,,AFCU-16-ARIN,,1
 Andrews University,549300444XC5XPBWEX73,ANDREWS UNIVERSITY,US,,ACTIVE,GENERAL,LAPSED,legal_exact,1.0,andrews university,,US,,ANDREW-10-ARIN,,1
+Andrii Co.,254900XKT62X0NZ5SI48,Andrii Co.,US,"11826 NE 167TH ST, 98011-5456 BOTHELL, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,andrii co,,US,44777,ANDRI-4-ARIN,https://andrii.co/,1
 "Anduril Industries, Inc.",254900CIXLZUXXNYQW57,"ANDURIL INDUSTRIES, INC.",US,"1400 ANDURIL, 92626 COSTA MESA, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,anduril industries inc,,US,39496,AI-2359-ARIN,http://www.anduril.com,1
 Aneo AS,984500A066D7EE1AB485,ANEO AS,NO,"Klæbuveien 118, 7031 TRONDHEIM, NO",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,aneo as,,NO,,ORG-AA3446-RIPE,,1
 Ang India Limited,984500F1J7F8F5ABF864,ANG INDIA LIMITED,IN,"Plot No. 04, Sector 90, 201305 Noida, IN",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,ang india limited,,IN,,@aut-139520-APNIC,,1
@@ -2190,7 +2193,7 @@ Aspect Enterprise Solutions Limited,213800ELEA8J84JBET19,ASPECT ENTERPRISE SOLUT
 Aspect LLC,254900EELSVH6TRFUN64,ASPECT LLC,RU,,ACTIVE,GENERAL,LAPSED,legal_exact,1.0,aspect llc,,RU,,ORG-AL770-RIPE,,1
 Aspectra AG,89450072O2K1WHBFQP32,Aspectra AG,CH,"Weberstr. 4, 8004 Zürich, CH",INACTIVE,GENERAL,RETIRED,legal_exact,1.0,aspectra ag,,CH,16657,,https://www.aspectra.ch,1
 Assistance Publique Hopitaux De Paris,9695007T2M60BV5YWT79,ASSISTANCE PUBLIQUE HOPITAUX DE PARIS,FR,"55 BOULEVARD DIDEROT, 75012 PARIS, FR",ACTIVE,RESIDENT_GOVERNMENT_ENTITY,ISSUED,legal_exact,1.0,assistance publique hopitaux de paris,,FR,42141,ORG-APDP1-RIPE,,1
-Associacao DNS.PT,894500D8E19L5OHLYP36,Associação DNS.PT,PT,"Rua Eça de Queiroz, 29, 1050-095 Lisboa, PT",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,associacao dns pt,,PT,,ORG-AD40-RIPE,,1
+Associacao DNS.PT,894500D8E19L5OHLYP36,Associação DNS.PT,PT,"Rua Eça de Queiroz, 29, 1050-095 Lisboa, PT",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,associacao dns pt,,PT,,ORG-AD40-RIPE,,1
 Associated Banc-Corp,549300N3CIN473IW5094,ASSOCIATED BANC-CORP,US,"433 MAIN STREET, 54301 GREEN BAY, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,associated banc corp,,US,,AB-1568-ARIN,,1
 "Associated Electric Cooperative, Inc.",HKLBLS6XDIGPD8SZXB37,"ASSOCIATED ELECTRIC COOPERATIVE, INC.",US,"2814 South Golden, 65807 Springfield, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,associated electric cooperative inc,,US,,AEC-3-ARIN,,1
 Association de Protection Sociale du Batiment et des Travaux Publics Pro BTP,969500G34KM477CLN720,ASSOCIATION DE PROTECTION SOCIALE DU BATIMENT ET DES TRAVAUX PUBLICS PRO BTP,FR,"7 RUE DU REGARD, 75006 PARIS, FR",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,association de protection sociale du batiment et des travaux publics pro btp,,FR,,ORG-ADMP1-RIPE,,1
@@ -2223,7 +2226,7 @@ Augustana College,25490070NX16II4RT152,Augustana College,US,"639 38th Street, 61
 Auktion & Markt AG,391200YRZ449XTYFYN82,Auktion & Markt AG,DE,"Klarenthaler Straße 83, 65197 Wiesbaden, DE",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,auktion and markt ag,,DE,,ORG-AM5-RIPE,,1
 "Aurelius Capital Management, LP",7OVD0ZWELJO0QHB1JU64,"AURELIUS CAPITAL MANAGEMENT, LP",US,"850 NEW BURTON ROAD, 19904 DOVER, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,aurelius capital management lp,,US,,ACML-12-ARIN,,1
 Auria Solutions USA Inc.,549300YTJC4EWN7SNN59,Auria Solutions USA Inc.,US,"26999 Central Park Boulevard, 48076 Southfield, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,auria solutions usa inc,,US,,ASU-91-ARIN,,1
-Auriganet Digital Technologies Private Limited,894500P4QQVF3WHSAF21,AURIGANET DIGITAL TECHNOLOGIES PRIVATE LIMITED,IN,"303, THAKKAR HEIGHT VILLAGE ROAD, 400079 Mumbai, IN",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,auriganet digital technologies private limited,,IN,33846,@aut-150027-APNIC,,1
+Auriganet Digital Technologies Private Limited,894500P4QQVF3WHSAF21,AURIGANET DIGITAL TECHNOLOGIES PRIVATE LIMITED,IN,"303, THAKKAR HEIGHT VILLAGE ROAD, 400079 Mumbai, IN",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,auriganet digital technologies private limited,,IN,33846,@aut-150027-APNIC,,1
 "Aurora Health Care, Inc.",549300MFWSIZ4HA1RI08,"Aurora Health Care, Inc.",US,"750 West Virginia Street, 53204 Milwaukee, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,aurora health care inc,,US,,AHC-ARIN,,1
 Aurora University,5493006SXYXRPTRIRM05,AURORA UNIVERSITY,US,"347 S GLADSTONE AVE, 60506 AURORA, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,aurora university,,US,,AURORA-8-ARIN,,1
 Aurubis AG,5299005SHIN9ZK7GW242,Aurubis AG,DE,"Hovestraße 50, 20539 Hamburg, DE",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,aurubis ag,,DE,,ORG-AA574-RIPE,,1
@@ -2584,7 +2587,6 @@ Bitarray GmbH,254900GWQOVLZRDH6V32,Bitarray GmbH,DE,"Waldhofer Strasse 102, 6912
 Bittnet Systems SA,315700VUUQHM9VEDRO36,BITTNET SYSTEMS SA,RO,,ACTIVE,GENERAL,ISSUED,legal_exact,1.0,bittnet systems sa,,RO,,ORG-BSS35-RIPE,,1
 Bjare Kraft ekonomisk forening,5493008N5PICWP27L520,Bjäre Kraft Ekonomisk förening,SE,"BOX 1054, 269 21 Båstad, SE",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,bjare kraft ekonomisk forening,,SE,,ORG-BKA1-RIPE,,1
 "Black Edge Capital, LLC",549300XVZ7EID5JCSY48,"BLACK EDGE CAPITAL, LLC",US,"811 W. FULTON MARKET STE 400, 60607 CHICAGO, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,black edge capital llc,,US,,BCL-444-ARIN,,1
-Black Hills Corporation,3MGELCRSTNSAMJ962671,BLACK HILLS CORPORATION,US,"7001 Mt. Rushmore Road, 57702 Rapid City, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,black hills corporation,,US,,BLACK-90-ARIN,,1
 Black Hills Federal Credit Union,549300M2Z8GR3VL0QQ74,BLACK HILLS FEDERAL CREDIT UNION,US,"PO Box 1420, 57709 Rapid City, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,black hills federal credit union,,US,,BHFCU-3-ARIN,,1
 BlackBerry Corporation,254900BX3SLUL600NB75,BLACKBERRY CORPORATION,CA;US,"2200 University Avenue, East, N2K 0A7 Waterloo, CA",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,blackberry corporation,,US,,RESEA-15-ARIN,,1
 BlackBerry Singapore Pte. Limited,254900NYRAP9J0U3HA63,BLACKBERRY SINGAPORE PTE. LIMITED,CA;SG,"2200 University Avenue, East, N2K 0A7 Waterloo, CA",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,blackberry singapore pte limited,,SG,,ORG-BSPL3-AP-APNIC,,1
@@ -2815,7 +2817,6 @@ COMMUNE DE GRENOBLE,9695001CEKUBNKE59127,COMMUNE DE GRENOBLE,FR,"11 BOULEVARD JE
 COMMUNE DE LA VALETTE DU VAR,969500NOGJBJBDYOJP10,COMMUNE DE LA VALETTE DU VAR,FR,,ACTIVE,RESIDENT_GOVERNMENT_ENTITY,LAPSED,legal_exact,1.0,commune de la valette du var,,FR,,ORG-CDLV1-RIPE,,1
 COMP-SHOP s.r.o.,097900CAKA0000118606,"COMP-SHOP, s.r.o.",SK,"Sidónie Sakalovej 150, 01401 Bytča, SK",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,comp shop s r o,,SK,,ORG-COMP4-RIPE,,1
 COMPANIA DE INFORMATICA APLICATA SA,391200045RWWZEI84106,COMPANIA DE INFORMATICA APLICATA SA,RO,"Republicii 107, 400489 CLUJ-NAPOCA, RO",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,compania de informatica aplicata sa,,RO,,ORG-CDIA1-RIPE,,1
-COMPANY3 METHOD INDIA PRIVATE LIMITED,254900IE4Y7PYH0E7K06,COMPANY3 METHOD INDIA PRIVATE LIMITED,IN,"7th Floor, Wing 2, Cluster D, EON IT, 411014 Pune, IN",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,company3 method india private limited,,IN,,@aut-136351-APNIC,,1
 COMPUTACENTER UNITED STATES INC.,213800C44WHULEBB5S83,COMPUTACENTER UNITED STATES INC.,US,,ACTIVE,GENERAL,ISSUED,legal_exact,1.0,computacenter united states inc,,US,,COMPU-353-ARIN,,1
 COMSPACE GmbH & Co KG,391200U1TPU1OOWJPZ27,comspace GmbH & Co. KG,DE,"Elsa-Brändström-Str. 2-4, 33602 Bielefeld, DE",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,comspace gmbh and co kg,,DE,,ORG-CGCK1-RIPE,,1
 COMUNE DI BRESCIA,81560004292B9ED73865,COMUNE DI BRESCIA,IT,"PIAZZA LOGGIA, 1, 25121 BRESCIA, IT",ACTIVE,RESIDENT_GOVERNMENT_ENTITY,ISSUED,legal_exact,1.0,comune di brescia,,IT,,ORG-CDB1-RIPE,,1
@@ -2930,7 +2931,7 @@ Careerum OU,984500DC85CA63FA5786,Careerum OÜ,EE,"Vesivärava tn 50-201, 10152 T
 "Carey International, Inc.",254900O31NKX16YR4J34,"Carey International, Inc.",US,"7445 New Technology Way, 21703 Frederick, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,carey international inc,,US,,CI-558-ARIN,,1
 Cargill Incorporated,QXZYQNMR4JZ5RIRN4T31,"CARGILL, INCORPORATED",US,,ACTIVE,GENERAL,ISSUED,legal_exact,1.0,cargill incorporated,,US,,CARGIL-9-ARIN,,1
 Caribbean Development Bank,549300TSCH0ZTLR5W421,CARIBBEAN DEVELOPMENT BANK,BB,"PO BOX 408, BB11000 BRIDGETOWN, BB",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,caribbean development bank,,BB,,CDB-11-ARIN,,1
-Carillon Information Security Inc.,894500LCBMD7IE4QK789,Carillon Information Security Inc.,CA,"356 Joseph Carrier, J7V 5V5 Vaudreuil Dorion, CA",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,carillon information security inc,,CA,,CIS-431-ARIN,,1
+Carillon Information Security Inc.,894500LCBMD7IE4QK789,Carillon Information Security Inc.,CA,"356 Joseph Carrier, J7V 5V5 Vaudreuil Dorion, CA",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,carillon information security inc,,CA,,CIS-431-ARIN,,1
 Carizma Invest OU,254900ZB273IML8B3T23,Carizma Invest OÜ,EE,"Jõe tn 4c, 10151 Tallinn, EE",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,carizma invest ou,,EE,,ORG-CIO4-RIPE,,1
 Carleton College,549300ICLNNVJWFWTW87,Carleton College,US,"1 North College Street, 55057 Northfield, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,carleton college,,US,,CARLET-ARIN,,1
 Carleton University,549300R1D8EZJODZXH23,CARLETON UNIVERSITY,CA,"1125 Colonel By Drive, K1S 5B6 Ottawa, CA",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,carleton university,,CA,,CARLET-1-ARIN,,1
@@ -2997,7 +2998,7 @@ Central Michigan University,549300ADPRW1MSPHFS73,Central Michigan University,US,
 Central Ohio Transit Authority,549300JEENALUDLM0B07,Central Ohio Transit Authority,US,"33 North High Street, 43215 Columbus, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,central ohio transit authority,,US,,COTA-2-ARIN,,1
 Centralna Banka Crne Gore,5493002R4X8WZY3J8573,CENTRALNA BANKA CRNE GORE,ME,"SVETOG PETRA CETINJSKOG 6, 81000 PODGORICA, ME",ACTIVE,RESIDENT_GOVERNMENT_ENTITY,ISSUED,legal_exact,1.0,centralna banka crne gore,,ME,,ORG-CBCG1-RIPE,,1
 Centralny Dom Maklerski Pekao S.A.,259400KDBVTNOUFGP520,Centralny Dom Maklerski Pekao S.A.,PL,"Warszawa Wołoska 18, 02-675 Warszawa, PL",INACTIVE,GENERAL,RETIRED,legal_exact,1.0,centralny dom maklerski pekao s a,,PL,,ORG-DMPS1-RIPE,,1
-Centre Hospitalier Regional de Marseille,969500K0P3K1YUCU2U40,CENTRE HOSPITALIER REGIONAL DE MARSEILLE,FR,"80 RUE BROCHIER, 13005 MARSEILLE, FR",ACTIVE,RESIDENT_GOVERNMENT_ENTITY,LAPSED,legal_exact,1.0,centre hospitalier regional de marseille,,FR,,ORG-CHRD5-RIPE,,1
+Centre Hospitalier Regional de Marseille,969500K0P3K1YUCU2U40,CENTRE HOSPITALIER REGIONAL DE MARSEILLE,FR,"80 RUE BROCHIER, 13005 MARSEILLE, FR",ACTIVE,RESIDENT_GOVERNMENT_ENTITY,ISSUED,legal_exact,1.0,centre hospitalier regional de marseille,,FR,,ORG-CHRD5-RIPE,,1
 "Centre Technologies, Inc.",549300OZLIJVYVSV3213,"Centre Technologies, Inc.",US,"16801 GREENSPOINT PARK DR, 77060 HOUSTON, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,centre technologies inc,,US,,CTL-102-ARIN,,1
 Centre for Addiction and Mental Health,25490092KB56P2XWVC67,CENTRE FOR ADDICTION AND MENTAL HEALTH,CA,"100 STOKES STREET, M6J 1H4 TORONTO, CA",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,centre for addiction and mental health,,CA,,CAMH-1-ARIN,,1
 Centre for Development of Advanced Computing,335800EECNR54UEE8I17,CENTRE FOR DEVELOPMENT OF ADVANCED COMPUTING (C-DAC),IN,"S NO .34/B/1 PANCHAWATI PASHAN, 411008 PUNE, IN",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,centre for development of advanced computing,,IN,,ORG-CFDO2-AP-APNIC,,1
@@ -3252,6 +3253,7 @@ Consumers Energy Company,7NKTFWJ1G6MELP9TU740,CONSUMERS ENERGY COMPANY,US,,ACTIV
 Continental Grain Company,549300O73PS4X34XFT45,CONTINENTAL GRAIN COMPANY,US,"767 Fifth Avenue, 10153 New York, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,continental grain company,,US,,CONTIN-27-ARIN,,1
 Continentale Krankenversicherung a.G.,39120001Q9JGCYY5CT26,Continentale Krankenversicherung a.G.,DE,"Continentale-Allee 1, 44269 Dortmund, DE",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,continentale krankenversicherung a g,,DE,,ORG-CKA3-RIPE,,1
 Contra Costa County Employees Retirement Association,0JJ0U6HULHJNCTHCO622,Contra Costa County Employees' Retirement Association,US,"1200 Concord Avenue, 94520 Concord, US",ACTIVE,RESIDENT_GOVERNMENT_ENTITY,ISSUED,legal_exact,1.0,contra costa county employees retirement association,,US,,CCCERA-ARIN,,1
+Contran Corporation,254900Z100C81QLST582,CONTRAN CORPORATION,US,"5430 LBJ Freeway, 75240 Dallas, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,contran corporation,,US,,CONTR-14-ARIN,,1
 ControlExpert GmbH,39120095DXJJT2SLVF59,ControlExpert GmbH,DE,"Marie-Curie-Str. 3, 40764 Langenfeld, DE",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,controlexpert gmbh,,DE,,ORG-CG50-RIPE,,1
 "Conversant, Inc.",549300KZD1N1WXM5A607,"Conversant, Inc.",US,,ACTIVE,GENERAL,LAPSED,legal_exact,1.0,conversant inc,,US,,VALUEC-5-ARIN,,1
 "Convey Health Solutions, Inc.",549300UYX1XYK3WMHQ18,"CONVEY HEALTH SOLUTIONS, INC.",US,"100 SE 3rd Avenue, 33394 Fort Lauderdale, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,convey health solutions inc,,US,,CHS-175-ARIN,,1
@@ -3596,7 +3598,7 @@ Dirk Rossmann GmbH,529900X331QLHQ7RN239,Dirk Rossmann GmbH,DE,"Isernhägener Str
 Discovery Corporate Services Limited,549300L1TG59YIRHO829,DISCOVERY CORPORATE SERVICES LIMITED,GB;US,"230 PARK AVENUE SOUTH, 10003 NEW YORK, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,discovery corporate services limited,,GB,,ORG-DCSL4-RIPE,,1
 Dish Network Corporation,529900U350CWHH15G169,DISH NETWORK CORPORATION,US,"9601 South Meridian Boulevard, 80112 Englewood, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,dish network corporation,,US,,ECC-9-ARIN,,1
 Dl Gtpl Cabnet Private Limited,6488YZT519J0BA04Y747,DL GTPL CABNET PRIVATE LIMITED,IN,"417 to 419, Intercity Complex, Near P.K.S. Petrol Pump, 395010 Surat, IN",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,dl gtpl cabnet private limited,,IN,32540,@aut-135749-APNIC,,1
-"DocuSign, Inc.",549300Q7PVDWRZ39JG09,"DOCUSIGN, INC.",US,"221 Main Street, 94105 San Francisco, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,docusign inc,,US,,ORG-DI37-RIPE,,1
+"DocuSign, Inc.",549300Q7PVDWRZ39JG09,"DOCUSIGN, INC.",US,"221 Main Street, 94105 San Francisco, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,docusign inc,,US,,ORG-DI37-RIPE,,1
 "Dole Food Company, Inc.",549300BHY23LFYB85T03,"Dole Food Company, Inc.",US,"200 S. Tryon Street, 28202 Charlotte, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,dole food company inc,,US,,DF-546-ARIN,,1
 Dollar General Corporation,OPX52SQVOZI8IVSWYU66,DOLLAR GENERAL CORPORATION,US,"100 Mission Ridge, 37072-2171 Goodlettsville, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,dollar general corporation,,US,,DGC-13-ARIN,,1
 "Domo, Inc.",549300X57AGT5JULJ761,"DOMO, INC.",US,"772 East Utah Valley Drive, 84003 American Fork, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,domo inc,,US,,DOMOI-ARIN,,1
@@ -4163,7 +4165,7 @@ Framatome Inc.,549300HTV9Y4PEMT3104,FRAMATOME INC.,US,"3315 Old Forest Rd., 2450
 Franciscan Alliance Inc,QCBTPGT8XAEF08608K41,"FRANCISCAN ALLIANCE, INC.",US,"1515 W DRAGOON TR, 46544-1290 Mishawaka, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,franciscan alliance inc,,US,,FA-185-ARIN,,1
 Franklin and Marshall College,5493009KNM5OGHJ51S12,Franklin and Marshall College,US,"PO Box 3003, 17604 Lancaster, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,franklin and marshall college,,US,,FMC-4-ARIN,,1
 Fraport AG Frankfurt Airport Services Worldwide,5299001ERX0K10IZUL40,Fraport AG Frankfurt Airport Services Worldwide,DE,"Flughafen,Geb. 178, 60547 Frankfurt am Main, DE",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,fraport ag frankfurt airport services worldwide,,DE,,ORG-FA505-RIPE,,1
-Frauscher Sensor Technology India Private Limited,894500UJZB4WKAWPYS04,FRAUSCHER SENSOR TECHNOLOGY INDIA PRIVATE LIMITED,IN,,ACTIVE,GENERAL,PENDING_TRANSFER,legal_exact,1.0,frauscher sensor technology india private limited,,IN,,ORG-FSTI1-AP-APNIC,,1
+Frauscher Sensor Technology India Private Limited,894500UJZB4WKAWPYS04,FRAUSCHER SENSOR TECHNOLOGY INDIA PRIVATE LIMITED,IN,,ACTIVE,GENERAL,ISSUED,legal_exact,1.0,frauscher sensor technology india private limited,,IN,,ORG-FSTI1-AP-APNIC,,1
 "Fredrikson & Byron, P.A.",5493007YQ6HA35REPW30,"Fredrikson & Byron, P.A.",US,"60 S 6TH ST, 55402 MINNEAPOLIS, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,fredrikson and byron p a,,US,,FREDR-ARIN,,1
 Free Pro,96950014V5ADQ4Z9C179,FREE PRO,FR,"3 RUE PAUL BRUTUS, 13015 MARSEILLE, FR",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,free pro,,FR,10596,,https://www.freepro.com,1
 Freedom Furniture Australia Pty Limited,54930080C5FZGKQREG51,FREEDOM FURNITURE AUSTRALIA PTY LIMITED,AU,,ACTIVE,GENERAL,ISSUED,legal_exact,1.0,freedom furniture australia pty limited,,AU,,ORG-SAPL13-AP-APNIC,,1
@@ -4455,7 +4457,7 @@ GuavaTech Inc.,984500C2E4E1CAD4B944,"GUAVATECH, INC.",US,"20856 N RAND RD, 60010
 Guest-Tek Interactive Entertainment LTD,549300MGWO3IKVXQX373,Guest-Tek Interactive Entertainment Ltd,CA,"777 8 Avenue South West, T2P 3R5 Calgary, CA",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,guest tek interactive entertainment ltd,,CA,34042,ORG-SDG2-RIPE,,1
 Guidehouse Inc.,54930060E7FNHT5KFZ32,GUIDEHOUSE INC.,US,"1676 INTERNATIONAL DRIVE, 22102 MCLEAN, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,guidehouse inc,,US,,GUIDE-26-ARIN,,1
 Guidehouse India Private Limited,335800NXPCMS75QL8361,GUIDEHOUSE INDIA PRIVATE LIMITED,IN,,ACTIVE,GENERAL,ISSUED,legal_exact,1.0,guidehouse india private limited,,IN,,ORG-RIPL1-AP-APNIC,,1
-Guild Mortgage Company LLC,549300AQ3T62GXDU7D76,GUILD MORTGAGE COMPANY LLC,US,"5887 COPLEY DRIVE, 92111 SAN DIEGO, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,guild mortgage company llc,,US,,GMS-62-ARIN,,1
+Guild Mortgage Company LLC,549300AQ3T62GXDU7D76,GUILD MORTGAGE COMPANY LLC,US,"5887 COPLEY DRIVE, 92111 SAN DIEGO, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,guild mortgage company llc,,US,,GMS-62-ARIN,,1
 Guilford College,5493006E13DOYYFLCW73,Guilford College,US,"5800 W. Friendly Avenue, 27410 Greensboro, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,guilford college,,US,,GUILFO-ARIN,,1
 Gujarat Informatics Limited,3358009KWGZ9GZ88ZU38,GUJARAT INFORMATICS LIMITED,IN,,ACTIVE,GENERAL,ISSUED,legal_exact,1.0,gujarat informatics limited,,IN,,@aut-133260-APNIC,,1
 Gulf Pearl Ltd.,25490086F0QVS2KTSM28,GULF PEARL LTD.,CA,"5 Ribbon Drive, L6R 1X3 Brampton, CA",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,gulf pearl ltd,,CA,,GPL-199-ARIN,,1
@@ -4544,7 +4546,7 @@ Halifax Regional Municipality,549300LBUKGPWHMECE72,HALIFAX REGIONAL MUNICIPALITY
 Halogen Software Inc,549300HU236CX6YV1308,Halogen Software Inc.,CA,"495 March Road, K2K 3G1 Ottawa, CA",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,halogen software inc,,CA,,HS-215-ARIN,,1
 Hancock Whitney Bank,NSGZD26XPW2CUM2JKU70,HANCOCK WHITNEY BANK,US,"2510 14th Street, 39501 Gulfport, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,hancock whitney bank,,US,,HWB-14-ARIN,,1
 "Hanover Insurance Group, Inc.",JJYR6MFKFF6CF8DBZ078,"THE HANOVER INSURANCE GROUP, INC.",US,"440 Lincoln Street, 01653 Worcester, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,hanover insurance group inc,,US,,FAFL-ARIN,,1
-Hansa IT GmbH,9845007B4I3OR6F9FE18,Hansa IT GmbH,DE,"Cecilienallee 25, 40474 Düsseldorf, DE",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,hansa it gmbh,,DE,29622,ORG-HIG7-RIPE,https://savotex.com,1
+Hansa IT GmbH,9845007B4I3OR6F9FE18,Hansa IT GmbH,DE,"Cecilienallee 25, 40474 Düsseldorf, DE",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,hansa it gmbh,,DE,29622,ORG-HIG7-RIPE,https://savotex.com,1
 HanseMerkur Krankenversicherung AG,529900JZW8EYGT38I892,HanseMerkur Krankenversicherung AG,DE,"Siegfried-Wedells-Platz 1, 20354 Hamburg, DE",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,hansemerkur krankenversicherung ag,,DE,43156,ORG-HKA32-RIPE,,1
 HanseWerk Natur GmbH,529900C9PSF8T1K4G076,HanseWerk Natur GmbH,DE,"Schleswag-HeinGas-Platz 1, 25451 Quickborn, DE",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,hansewerk natur gmbh,,DE,,ORG-EHWG1-RIPE,,1
 Hanson Bridgett LLP,549300JJB0BWTVOLZM23,Hanson Bridgett LLP,US,"425 Market Street, 26th Floor, 94105 San Francisco, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,hanson bridgett llp,,US,,HBL-68-ARIN,,1
@@ -4596,7 +4598,7 @@ Helen Oy,743700CXEJT6NFCEFH10,Helen Oy,FI,"Itämerenkatu 25, FI-00180 HELSINKI, 
 Helgeland Kraft AS,549300GR4T0DP8V0U678,HELGELAND KRAFT AS,NO,"Industrivegen 7, 8657 Mosjøen, NO",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,helgeland kraft as,active_only,NO,,ORG-HKA41-RIPE,,1
 Hellas Sat Consortium Ltd,254900FE8NMFY57U5H60,Hellas Sat Consortium Ltd,CY,,ACTIVE,GENERAL,LAPSED,legal_exact,1.0,hellas sat consortium ltd,,CY,38467,ORG-HSCL2-RIPE,,1
 "Helm Group, Inc.",549300OTKNYIZS0MMX08,"Helm Group, Inc.",US,"2283 Business 20 East, 61032 Freeport, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,helm group inc,,US,,HG-126-ARIN,,1
-"Helmerich & Payne, Inc.",254900NAOGHJ88RZ4C73,"HELMERICH & PAYNE, INC.",US,"1437 South Boulder Avenue, 74119 Tulsa, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,helmerich and payne inc,,US,,HELME-15-ARIN,,1
+"Helmerich & Payne, Inc.",254900NAOGHJ88RZ4C73,"HELMERICH & PAYNE, INC.",US,"1437 South Boulder Avenue, 74119 Tulsa, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,helmerich and payne inc,,US,,HELME-15-ARIN,,1
 Helsana Versicherungen AG,529900L7MF6M1RX1BA62,Helsana Versicherungen AG,CH,"Zürichstrasse 130, 8600 Dübendorf, CH",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,helsana versicherungen ag,,CH,,ORG-HVA9-RIPE,,1
 Hempfield School District,549300EP6K1OLA8FG265,HEMPFIELD SCHOOL DISTRICT,US,"200 Church Street, 17538 Salunga-Landisville, US",ACTIVE,RESIDENT_GOVERNMENT_ENTITY,LAPSED,legal_exact,1.0,hempfield school district,,US,,HSD-37-ARIN,,1
 Hendrick Automotive Group,549300DPBCFR14QHSJ75,Hendrick Automotive Group,US,"6000 Monroe Road, 28212 Charlotte, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,hendrick automotive group,,US,,HAG-9-ARIN,,1
@@ -4951,7 +4953,7 @@ International Bank of Azerbaijan OJSC,549300Y3ZQ0BCCDJGI40,INTERNATIONAL BANK OF
 International Centre for Research in Agroforestry,213800HPNUKHCA4SXU32,INTERNATIONAL CENTRE FOR RESEARCH IN AGROFORESTRY,KE,,ACTIVE,GENERAL,LAPSED,legal_exact,1.0,international centre for research in agroforestry,,KE,,ORG-ICFR1-AFRINIC,,1
 International Church of the Foursquare Gospel,5493001WOZB3OWP6VP77,INTERNATIONAL CHURCH OF THE FOURSQUARE GOSPEL,US,"1132 GLENDALE BLVD, 90026 LOS ANGELES, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,international church of the foursquare gospel,,US,,ICFG-ARIN,,1
 International Civil Aviation Organization,2549008CD8US912FMF04,International Civil Aviation Organization,CA;UN,"999 Blvd Robert-Bourassa, H3C 5H7 Montreal, CA",ACTIVE,INTERNATIONAL_ORGANIZATION,ISSUED,legal_exact,1.0,international civil aviation organization,,CA,,ICAO-ARIN,,1
-"International Data Group, Inc.",549300IR1QRYHUKFQI26,"International Data Group, Inc.",US,"140 Kendrick Street, 02494 Needham, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,international data group inc,,US,,IDG-19-ARIN,,1
+"International Data Group, Inc.",549300IR1QRYHUKFQI26,"International Data Group, Inc.",US,,ACTIVE,GENERAL,ISSUED,legal_exact,1.0,international data group inc,,US,,IDG-19-ARIN,,1
 International Institute For Strategic Studies,5493004G4LTVMX3PVJ47,THE INTERNATIONAL INSTITUTE FOR STRATEGIC STUDIES,GB,,ACTIVE,GENERAL,ISSUED,legal_exact,1.0,international institute for strategic studies,,GB,,ORG-IIFS1-RIPE,,1
 International Monetary Fund,E7EXN6FJGRUTJYNZ3Z71,International Monetary Fund,UN;US,"1900 Pennsylvania Ave NW, 20431 Washington, US",ACTIVE,INTERNATIONAL_ORGANIZATION,ISSUED,legal_exact,1.0,international monetary fund,,US,,IMF-ARIN,,1
 International N&H Denmark ApS,254900H0NFJJWZ9ZP562,International N&H Denmark ApS,DK,"Parallelvej 16, 2800 Kongens Lyngby, DK",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,international n and h denmark aps,,DK,,ORG-DA10-RIPE,,1
@@ -5185,7 +5187,7 @@ Klinikum Ingolstadt GmbH,529900NH4OVUS21SGD50,Klinikum Ingolstadt GmbH,DE,"Krume
 Knights of Columbus,549300I6EQ7QAB2BLI04,KNIGHTS OF COLUMBUS,US,,ACTIVE,GENERAL,ISSUED,legal_exact,1.0,knights of columbus,,US,,KNIGH-23-ARIN,,1
 Knjaz Milos AD,5299006UO9MVS8RZXP08,Knjaz Miloš AD,RS,"KRĆEVAČKI PUT 26, 34300 Arandjelovac, RS",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,knjaz milos ad,,RS,,ORG-KA180-RIPE,,1
 "Knobbe, Martens, Olson & Bear, LLP.",549300DNBLE0IVVB4H49,"Knobbe, Martens, Olson & Bear, LLP",US,"2040 MAIN ST, 92614 IRVINE, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,knobbe martens olson and bear llp,,US,,KMOBL-ARIN,,1
-"Knowbe4, Inc",64883ZJ0RS5039H4PN24,"KnowBe4, Inc.",US,"33 N. Garden Avenue, 33755 Clearwater, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,knowbe4 inc,,US,,KNOWB-ARIN,,1
+"Knowbe4, Inc",64883ZJ0RS5039H4PN24,"KNOWBE4, INC.",US,"33 N. Garden Avenue, 33755 Clearwater, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,knowbe4 inc,,US,,KNOWB-ARIN,,1
 Knowit Solutions Oy,743700SRN8EMSRROVZ31,Knowit Solutions Oy,FI,"Kansakoulukuja 1, FI-00100 HELSINKI, FI",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,knowit solutions oy,,FI,13955,ORG-CPO1-RIPE,https://www.knowit.fi,1
 Knox College,549300P6CZF2UBZWB766,Knox College,US,"2 East South Street, 61401 Galesburg, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,knox college,,US,,KC-1797-ARIN,,1
 Kobalt ApS,894500DXHJRQ7N9XMA72,KOBALT ApS,DK,"Maglebjergvej 6, 2800 Kongens Lyngby, DK",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,kobalt aps,,DK,,ORG-KA346-RIPE,,1
@@ -5229,7 +5231,7 @@ Kuwait Investment Authority,549300SRN3UJUIF3IN02,KUWAIT INVESTMENT AUTHORITY,KW,
 Kwik Trip Inc.,PJD4WM1TXXV2K3J97H84,"KWIK TRIP, INC.",US,"PO Box 2107, 1626 Oak Street, 54603-2308 La Crosse, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,kwik trip inc,,US,,KT-6-ARIN,,1
 "Kyana Packaging & Industrial Supply, Inc",25490036U5ZZC6ORR546,"KYANA PACKAGING & INDUSTRIAL SUPPLY, INC.",US,"2501 Ampere Drive, 40299 Louisville, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,kyana packaging and industrial supply inc,,US,,KPIS-ARIN,,1
 Kyndryl Danmark ApS,549300VJLTB7DHZSKQ23,Kyndryl Danmark ApS,DK,"Provensvej 1, 2605 Copenhagen, DK",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,kyndryl danmark aps,,DK,,ORG-KDA21-RIPE,,1
-L & N Federal Credit Union,549300OHIEQGELZVJP60,L & N Federal Credit Union,US,"9115 Smyrna Parkway, 40229-1578 Louisville, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,l and n federal credit union,,US,,LFCU-45-ARIN,,1
+L & N Federal Credit Union,549300OHIEQGELZVJP60,L & N Federal Credit Union,US,"9115 Smyrna Pkwy, 40229-1578 Louisville, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,l and n federal credit union,,US,,LFCU-45-ARIN,,1
 L'Oreal Singapore Pte Ltd,529900089MT7Q2MHZ626,L'OREAL SINGAPORE PTE. LTD.,SG,"10 COLLYER QUAY, #10-01, OCEAN FINANCIAL CENTRE, 049315 Singapore, SG",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,l oreal singapore pte ltd,,SG,,ORG-LSPL6-AP-APNIC,,1
 "L3HARRIS TECHNOLOGIES, INC.",549300UTE50ZMDBG8A20,"L3HARRIS TECHNOLOGIES, INC.",US,"1025 West NASA Boulevard, 32919 Melbourne, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,l3harris technologies inc,,US,,HC-441-ARIN,,1
 LA FANTANA SRL,21380011ALLBLLE1GV72,LA FANTANA SRL,RO,,ACTIVE,GENERAL,ISSUED,legal_exact,1.0,la fantana srl,active_only,RO,,ORG-LFS8-RIPE,,1
@@ -5419,7 +5421,7 @@ London International Exhibition Centre PLC,648800P96H471UNZZZ26,LONDON INTERNATI
 Lone Star National Bank,549300IRQPG1Q6VZ8Y58,Lone Star National Bank,US,"520 E Nolana Ave, 78504 McAllen, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,lone star national bank,,US,,LSNB-2-ARIN,,1
 Long Island University,549300EUBBU9L1TR8R72,Long Island University,US,"700 Northern Boulevard, 11548-1327 Brookville, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,long island university,,US,,LIU-2-ARIN,,1
 "Long Pond Capital, LP.",549300OXVRPMBE1HZO79,"Long Pond Capital, LP",US,,ACTIVE,GENERAL,LAPSED,legal_exact,1.0,long pond capital lp,,US,,LONGP-ARIN,,1
-"Longfellow Investment Management Co., LLC",254900OQCWZH3CTEME48,"LONGFELLOW INVESTMENT MANAGEMENT CO., LLC",US,"20 Winthrop Square, 02110 Boston, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,longfellow investment management co llc,,US,22767,LIML-1-ARIN,,1
+"Longfellow Investment Management Co., LLC",254900OQCWZH3CTEME48,"LONGFELLOW INVESTMENT MANAGEMENT CO., LLC",US,"125 High St, 02110 Boston, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,longfellow investment management co llc,,US,22767,LIML-1-ARIN,,1
 "Lookout, Inc.",5493001FMB46AJ886C96,"LOOKOUT, INC.",US,"60 STATE STREET, 02109 BOSTON, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,lookout inc,,US,,LOOKO-ARIN,,1
 Loomis AB,213800NS2XXVRYS7WP40,LOOMIS AB,SE,"DROTTNINGGATAN 82, 101 33 STOCKHOLM, SE",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,loomis ab,,SE,,ORG-LOOM2-RIPE,,1
 Loomis International Corporate AG,5067007C6S12XK2B4877,Loomis International Corporate AG,CH,"Steinackerstrasse 29, 8302 Kloten, CH",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,loomis international corporate ag,,CH,,ORG-VMMA1-RIPE,,1
@@ -5437,7 +5439,7 @@ Loyola Marymount University,54930034HR5ZHEPTFR58,LOYOLA MARYMOUNT UNIVERSITY,US,
 Lozier Corporation,549300C82N003R15WJ82,LOZIER CORPORATION,US,"6336 PERSHING DRIVE, 68110 OMAHA, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,lozier corporation,,US,,LOZIER-ARIN,,1
 Lubbock Independent School District,549300SBJI5UDVLE3F39,Lubbock Independent School District,US,"1628 19th Street, 79401 Lubbock, US",ACTIVE,RESIDENT_GOVERNMENT_ENTITY,LAPSED,legal_exact,1.0,lubbock independent school district,,US,,LISD-12-ARIN,,1
 Lumberg Connect GmbH,5299005EPPVPY1TVTV09,Lumberg Connect GmbH,DE,"Im Gewerbepark 2, 58579 Schalksmühle, DE",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,lumberg connect gmbh,,DE,,ORG-LCG2-RIPE,,1
-Lumen Technologies Inc,8M3THTGWLTYZVE6BBY25,"LUMEN TECHNOLOGIES, INC.",US,"100 Centurylink Drive, 71203 Monroe, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,lumen technologies inc,,US,682,,http://www.lumen.com/,1
+Lumen Technologies Inc,8M3THTGWLTYZVE6BBY25,"LUMEN TECHNOLOGIES, INC.",US,"931 14TH ST, 80202 DENVER, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,lumen technologies inc,,US,682,,http://www.lumen.com/,1
 Lumentum Operations LLC,2549008OF7PX1HV10619,Lumentum Operations LLC,US,"1001 Ridder Park Drive, 95131 San Jose, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,lumentum operations llc,,US,,LOL-35-ARIN,,1
 Luminex Corporation,5299004PD7MBYRVKM104,LUMINEX CORPORATION,US,"12212 Technology Boulevard, 78727 Austin, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,luminex corporation,,US,,LC-86-ARIN,,1
 Lupin Limited,335800HHXTESDEE2FC65,LUPIN LIMITED,IN,,ACTIVE,GENERAL,ISSUED,legal_exact,1.0,lupin limited,,IN,,@aut-151771-APNIC,,1
@@ -5757,7 +5759,7 @@ Minnesota Public Radio,549300QBKY9KHHMP4239,Minnesota Public Radio,US,"480 Cedar
 "Minorisa de Sistemas Informaticos y de Gestion, S.L.",959800CNY4NHBG39QE49,MINORISA DE SISTEMAS INFORMATICOS Y DE GESTION S.L.,ES,"C/.PICA D'ESTATS 77-95, 08272 Sant Fruitós de Bages, ES",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,minorisa de sistemas informaticos y de gestion s l,,ES,,ORG-MDSI1-RIPE,,1
 "Minorisa de Sistemas Informáticos y de Gestión, S.L.",959800CNY4NHBG39QE49,MINORISA DE SISTEMAS INFORMATICOS Y DE GESTION S.L.,ES,"C/.PICA D'ESTATS 77-95, 08272 Sant Fruitós de Bages, ES",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,minorisa de sistemas informaticos y de gestion s l,,ES,20689,,https://everywan.com,1
 Mintly Oy,743700WJ8BF9XLLL7958,Mintly Oy,FI,"Lars Sonckin kaari 14, FI-02600 ESPOO, FI",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,mintly oy,,FI,,ORG-MO79-RIPE,,1
-"Mintz, Levin, Cohn, Ferris, Glovsky and Popeo, P.C.",549300KA4YHKN02OBX08,"MINTZ, LEVIN, COHN, FERRIS, GLOVSKY AND POPEO, P.C.",US,"155 FEDERAL ST STE 700, 02110 BOSTON, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,mintz levin cohn ferris glovsky and popeo p c,,US,,MINTZ-2-ARIN,,1
+"Mintz, Levin, Cohn, Ferris, Glovsky and Popeo, P.C.",549300KA4YHKN02OBX08,"MINTZ, LEVIN, COHN, FERRIS, GLOVSKY AND POPEO, P.C.",US,"155 FEDERAL ST STE 700, 02110 BOSTON, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,mintz levin cohn ferris glovsky and popeo p c,,US,,MINTZ-2-ARIN,,1
 Mirae Asset Securities (USA) Inc.,25490087B4GFZLJZE912,MIRAE ASSET SECURITIES (USA) INC.,US,"810 7TH AVE, 10019 NEW YORK, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,mirae asset securities inc,,US,,MASU-3-ARIN,,1
 Miss Group Inc,926900ECD81AD992C455,MISS GROUP INC,US,"7901 4TH ST N, 33702 ST PETERSBURG, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,miss group inc,,US,,ORG-MGI4-RIPE,,1
 Mission Pharmacal Company,549300DY50PI432L0O61,Mission Pharmacal Company,US,"PO BOX 786099, 78278 SAN ANTONIO, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,mission pharmacal company,,US,,MP-276-ARIN,,1
@@ -6001,7 +6003,7 @@ Neogen SA,787200K01SU4ON1NER84,NEOGEN SA,RO,,ACTIVE,GENERAL,LAPSED,legal_exact,1
 Neolog Online Services Private Limited,984500C1A89764AB3A65,NEOLOG ONLINE SERVICES PRIVATE LIMITED,IN,"H.NO.12-5-35/A, VIJAYAPURI COLONY STREET NO.6, 500017 SECUNDERABAD, IN",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,neolog online services private limited,,IN,30413,@aut-141834-APNIC,http://www.neologonline.in,1
 Neomedia S.r.l.,815600C615B988C82085,NEOMEDIA S.R.L.,IT,"VIALE DEL FANTE, 44/A, 90146 PALERMO, IT",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,neomedia s r l,,IT,,ORG-NS170-RIPE,,1
 "Neovest, Inc",549300I1CBUZU86YKO62,"NEOVEST, INC.",US,"2100 W Pleasant Grove Blvd, Floor 5th, 84062 Pleasant Grove, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,neovest inc,,US,,NEOVE-3-ARIN,,1
-Nepal Bank Limited,254900C6L8RLKUF1AG24,Nepal Bank Limited,NP,,ACTIVE,GENERAL,LAPSED,legal_exact,1.0,nepal bank limited,,NP,,ORG-NBL7-AP-APNIC,,1
+Nepal Bank Limited,254900C6L8RLKUF1AG24,Nepal Bank Limited,NP,,ACTIVE,GENERAL,ISSUED,legal_exact,1.0,nepal bank limited,,NP,,ORG-NBL7-AP-APNIC,,1
 "Nerdwallet, Inc.",254900FJ2Y4SH71DJ379,"NerdWallet, Inc.",US,"55 Hawthorne Street, 94105 San Francisco, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,nerdwallet inc,,US,,NERDW-ARIN,,1
 Nero AG,5299007ZRM3OWJCJ5Q65,Nero AG,DE,"Rüppurrer Straße 1a, 76137 Karlsruhe, DE",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,nero ag,,DE,,ORG-NA150-RIPE,,1
 Nestle Nespresso SA,549300XWOCXZTC6ENF34,NESTLÉ NESPRESSO SA,CH,"CHAUSSÉE DE LA GUINGUETTE 10, 1800 VEVEY, CH",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,nestle nespresso sa,,CH,,ORG-NNS5-RIPE,,1
@@ -6367,7 +6369,7 @@ PENNSYLVANIA TURNPIKE COMMISSION,549300J8LLBYEYEXZJ24,Pennsylvania Turnpike Comm
 PERI SE,529900HT3KJHBHNHDT64,PERI SE,DE,"Rudolf-Diesel-Straße 19, 89264 Weißenhorn, DE",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,peri se,,DE,,ORG-PG39-RIPE,,1
 PERSISTENT SYSTEMS LIMITED,3358006QYD77Z66S1J89,PERSISTENT SYSTEMS LIMITED,IN,,ACTIVE,GENERAL,ISSUED,legal_exact,1.0,persistent systems limited,,IN,,ORG-PSL5-AP-APNIC,,1
 PFG Real Estate AG,529900JVIK5XNNNATL75,PFG Real Estate AG,CH,"Seestrasse 18, 6354 Vitznau, CH",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,pfg real estate ag,,CH,,ORG-PHVA1-RIPE,,1
-PG Austria GmbH,213800VZD8US6868TN42,PG AUSTRIA GMBH,AT,"VOGEL UND NOOT STRASSE 4, 8661 ST. BARBARA IM MÜRZTAL, AT",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,pg austria gmbh,,AT,,ORG-VNWA1-RIPE,,1
+PG Austria GmbH,213800VZD8US6868TN42,PG AUSTRIA GMBH,AT,"VOGEL UND NOOT STRASSE 4, 8661 ST. BARBARA IM MÜRZTAL, AT",ACTIVE,GENERAL,PENDING_TRANSFER,legal_exact,1.0,pg austria gmbh,,AT,,ORG-VNWA1-RIPE,,1
 PHILADELPHIA GAS WORKS,549300H8UJ7V5WU5IA90,PHILADELPHIA GAS WORKS,US,"800 West Montgomery Avenue, 19122 Philadelphia, US",ACTIVE,RESIDENT_GOVERNMENT_ENTITY,ISSUED,legal_exact,1.0,philadelphia gas works,,US,,PGW-4-ARIN,,1
 PI DATA CENTERS PRIVATE LIMITED,335800TWJPKVEMJ85B97,PI DATA CENTERS PRIVATE LIMITED,IN,,ACTIVE,GENERAL,ISSUED,legal_exact,1.0,pi data centers private limited,exact_paren,IN,,ORG-PDCP1-AP-APNIC,,1
 "PISTA CERO, S.L.",959800Z2S0TS57J5FB11,PISTA CERO S.L.,ES,"SEPULVEDA 176, 08007 Barcelona, ES",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,pista cero s l,,ES,38713,ORG-PCS29-RIPE,https://pistacero.es/,1
@@ -6426,6 +6428,7 @@ PT Komatsu Marketing And Support Indonesia,9845003F62E750CBV025,PT Komatsu Marke
 PT Korea Investment And Sekuritas Indonesia,254900N1NUHJBRYGMI34,PT Korea Investment and Sekuritas Indonesia,ID,,ACTIVE,GENERAL,ISSUED,legal_exact,1.0,pt korea investment and sekuritas indonesia,,ID,33973,@aut-141905-APNIC,,1
 PT Mega Auto Finance,254900K8MGGPT3ROLP63,PT MEGA AUTO FINANCE,ID,"Wisma 76, 11410 Jakarta, ID",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,pt mega auto finance,,ID,,@aut-141980-APNIC,,1
 PT Mirae Asset Sekuritas Indonesia,2549004VBR76MR9RPW07,PT Mirae Asset Sekuritas Indonesia,ID,"DISTRICT 8 TREASURY TOWER LT 50,SCBD LOT. 28, 12190 SOUTH JAKARTA, ID",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,pt mirae asset sekuritas indonesia,,ID,,ORG-PMAS2-AP-APNIC,,1
+PT Network Lintas Fiberindo,9269000A85E661BCE271,PT NETWORK LINTAS FIBERINDO,ID,,ACTIVE,GENERAL,ISSUED,legal_exact,1.0,pt network lintas fiberindo,,ID,29572,@aut-141064-APNIC,https://www.netland.id,1
 PT PEGADAIAN,2549006FU2JLRM00DM21,PT Pegadaian,ID,,ACTIVE,GENERAL,LAPSED,legal_exact,1.0,pt pegadaian,,ID,,@aut-154336-APNIC,,1
 PT Pamapersada Nusantara,254900VO9CK4GTOUJU59,PT Pamapersada Nusantara,ID,"Jl Rawagelam 1/7 no.9, 13930 Jakarta, ID",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,pt pamapersada nusantara,,ID,,@aut-141931-APNIC,,1
 PT Pertamina (Persero),254900NDAKGNZ2IBBL45,Pt Pertamina (Persero),ID,,ACTIVE,GENERAL,LAPSED,legal_exact,1.0,pt pertamina,,ID,17777,ORG-PP3-AP-APNIC,,1
@@ -6434,6 +6437,7 @@ PT SMARTFREN TELECOM Tbk,875500RRU53G6G7HKK23,PT SMARTFREN TELECOM TBK,ID,,ACTIV
 PT Satelit Nusantara Tiga,25490008EK689CFI2636,PT Satelit Nusantara Tiga,ID,,ACTIVE,GENERAL,ISSUED,legal_exact,1.0,pt satelit nusantara tiga,,ID,38458,@aut-149688-APNIC,,1
 PT Solusi Integra Datakom,926900193C2A334F2D68,PT SOLUSI INTEGRA DATAKOM,ID,"RUKO PLAZA 3 PONDOK INDAH BLOK A NOMOR 5B,, 12310 Kota Adm.Jakarta Selatan, ID",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,pt solusi integra datakom,,ID,30669,@aut-142374-APNIC,http://www.intrakom.co.id,1
 PT Surya Anugrah Mulya,549300CZOLXMXES0PN98,PT Surya Anugrah Mulya,ID,"Menara Ravindo, Lantai 9, Jl. Kebon Sirih Kav.75, 10340 Jakarta, ID",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,pt surya anugrah mulya,,ID,,@aut-63517-APNIC,,1
+PT Tekno Infrastruktur Sukses,926900A49D49F47D4262,PT. TEKNO INFRASTRUKTUR SUKSES,ID,"JALAN RIAU NOMOR 23, 10350 Jakarta Pusat, ID",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,pt tekno infrastruktur sukses,,ID,,@aut-153061-APNIC,,1
 PT Valbury Asia Futures,254900XR0Y7QNAGGOB26,PT. Valbury Asia Futures,ID,,ACTIVE,GENERAL,ISSUED,legal_exact,1.0,pt valbury asia futures,,ID,,@aut-151556-APNIC,,1
 PT Wilmar Nabati Indonesia,254900UNZ6V13HUYW284,PT Wilmar Nabati Indonesia,ID,,ACTIVE,GENERAL,ISSUED,legal_exact,1.0,pt wilmar nabati indonesia,,ID,,@aut-141923-APNIC,,1
 PT XL AXIATA Tbk,529900GV66NMGZLKFS48,PT XL Axiata TBK,ID,"XL Axiata Tower, Jl. H.R. Rasuna Said X5 Kav. 11 - 12, Kuningan Timur, Setiabudi, 12950 Jakarta Selatan, ID",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,pt xl axiata tbk,,ID,,@aut-58496-APNIC,,1
@@ -6638,7 +6642,7 @@ Presbyterian Healthcare Services,549300PILQ3W3CCH7D05,PRESBYTERIAN HEALTHCARE SE
 "Prestige Brands, Inc.",549300JBVP4J6D42I235,"PRESTIGE BRANDS, INC.",US,"660 White Plains Road, 10591 Tarrytown, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,prestige brands inc,,US,,PB-557-ARIN,,1
 PricewaterhouseCoopers B.V.,724500O8RX2MLCYVEI47,PricewaterhouseCoopers B.V.,NL,"Thomas R. Malthusstraat 5, 1066JR Amsterdam, NL",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,pricewaterhousecoopers b v,,NL,,ORG-PB198-RIPE,,1
 PricewaterhouseCoopers IT Services Limited,2138002FMBJG3HRYUW31,PRICEWATERHOUSECOOPERS IT SERVICES LIMITED,GB,"1 EMBANKMENT PLACE, WC2N 6RH LONDON, GB",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,pricewaterhousecoopers it services limited,,GB,,ORG-PISL9-RIPE,,1
-Primary Digital LLC,549300E4D6LABMEVMX94,PRIMARY DIGITAL LLC,US,"201 Spear Street, Suite 1100 #25, 94105 San Francisco, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,primary digital llc,,US,37635,PD-452-ARIN,,1
+Primary Digital LLC,549300E4D6LABMEVMX94,PRIMARY DIGITAL LLC,US,"201 Spear Street, 94105 San Francisco, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,primary digital llc,,US,37635,PD-452-ARIN,,1
 Prime Formation GmbH,8945000G0292LOAHYV50,Prime Formation GmbH,DE,"Bahnhofstr. 92, 82166 Gräfelfing, DE",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,prime formation gmbh,,DE,41929,ORG-PFG6-RIPE,https://pr-f.com/,1
 PrimeCredit Limited,549300DIQMZKODEB1Y46,PrimeCredit Limited,HK,,ACTIVE,GENERAL,LAPSED,legal_exact,1.0,primecredit limited,,HK,,ORG-PL21-AP-APNIC,,1
 "PrimeLending, A PlainsCapital Company",549300121SF0K2LN2804,"PRIMELENDING, A PLAINSCAPITAL COMPANY",US,"325 N SAINT PAUL ST, 75201 DALLAS, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,primelending a plainscapital company,,US,,PP-249-ARIN,,1
@@ -7346,7 +7350,7 @@ Sidarion AG,506700E0826L8O249L98,Sidarion AG,CH,"Lättichstrasse 6, 6340 Baar, C
 Sidera ICTease S.r.l.,815600EEAF85B57C7552,SIDERA ICTEASE S.R.L.,IT,"VIALE DRUSO, 339, 39100 BOLZANO, IT",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,sidera ictease s r l,,IT,41697,ORG-SBS29-RIPE,,1
 Siemens Digital Logistics GmbH,529900LHSCA0I8WSZQ92,Siemens Digital Logistics GmbH,DE,"Stumpfstraße 1, 76131 Karlsruhe, DE",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,siemens digital logistics gmbh,,DE,,ORG-SDLG1-RIPE,,1
 "Siemens Medical Solutions USA, Inc.",549300IVVSJMM2J81G56,"SIEMENS MEDICAL SOLUTIONS USA, INC.",US,"40 Liberty Boulevard, 19355 Malvern, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,siemens medical solutions usa inc,,US,,SMSU-12-ARIN,,1
-Sierra Central Credit Union,254900URXOKFMBYQ0V69,SIERRA CENTRAL CREDIT UNION,US,"1351 Harter Pkwy, 95993 Yuba City, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,sierra central credit union,,US,,SCCU-43-ARIN,,1
+Sierra Central Credit Union,254900URXOKFMBYQ0V69,SIERRA CENTRAL CREDIT UNION,US,"1351 Harter Pkwy, 95993 Yuba City, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,sierra central credit union,,US,,SCCU-43-ARIN,,1
 Sierra Wireless Sweden AB,549300MZ1U3CTYIFY909,Sierra Wireless Sweden AB,SE,"Box 244, 371 24 Karlskrona, SE",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,sierra wireless sweden ab,,SE,,ORG-WMNA2-RIPE,,1
 "Sierra Wireless, Inc.",549300E33RZ5BJ726L53,"SIERRA WIRELESS, INC.",CA,"13811 WIRELESS WAY, V6V 3A4 RICHMOND, CA",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,sierra wireless inc,,CA,,SIERR-11-ARIN,,1
 Sigma Aldrich Corporation,5493003MO7QE8VJUEP94,Sigma-Aldrich Corporation,US,"c/o Corporation Service Company, 251 Little Falls Drive, 19808 Wilmington, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,sigma aldrich corporation,,US,,SAC-10-ARIN,,1
@@ -7399,7 +7403,7 @@ Skylink Fibernet Private Limited,984500CF0AC38E386C39,SKYLINK FIBERNET PRIVATE L
 "Skyworks Solutions, Inc",549300WZ3ORQ2BVKBD96,"Skyworks Solutions, Inc.",US,"20 Sylvan Road, 01801 Woburn, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,skyworks solutions inc,,US,,SS-2530-ARIN,,1
 Sleep Number Corporation,529900W0TZQLBT2DSS66,Sleep Number Corporation,US,"1001 Third Avenue South, 55404 Minneapolis, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,sleep number corporation,,US,,SNC-174-ARIN,,1
 "Slovak Telekom, a. s.",213800YZUFO288ITHS60,"Slovak Telekom, a.s.",SK,"Bajkalská 28, 817 62 Bratislava, SK",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,slovak telekom a s,,SK,17369,,http://www.telekom.sk,1
-Slovanet,097900CAKA0000122292,"Slovanet, a. s.",SK,"Galvaniho 19, 82104 Bratislava - mestská časť Ružinov, SK",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,slovanet a s,alt_name,SK,9464,,http://www.slovanet.net,1
+Slovanet,097900CAKA0000122292,"Slovanet, a. s.",SK,"Galvaniho 19, 821 04 Bratislava - mestská časť Ružinov, SK",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,slovanet a s,alt_name,SK,9464,,http://www.slovanet.net,1
 "Slovenske elektrarne, a.s.",549300U97W9KLUG0V074,"Slovenské elektrárne, a.s.",SK,"Pribinova 40, 811 09 Bratislava - mestská časť Ružinov, SK",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,slovenske elektrarne a s,,SK,,ORG-SEA8-RIPE,,1
 "Slovenske zeleznice, d.o.o.",213800I8RPBEOP3GUM65,"Slovenske železnice, d.o.o.",SI,"Kolodvorska ulica 011, 1000 Ljubljana, SI",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,slovenske zeleznice d o o,,SI,,ORG-SZD1-RIPE,,1
 "Slovensky plynarensky priemysel, a.s.",529900BJGD0X650NVB68,"Slovenský plynárenský priemysel, a.s.",SK,"Mlynské nivy 44/a, 825 11 Bratislava, SK",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,slovensky plynarensky priemysel a s,,SK,,ORG-SPPA1-RIPE,,1
@@ -7612,7 +7616,7 @@ Strato GmbH,391200NI7XX02EZ49K32,STRATO GmbH,DE,"Otto-Ostrowski-Straße 7, 10249
 "Stream-iT, s.r.o.",315700WUVDBO7HR3Z113,"Stream-iT, s.r.o.",CZ,"Pernerova 697/35, 186 00 Praha 8, CZ",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,stream it s r o,,CZ,18065,ORG-SS644-RIPE,http://www.stream-it.cz,1
 "Streaming Systems, LLC",254900AAR5OLTQB1F925,STREAMING SYSTEMS LLC,US,"5809 Via Drive, 78735 Austin, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,streaming systems llc,,US,29065,SSL-1129-ARIN,,1
 "Stredoslovenska energetika Holding, a. s.",315700JVJZISSJKXPT16,"Stredoslovenská energetika Holding, a.s.",SK,"Pri Rajčianke 8591/4B, 010 47 Žilina, SK",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,stredoslovenska energetika holding a s,,SK,,ORG-SEAS5-RIPE,,1
-"Stride Bank, National Association",549300O5WDIJU8S7OI05,"Stride Bank, National Association",US,"324 West Broadway Avenue, 73701 Enid, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,stride bank national association,,US,,CNBTCE-ARIN,,1
+"Stride Bank, National Association",549300O5WDIJU8S7OI05,"Stride Bank, National Association",US,"324 West Broadway Avenue, 73701 Enid, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,stride bank national association,,US,,CNBTCE-ARIN,,1
 Stryker Corporation,5493002F0SC4JTBU5137,STRYKER CORPORATION,US,"2825 AIRVIEW BOULEVARD, 49002 PORTAGE, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,stryker corporation,,US,,SC-3903-ARIN,,1
 "StubHub, Inc.",549300EBFYFLLCNBKE85,"StubHub, Inc.",US,"199 Fremont Street, 94105 San Francisco, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,stubhub inc,,US,,STUBH-4-ARIN,,1
 "Studio Lending Group, LLC",254900Z1O9WAPCJYUR54,"Studio Lending Group, LLC",US,"4700 Wilshire Boulevard, 90010 Los Angeles, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,studio lending group llc,,US,,SLGL-7-ARIN,,1
@@ -7642,7 +7646,7 @@ Sunnybrook Health Sciences Centre,549300Y7CBSBIJW8GB25,Sunnybrook Health Science
 Sunwest Bank,549300KRZPD4CJ340L77,Sunwest Bank,US,"10011 S Centennial Pkwy, 84070 Sandy, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,sunwest bank,,US,,SB-952-ARIN,,1
 Sunwest Federal Credit Union,254900F4CV5EF7UPS652,SunWest Federal Credit Union,US,"11839 N 28th Dr, 85029-3313 Phoenix, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,sunwest federal credit union,,US,,SFCU-11-ARIN,,1
 Suomen Osuuskauppojen Keskuskunta,743700MLC8GDGVPVJX55,Suomen Osuuskauppojen Keskuskunta,FI,"Fleminginkatu 34, FI-00510 HELSINKI, FI",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,suomen osuuskauppojen keskuskunta,,FI,,ORG-SOK5-RIPE,,1
-Supercell Oy,743700MSCHABJ4XW2532,Supercell Oy,FI,"Jätkäsaarenlaituri 1, FI-00180 HELSINKI, FI",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,supercell oy,,FI,,ORG-SO122-RIPE,,1
+Supercell Oy,743700MSCHABJ4XW2532,Supercell Oy,FI,"Jätkäsaarenlaituri 1, FI-00180 HELSINKI, FI",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,supercell oy,,FI,,ORG-SO122-RIPE,,1
 Superfund Asset Management GmbH,5493000YMLOEF5VK6419,Superfund Asset Management GmbH,AT,"Marc-Aurel-Straße 10-12, 1010 Wien, AT",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,superfund asset management gmbh,,AT,,ORG-QAMG1-RIPE,,1
 Superior Plus Corp.,52990059VEQM9RBM0045,Superior Plus Corp.,CA,"#401, 200 Wellington Street West, M5V 3C7 Toronto, CA",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,superior plus corp,,CA,,SPC-324-ARIN,,1
 "Supernus Pharmaceuticals, Inc.",549300GRM36VBKISYJ58,"SUPERNUS PHARMACEUTICALS, INC.",US,"9715 Key West Avenue, 20850 Rockville, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,supernus pharmaceuticals inc,,US,,SP-818-ARIN,,1
@@ -7661,7 +7665,7 @@ Svenljunga kommun,549300J75NR567YOT758,Svenljunga Kommun,SE,"Boråsvägen 13, 51
 Svenska Kraftnat,5493005K0KZ1463O4H23,Svenska Kraftnät,SE,"Box 1200, 172 24 Sundbyberg, SE",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,svenska kraftnat,,SE,,ORG-ABUS487-RIPE,,1
 Sveriges Riksbank,549300VLYM2XZE4FJF95,Sveriges Riksbank,SE,"Brunkebergstorg 11, 103 37 Stockholm, SE",ACTIVE,RESIDENT_GOVERNMENT_ENTITY,ISSUED,legal_exact,1.0,sveriges riksbank,,SE,,ORG-ABUS175-RIPE,,1
 Sveriges Television Aktiebolag,549300EC000QYVAT0X87,Sveriges Television Aktiebolag,SE,"Oxenstiernsgatan 26-34, 105 10 Stockholm, SE",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,sveriges television aktiebolag,,SE,,ORG-STA91-RIPE,,1
-Swagelok Company,5493007N8BUIE0L84D65,SWAGELOK COMPANY,US,"29500 Solon Road, 44139 Solon, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,swagelok company,,US,,SWAGEL-1-ARIN,,1
+Swagelok Company,5493007N8BUIE0L84D65,SWAGELOK COMPANY,US,"3958 BROWN PARK DR STE D, 43026 HILLIARD, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,swagelok company,,US,,SWAGEL-1-ARIN,,1
 Swarco UK & Ireland Ltd,529900ZWCGS4JHSS9M86,SWARCO UK & IRELAND LTD,GB,,ACTIVE,GENERAL,ISSUED,legal_exact,1.0,swarco uk and ireland ltd,,GB,,ORG-ITIU2-RIPE,,1
 Swedavia AB,529900ZERGNJBEQEX179,Swedavia AB,SE,,ACTIVE,GENERAL,ISSUED,legal_exact,1.0,swedavia ab,,SE,,ORG-ABUS351-RIPE,,1
 Swedbank AB,M312WZV08Y7LYUC71685,Swedbank AB,SE,,ACTIVE,GENERAL,ISSUED,legal_exact,1.0,swedbank ab,,SE,,ORG-SA1552-RIPE,,1
@@ -7692,7 +7696,7 @@ Symmetry Investments US LLC,549300POXWQLZSEOUF89,SYMMETRY INVESTMENTS US LLC,US,
 Syn hf,635400KNUVGJX3I1S518,Sýn hf.,IS,"Suðurlandsbraut 8, 108 Reykjavík, IS",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,syn hf,,IS,,ORG-IH2-RIPE,,1
 SynOption Pte. Ltd.,875500SX6OSZQTT3GL89,SYNOPTION PTE. LTD.,SG,"5 Shenton Way, UIC Building #10-01, 068808 Singapore, SG",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,synoption pte ltd,,SG,,ORG-SPLS1-AP-APNIC,,1
 Synamedia Limited,549300IKQDONP09EPP54,SYNAMEDIA LIMITED,GB,"51 Clivemont Road, SL6 7BZ Maidenhead, GB",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,synamedia limited,,GB,,ORG-NA320-RIPE,,1
-Synechron Inc.,549300MUU3E8J6UT8E60,"SYNECHRON, INC.",US,"11 Times Square, 10036 New York, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,synechron inc,,US,,ORG-SI9-AP-APNIC,,1
+Synechron Inc.,549300MUU3E8J6UT8E60,"SYNECHRON, INC.",US,"11 Times Square, 10036 New York, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,synechron inc,,US,,ORG-SI9-AP-APNIC,,1
 "Syngenta Crop Protection, LLC",549300V1GFKLSE5T3887,"SYNGENTA CROP PROTECTION, LLC",US,,ACTIVE,GENERAL,ISSUED,legal_exact,1.0,syngenta crop protection llc,,US,,SCP-42-ARIN,,1
 Synovus Financial Corp,549300EIUS8UN5JTLE54,SYNOVUS FINANCIAL CORP.,US,"33 W 14th Street, 31901 Columbus, US",INACTIVE,GENERAL,RETIRED,legal_exact,1.0,synovus financial corp,,US,,SFC-78-ARIN,,1
 SysUP IT GmbH & Co KG,984500B9F2DE5E45BE65,SysUP IT GmbH & Co KG,AT,"Herrgottwiesgasse 149, 8055 Graz, AT",INACTIVE,GENERAL,RETIRED,legal_exact,1.0,sysup it gmbh and co kg,,AT,,ORG-SHUH1-RIPE,,1
@@ -7829,7 +7833,7 @@ Taivalkosken kunta,743700GBJJPZQA3CZ656,Taivalkosken kunta,FI,"PL 25, FI-93401 T
 "Take-Two Interactive Software, Inc.",BOMSTHHJK882EWYX3334,"Take-Two Interactive Software, Inc.",US,"110 West 44th Street, 10036 New York, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,take two interactive software inc,,US,,ORG-TISI2-RIPE,,1
 Takeaway.com Central Core B.V.,724500KRDP4T5G8W5641,Takeaway.com Central Core B.V.,NL,"Piet Heinkade 61, 1019GM Amsterdam, NL",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,takeaway com central core b v,,NL,,ORG-TCCB3-RIPE,,1
 Takeda GmbH,549300SCYPK1NVBBMV24,TAKEDA GMBH,DE,"BYK-GULDEN-STRASSE 2, 78467 KONSTANZ, DE",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,takeda gmbh,active_only,DE,,ORG-TG174-RIPE,,1
-"Takeda Pharmaceuticals U.S.A., Inc.",549300W0D7WG0MRLHP67,"TAKEDA PHARMACEUTICALS U.S.A., INC.",US,"1 Takeda Parkway, 60015 Deerfield, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,takeda pharmaceuticals u s a inc,,US,,ORG-SPL13-RIPE,,1
+"Takeda Pharmaceuticals U.S.A., Inc.",549300W0D7WG0MRLHP67,"TAKEDA PHARMACEUTICALS U.S.A., INC.",US,"1 Takeda Parkway, 60015 Deerfield, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,takeda pharmaceuticals u s a inc,,US,,ORG-SPL13-RIPE,,1
 Talcott Resolution Life Insurance Company,8CE7JPU9IU72L3PPD756,TALCOTT RESOLUTION LIFE INSURANCE COMPANY,US,,ACTIVE,GENERAL,ISSUED,legal_exact,1.0,talcott resolution life insurance company,,US,,TRLI-ARIN,,1
 Tallahassee Memorial HealthCare Inc.,549300GN0KGRQWBJ8E65,"Tallahassee Memorial HealthCare, Inc.",US,"1300 Miccosukee Road, 32308 Tallahassee, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,tallahassee memorial healthcare inc,,US,,TMH-14-ARIN,,1
 Talley Inc.,254900A8TTXQWO35PG61,TALLEY INC.,US,"12976 Sandoval Street, 90670 Santa Fe Springs, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,talley inc,,US,,TALLE-13-ARIN,,1
@@ -8171,7 +8175,7 @@ Treibacher Industrie AG,529900WCBNTGLCBCVB39,TREIBACHER INDUSTRIE AG,AT,"Auer-vo
 Treml & Sturm Datentechnik GmbH,529900MNKR1Z5OFO3756,Treml & Sturm Datentechnik GmbH,DE,"Mühlheimer Straße 209, 63075 Offenbach am Main, DE",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,treml and sturm datentechnik gmbh,,DE,2286,,https://www.treml-sturm.de,1
 Trent University,549300SGPOZVJVJNJV16,Trent University,CA,"1600 West Bank Drive, K9J 7B8 Peterborough, CA",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,trent university,,CA,,TRENTU-ARIN,,1
 Tresides Asset Management GmbH,391200P0S7ZY09QGJP11,Tresides Asset Management GmbH,DE,"Stephanstr. 25, 70173 Stuttgart, DE",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,tresides asset management gmbh,,DE,,ORG-TAMG1-RIPE,,1
-Tri Counties Bank,549300W0YBCUV18HSR42,Tri Counties Bank,US,"63 Constitution Drive, 95973 Chico, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,tri counties bank,,US,,TCB-93-ARIN,,1
+Tri Counties Bank,549300W0YBCUV18HSR42,TRI COUNTIES BANK,US,"63 CONSTITUTION DR, 95973 CHICO, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,tri counties bank,,US,,TCB-93-ARIN,,1
 Tri-State Generation and Transmission Association Inc.,549300VDHNFNPADSSV98,"TRI-STATE GENERATION AND TRANSMISSION ASSOCIATION, INC.",US,"1100 West 116th Avenue, 80234 Westminster, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,tri state generation and transmission association inc,,US,,TGTA-1-ARIN,,1
 TriOptima AB,213800YD7WP4IMB52K89,TRIOPTIMA AB,SE,"FLEMINGGATAN 14, 112 26 STOCKHOLM, SE",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,trioptima ab,,SE,15777,ORG-TA914-RIPE,,1
 Trian Fund Management L.P.,7IOPMSFRGG5SGUS6F522,"TRIAN FUND MANAGEMENT, L.P.",US,"280 Park Avenue, 10017 New York, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,trian fund management l p,,US,,TRIAN-13-ARIN,,1
@@ -8264,7 +8268,7 @@ Ubezpieczeniowy Fundusz Gwarancyjny,2594006JILGRHSMQ5758,Ubezpieczeniowy Fundusz
 Ultradent Products Inc,5493008IPPIPG0T8AQ34,"ULTRADENT PRODUCTS, INC.",US,"505 WEST ULTRADENT DRIVE, 84095 SOUTH JORDAN, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,ultradent products inc,,US,,UP-92-ARIN,,1
 Umbrianet S.R.L.,815600D1A781E0BF6983,UMBRIANET S.R.L.,IT,"VIA LA LOUVIERE, 2/4, 06034 FOLIGNO, IT",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,umbrianet s r l,,IT,42513,ORG-UA13-RIPE,,1
 Umdasch Group AG,529900JXJZCW0P7BOI46,Umdasch Group AG,AT,"Josef-Umdasch-Platz 1, 3300 Amstetten (NÖ), AT",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,umdasch group ag,,AT,,ORG-UA207-RIPE,,1
-Umea kommun,213800L8QLC2422K9550,UMEÅ KOMMUN,SE,"SKOLGATAN 31A, 901 84 UMEÅ, SE",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,umea kommun,,SE,,ORG-UK9-RIPE,,1
+Umea kommun,213800L8QLC2422K9550,UMEÅ KOMMUN,SE,"SKOLGATAN 31A, 901 84 UMEÅ, SE",ACTIVE,GENERAL,PENDING_ARCHIVAL,legal_exact,1.0,umea kommun,,SE,,ORG-UK9-RIPE,,1
 "Under Armour, Inc.",549300D4549QKWETZ406,"UNDER ARMOUR, INC.",US,"101 PERFORMANCE DRIVE, 21230 Baltimore, US",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,under armour inc,,US,,UNDER-1-ARIN,,1
 UniCredit Bank Hungary Zrt,Y28RT6GGYJ696PMW8T44,UNICREDIT BANK HUNGARY ZRT.,HU,"SZABADSÁG TÉR 5-6, 1054 BUDAPEST, HU",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,unicredit bank hungary zrt,,HU,,ORG-UBHZ2-RIPE,,1
 UniCredit Bank d.d.,549300RGT0JMDJZKVG34,UNICREDIT BANK D.D.,BA,,ACTIVE,GENERAL,ISSUED,legal_exact,1.0,unicredit bank d d,,BA,,ORG-UBD2-RIPE,,1
@@ -8716,7 +8720,7 @@ Witzenmann GmbH,529900LRH0FA6AJ1YJ83,Witzenmann GmbH,DE,"Östliche Karl-Friedric
 Wm Morrison Supermarkets Limited,213800IN6LSRGTZSOS29,WM MORRISON SUPERMARKETS LIMITED,GB,,ACTIVE,GENERAL,ISSUED,legal_exact,1.0,wm morrison supermarkets limited,,GB,,ORG-WMSP1-RIPE,,1
 Wm. Wrigley Jr. CompaNY,Z88M4EWU0NI3QVOOIZ80,WM. WRIGLEY JR. COMPANY,US,"1132 West Blackhawk Street, 60642 Chicago, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,wm wrigley jr company,,US,,WWJ-ARIN,,1
 Wofford College,5493008WT46O3Q8SP712,Wofford College,US,"429 North Church Street, 29303 Spartanburg, US",ACTIVE,GENERAL,LAPSED,legal_exact,1.0,wofford college,,US,,WOFFOR-ARIN,,1
-Wojewodztwo Mazowieckie,259400VVTBE35T4B3F80,WOJEWÓDZTWO MAZOWIECKIE,PL,"WARSZAWA JAGIELLOŃSKA 26, 03-719 WARSZAWA, PL",ACTIVE,RESIDENT_GOVERNMENT_ENTITY,ISSUED,legal_exact,1.0,wojewodztwo mazowieckie,,PL,,ORG-WM106-RIPE,,1
+Wojewodztwo Mazowieckie,259400VVTBE35T4B3F80,WOJEWÓDZTWO MAZOWIECKIE,PL,"WARSZAWA Chmielna 85/87, 00-805 WARSZAWA, PL",ACTIVE,RESIDENT_GOVERNMENT_ENTITY,ISSUED,legal_exact,1.0,wojewodztwo mazowieckie,,PL,,ORG-WM106-RIPE,,1
 Wojewodztwo Pomorskie,259400LPV75ORLTE6A88,WOJEWÓDZTWO POMORSKIE,PL,"Gdańsk Okopowa 21/27, 80-810 Gdańsk, PL",ACTIVE,RESIDENT_GOVERNMENT_ENTITY,LAPSED,legal_exact,1.0,wojewodztwo pomorskie,,PL,,ORG-UMWP1-RIPE,,1
 Wolfpaw Data Centres Inc,549300IJ7UCI6GQ2Z884,WOLFPAW DATA CENTRES INC.,CA,,ACTIVE,GENERAL,LAPSED,legal_exact,1.0,wolfpaw data centres inc,,CA,,WOLFPA-1-ARIN,,1
 Wolseley UK Limited,213800ZPOJQGVD6FHB42,WOLSELEY UK LIMITED,GB,"2 KINGMAKER COURT, WARWICK TECHNOLOGY PARK, CV34 6DY WARWICK, GB",ACTIVE,GENERAL,ISSUED,legal_exact,1.0,wolseley uk limited,,GB,,ORG-WUL2-RIPE,,1
@@ -9341,13 +9345,13 @@ Advent International Corporation,549300IXPCRIG6GX2F40,"Advent International, L.P
 Aegean Airlines S.A.,213800VI8OH5EJM18L21,ΑΕΡΟΠΟΡΙΑ ΑΙΓΑΙΟΥ ΑΝΩΝΥΜΗ ΑΕΡΟΠΟΡΙΚΗ ΕΤΑΙΡΕΙΑ,GR,,ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,aegean airlines s a,,GR,,ORG-AA631-RIPE,,1
 Aegean Baltic Bank A.T.E.,213800TWSHPHH7ZH2P97,AEGEAN BALTIC BANK Α.Τ.Ε.,GR,"91, M. ALEXANDROU AND 25TH MARTIOU STR., 151 24 MAROUSI, GR",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,aegean baltic bank a t e,,GR,,ORG-ABBA4-RIPE,,1
 Agram Brokeri d.d.,529900T91VSVHHZD7N54,AGRAM Brokeri dioničko društvo za poslovanje vrijednosnim papirima,HR,"Ulica grada Vukovara 74, 10000 Zagreb, HR",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,agram brokeri d d,,HR,,ORG-AA690-RIPE,,1
-"AgriBank, FCB",I0JS1G88CFNZT8P31C22,"AGRIBANK, FARM CREDIT BANK",US,"30 East 7th Street, 55101 Saint Paul, US",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,agribank fcb,,US,,AGRIB-ARIN,,1
+"AgriBank, FCB",I0JS1G88CFNZT8P31C22,"AGRIBANK, FARM CREDIT BANK",US,"2 MERIDIAN CROSSINGS, 55423 RICHFIELD, US",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,agribank fcb,,US,,AGRIB-ARIN,,1
 Air Lease Corporation,5493004NW4M4P8TMMK63,SUMISHO AIR LEASE CORPORATION,US,"2000 Avenue of the Stars, 90067 Los Angeles, US",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,air lease corporation,,US,,ALC-130-ARIN,,1
 Akademia Humanistyczno-Ekonomiczna w Lodzi,259400J0AW43IFQ9F022,AKADEMIA HUMANISTYCZNO-EKONOMICZNA W ŁODZI,PL,"Łódź dr. Seweryna Sterlinga 26, 90-212 Łódź, PL",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,akademia humanistyczno ekonomiczna w lodzi,,PL,,ORG-WSHE1-RIPE,,1
 Al-Arafah Islami Bank Limited,549300ZK0FWOO3P5J254,AL-ARAFAH ISLAMI BANK PLC.,BD,"AL-ARAFAH TOWER, 63 , PURANA PALTAN, 1000 DHAKA, BD",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,al arafah islami bank limited,,BD,,ORG-AIBL1-AP-APNIC,,1
 Alion Science and Technology Corporation,5493003ITP0M5GD4XN85,HII MISSION TECHNOLOGIES CORP.,US,"1750 Tysons Boulevard, 22102 McLean, US",ACTIVE,GENERAL,LAPSED,other_name_exact,0.95,alion science and technology corporation,,US,,AST-45-ARIN,,1
 Alizz Islamic Bank SAOC,254900B00W9GGB9LNO81,بنك العز الاسلامي,OM,,ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,alizz islamic bank saoc,,OM,,ORG-AIBS2-RIPE,,1
-All Interactive Distribution,984500637979EASA9466,The Trustee for THE SHERARD KINGSTON TRUST,AU,"20 CENTRAL PARK AVE, 4214 ASHMORE, AU",ACTIVE,GENERAL,LAPSED,other_name_exact,0.95,all interactive distribution,,AU,,ORG-AID1-AP-APNIC,,1
+All Interactive Distribution,984500637979EASA9466,The Trustee for THE SHERARD KINGSTON TRUST,AU,"20 CENTRAL PARK AVE, 4214 ASHMORE, AU",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,all interactive distribution,,AU,,ORG-AID1-AP-APNIC,,1
 Alldata Card Services India Llp,254900K25B66IRFH2745,BREAD FINANCIAL GLOBAL SOLUTIONS INDIA LLP,IN,,ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,alldata card services india llp,,IN,,@aut-150655-APNIC,,1
 Allen Career Institute,335800RIKDHS88YXC678,L.N. CAREER INSTITUTE,IN,"E-18, Road no 1, Electronic complex-IPIA, 324005 KOTA, IN",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,allen career institute,,IN,,@aut-132926-APNIC,,1
 Alliance for a Green Revolution in Africa,5493007ICNUK9D0S2257,AGRA,KE,"PO BOX 66773, 00800 NAIROBI, KE",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,alliance for a green revolution in africa,,KE,,ORG-AFAG1-AFRINIC,,1
@@ -9412,6 +9416,7 @@ Besser Company,25490047ZL3600GZP128,Besser Company USA,US,"801 Johnson St, 49707
 Beyond Securities Public Company Limited,254900O5GINL4N42A448,บริษัท หลักทรัพย์ บียอนด์ จำกัด (มหาชน),TH,"548 อาคาร วัน ซิตี้ เซ็นเตอร์ ชั้น 56 ถนน, 10330 กรุงเทพมหานคร, TH",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,beyond securities public company limited,issued_only,TH,,ORG-BSPC2-AP-APNIC,,1
 Bill & Melinda Gates Foundation,254900958LQ75NB9GC08,Gates Foundation,US,"PO Box 23350, 98102-0650 Seattle, US",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,bill and melinda gates foundation,general_entity,US,27840,,https://www.gatesfoundation.org/,1
 BioClinica India Private Limited,984500FJ8ID07C939996,QINECSA SOLUTIONS INDIA PRIVATE LIMITED,IN,"Silver Spirit Tech Park, No 317(P) (PII) 318 Hebbal Industrial Area, 570016 Mysore, IN",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,bioclinica india private limited,,IN,,ORG-BIPL7-AP-APNIC,,1
+Black Hills Corporation,3MGELCRSTNSAMJ962671,BRIGHT HORIZON ENERGY CORPORATION,US,"7001 Mt. Rushmore Road, 57702 Rapid City, US",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,black hills corporation,,US,,BLACK-90-ARIN,,1
 Blue Lotus Support Services Pvt Ltd,9845007FDBL511A74D93,BLUE LOTUS SUPPORT SERVICES PRIVATE LIMITED,IN,,ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,blue lotus support services pvt ltd,,IN,19481,@aut-132556-APNIC,http://www.bluelotusservices.com,1
 Bluebonnet Fiber,254900FZUUBW9CZ2KX43,"CIOMPERLIK ENTERPRISES, LLC.",US,"4040 BROADWAY, 78209 SAN ANTONIO, US",ACTIVE,GENERAL,LAPSED,other_name_exact,0.95,bluebonnet fiber,,US,42235,CEL-239-ARIN,,1
 "Bluefin Trading, LLC",MQYWO6Z3UE51YVCIZM39,"BLUEFIN CAPITAL MANAGEMENT, LLC",US,"41 MADISON AVENUE, 36TH FLOOR, 10010 NEW YORK, US",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,bluefin trading llc,,US,,BTL-35-ARIN,,1
@@ -9444,6 +9449,7 @@ CLOUDHELIX LIMITED,9845007AK8542BHC0385,EKCO CLOUD AND SECURITY LIMITED,GB,,ACTI
 CMRBank (LLC),253400LJ7GXJX909VX74,ЦМРБанк (общество с ограниченной ответственностью),RU,"УЛ. ПАЛИХА, Д. 10, СТР. 7, 127055 Москва, RU",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,cmrbank,,RU,,ORG-BFIS4-RIPE,,1
 "CNCITY energy CO.,LTD",988400K72RQN1AS00512,씨엔씨티에너지주식회사,KR,"대전광역시 중구 유등천동로 762(중촌동), 34800 Daejeon Metropolitan City, KR",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,cncity energy co ltd,,KR,,@aut-18311-APNIC,,1
 COM VISION (INDIA) PRIVATE LIMITED,33580045JUAS3MMU8I98,COM VISION (INDIA) LIMITED,IN,"39, HARTRON COMPLEX, 122015 GURGAON, IN",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,com vision private limited,,IN,,@aut-154098-APNIC,,1
+COMPANY3 METHOD INDIA PRIVATE LIMITED,254900IE4Y7PYH0E7K06,COMPANY3 STUDIOS INDIA PRIVATE LIMITED,IN,"7th Floor, Wing 2, Cluster D, EON IT, 411014 Pune, IN",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,company3 method india private limited,,IN,,@aut-136351-APNIC,,1
 COMPENSA TOWARZYSTWO UBEZPIECZEN SPOLKA AKCYJNA VIENNA INSURANCE GROUP,259400LUPWM9VS8E5M86,"""COMPENSA TOWARZYSTWO UBEZPIECZEŃ SPÓŁKA AKCYJNA VIENNA INSURANCE GROUP""",PL,"WARSZAWA ALEJE JEROZOLIMSKIE 162, 02-342 WARSZAWA, PL",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,compensa towarzystwo ubezpieczen spolka akcyjna vienna insurance group,,PL,,ORG-CS51-RIPE,,1
 CONECTA WIRELESS S.L.,95980082T10GF3K5DA59,CONECTA WIRELESS SL,ES,"Pl. FRances Macià núm. 4, piso 3-2, 08021 Barcelona, ES",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,conecta wireless s l,,ES,,ORG-CWS3-RIPE,,1
 CYBERDYNE Inc.,353800TAV73NFHMEXJ39,CYBERDYNE株式会社,JP,,ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,cyberdyne inc,,JP,,@aut-59115-JPNIC,,1
@@ -9504,7 +9510,7 @@ DATAWAYS S.A.,984500CHE1536NBC6A18,DATAWAYS ANΩNYMH ETAIPIA ΣΥΣΤΗΜΑΤΩ�
 DBS Bank (Taiwan) Ltd,5493004105XIKMNI2D49,星展(台灣)商業銀行股份有限公司,TW,"15F AND 17F, NO. 32 AND 36, 110 TAIPEI, TW",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,dbs bank ltd,,TW,,@aut-152628-APNIC,,1
 DDR Corp.,W2AVA6SODOQ1LCYJQR54,SITE CENTERS CORP.,US,"4400 EASTON COMMONS WAY, 43219 COLUMBUS, US",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,ddr corp,,US,,DDR-4-ARIN,,1
 DELO Casopisno Zaloznisko Podjetje d.o.o.,315700PJOFJEMQDFQX40,"Delo, medijska hiša d.o.o.",SI,"Likozarjeva ulica 001, 1000 LJUBLJANA, SI",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,delo casopisno zaloznisko podjetje d o o,,SI,,ORG-DDD1-RIPE,,1
-DELUXE ENTERTAINMENT SERVICES INDIA PRIVATE LIMITED,254900IE4Y7PYH0E7K06,COMPANY3 METHOD INDIA PRIVATE LIMITED,IN,"7th Floor, Wing 2, Cluster D, EON IT, 411014 Pune, IN",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,deluxe entertainment services india private limited,,IN,,ORG-DESI1-AP-APNIC,,1
+DELUXE ENTERTAINMENT SERVICES INDIA PRIVATE LIMITED,254900IE4Y7PYH0E7K06,COMPANY3 STUDIOS INDIA PRIVATE LIMITED,IN,"7th Floor, Wing 2, Cluster D, EON IT, 411014 Pune, IN",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,deluxe entertainment services india private limited,,IN,,ORG-DESI1-AP-APNIC,,1
 DIAS SA,213800YI1E99G9IXJ149,ΔΙΑΣ ΑΝΩΝΥΜΟΣ ΒΙΟΜΗΧΑΝΙΚΗ ΚΑΙ ΕΜΠΟΡΙΚΗ ΕΤΑΙΡΕΙΑ ΠΑΡΑΓΩΓΗΣ ΚΑΙ ΕΚΜΕΤΑΛΛΕΥΣΗΣ ΙΧΘΥΟΚΑΛΛΙΕΡΓΕΙΩΝ,GR,,ACTIVE,GENERAL,LAPSED,other_name_exact,0.95,dias sa,,GR,,ORG-ISS21-RIPE,,1
 DQE Communications LLC,254900L9NWYTN68BTE74,GI DI Vertigo Acquisition LLC,US,"45 S. 23RD ST., 15203 PITTSBURGH, US",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,dqe communications llc,,US,23036,DCL-689-ARIN,http://www.dqecom.com,1
 DSS OPERATOR SPOLKA AKCYJNA,2594000RCJYM00XSHJ39,DSS OPERATOR SPÓŁKA AKCYJNA,PL,"WROCŁAW REDYCKA 71, 51-169 WROCŁAW, PL",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,dss operator spolka akcyjna,,PL,,ORG-FSZO11-RIPE,,1
@@ -9728,7 +9734,7 @@ KOREA GAS CORPORATION,988400TFZILHBD5M3R71,한국가스공사,KR,"대구광역�
 "KOREA INVESTMENT VALUE ASSET MANAGEMENT Co., Ltd.",9884005RA1D0UXQPTP83,한국투자밸류자산운용(주),KR,"서울특별시 영등포구 국제금융로2길 28, 07325 Seoul, KR",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,korea investment value asset management co ltd,,KR,,@aut-131845-APNIC,,1
 KRAFTON INC,988400CE024EWSCICK17,주식회사 크래프톤,KR,"서울특별시 강남구 테헤란로 231(역삼동), 06142 Seoul, KR",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,krafton inc,,KR,,@aut-18321-APNIC,,1
 KSB CB CJSC,253400UB8VXT708U1C76,"""КСБ Коммерциялык Банк"" Жабык акционердик коому",KG,"68, Baytik Baatyra Street, 720005 Bishkek, KG",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,ksb cb cjsc,,KG,,ORG-KSBC2-RIPE,,1
-"KYOBO Life Insurance Co., Ltd.",988400Y298KYBHWRBS28,교보생명보험 (주),KR,"서울특별시 종로구 종로 1 (종로1가), 03154 Seoul, KR",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,kyobo life insurance co ltd,,KR,,@aut-9968-APNIC,,1
+"KYOBO Life Insurance Co., Ltd.",988400Y298KYBHWRBS28,교보생명보험 (주),KR,"서울특별시 종로구 종로 1 (종로1가), 03154 Seoul, KR",ACTIVE,GENERAL,LAPSED,other_name_exact,0.95,kyobo life insurance co ltd,,KR,,@aut-9968-APNIC,,1
 "Kakaku.com, Inc.",353800KA15Y0DCPWYY65,株式会社カカクコム,JP,,ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,kakaku com inc,,JP,14745,@aut-59123-JPNIC,http://corporate.kakaku.com/?lang=en,1
 KakaoBank Corp.,988400VAVCFSK6VF9Q87,주식회사 카카오뱅크,KR,"성남시 분당구 분당내곡로 131, 11층, 13529 Gyeonggi-do, KR",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,kakaobank corp,,KR,,@aut-38667-APNIC,,1
 Kapital Life Insurance LLC,253400LSNPK7L5DBP047,"Общество с ограниченной ответственностью ""Капитал Лайф Страхование Жизни""",RU,"Кадашёвская набережная, д. 30, 115035 Москва, RU",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,kapital life insurance llc,,RU,,ORG-LA1131-RIPE,,1
@@ -9927,7 +9933,7 @@ PJS SCBP Primsotsbank,253400URAPVQ3J1HQG33,"Публичное акционер�
 "PJSC ""EVRAZ""",25340007CAJLLJ6YBV26,"Публичное акционерное общество ""ЕВРАЗ""",RU,"ул. Беловежская, д.4, 121353 Москва, RU",ACTIVE,GENERAL,LAPSED,other_name_exact,0.95,pjsc evraz,,RU,,ORG-JNTI1-RIPE,,1
 PJSC Aeroflot,253400MSLG0NS4C3NB96,"публичное акционерное общество ""Аэрофлот - российские авиалинии""",RU,"ул. Арбат, д. 1, 119019 Москва, RU",ACTIVE,GENERAL,LAPSED,other_name_exact,0.95,pjsc aeroflot,,RU,,ORG-AA48-RIPE,,1
 PJSC Bank ZENIT,253400NT4MB307747N58,Банк ЗЕНИТ (публичное акционерное общество),RU,"Одесская ул., д.2, 117638 Москва, RU",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,pjsc bank zenit,,RU,,ORG-BZ1-RIPE,,1
-PJSC Finstar Bank,253400WE18BBLQFEX189,"Публичное акционерное общество ""ФИНСТАР БАНК""",RU,"ул. Черниговская, д. 8, лит. А, 196084 Санкт-Петербург, RU",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,pjsc finstar bank,,RU,,ORG-SPIJ1-RIPE,,1
+PJSC Finstar Bank,253400WE18BBLQFEX189,"Публичное акционерное общество ""ФИНКОРП БАНК""",RU,"ул. Черниговская, д. 8, лит. А, 196084 Санкт-Петербург, RU",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,pjsc fincorp bank,whois_name,RU,,ORG-SPIJ1-RIPE,,1
 PJSC KOKS,253400W0HM7021ZSNP94,"Публичное акционерное общество ""Кокс""",RU,"9, 2-й Верхний Михайловский проезд, 115419 Москва, RU",ACTIVE,GENERAL,LAPSED,other_name_exact,0.95,pjsc koks,,RU,,ORG-JK39-RIPE,,1
 PJSC NICO-BANK,2534000ND6AY20VNR640,"ПУБЛИЧНОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО ""НОВЫЙ ИНВЕСТИЦИОННО-КОММЕРЧЕСКИЙ ОРЕНБУРГСКИЙ БАНК РАЗВИТИЯ ПРОМЫШЛЕННОСТИ""",RU,"улица Правды, д. 14, 460000 Оренбург, RU",ACTIVE,GENERAL,LAPSED,other_name_exact,0.95,pjsc nico bank,,RU,,ORG-JN10-RIPE,,1
 PJSC NLMK,213800913TPW32I84456,"ПУБЛИЧНОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО ""НОВОЛИПЕЦКИЙ МЕТАЛЛУРГИЧЕСКИЙ КОМБИНАТ""",RU,"2, METALLURGOV SQ, 398040 LIPETSK, RU",ACTIVE,GENERAL,LAPSED,other_name_exact,0.95,pjsc nlmk,,RU,,ORG-ON35-RIPE,,1
@@ -9973,7 +9979,7 @@ Projekt IP d.o.o.,984500EH7CI60AKS4B69,"PROJEKT IP, sodobne IP komunikacije d.o.
 Prudential Vietnam Assurance Private limited,2138005CFOQ81HKLI320,TNHH BẢO HIỂM NHÂN THỌ PRUDENTIAL VIỆT NAM,VN,,ACTIVE,GENERAL,LAPSED,other_name_exact,0.95,prudential vietnam assurance private limited,,VN,,@aut-131354-APNIC,,1
 "Przedsiebiorstwo ""PROMAX"" Spolka Jawna Zofia Formanek-Okroj, Wieslaw Okroj",2594007PW372CKT6LT38,"Przedsiębiorstwo ""PROMAX"" Spółka Jawna Zofia Fórmanek-Okrój, Wiesław Okrój",PL,"Ostrów Wielkopolski Wolności 19 19, 63-400 Ostrów Wielkopolski, PL",ACTIVE,GENERAL,LAPSED,other_name_exact,0.95,przedsiebiorstwo promax spolka jawna zofia formanek okroj wieslaw okroj,,PL,,ORG-PSJZ1-RIPE,,1
 Przedsiebiorstwo Panstwowe Porty Lotnicze,259400R0M5ERATXE5H76,POLSKIE PORTY LOTNICZE SPÓŁKA AKCYJNA,PL,"WARSZAWA KOMITETU OBRONY ROBOTNIKÓW 49, 02-146 WARSZAWA, PL",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,przedsiebiorstwo panstwowe porty lotnicze,,PL,,ORG-PPPL1-RIPE,,1
-Pubali Bank Limited,254900FW8U6F3HND5R90,PUBALI BANK PLC.,BD,"26 Dilkusha Commercial Area, 1000 Dhaka, BD",ACTIVE,GENERAL,LAPSED,other_name_exact,0.95,pubali bank limited,,BD,,ORG-PBL8-AP-APNIC,,1
+Pubali Bank Limited,254900FW8U6F3HND5R90,PUBALI BANK PLC.,BD,"26 Dilkusha Commercial Area, 1000 Dhaka, BD",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,pubali bank limited,,BD,,ORG-PBL8-AP-APNIC,,1
 Public Joint-Stock Commercial Bank Primorye,25340019U0SFT4YC9G79,"акционерный коммерческий банк ""Приморье"" (публичное акционерное общество)",RU,"улица Светланская, дом 47, 690091 Владивосток, RU",ACTIVE,GENERAL,LAPSED,other_name_exact,0.95,public joint stock commercial bank primorye,,RU,,ORG-JCBP1-RIPE,,1
 "Public Joint-stock company commercial Bank ""Center-invest""",253400SS8GB8PCHA8M26,"Публичное акционерное общество коммерческий банк ""Центр-инвест""",RU,"пр-кт Соколова, д. 62, 344000 Ростов-на-Дону, RU",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,public joint stock company commercial bank center invest,,RU,,ORG-PJCC2-RIPE,,1
 Q4NET SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA,259400L0SQJQMS9DJQ98,Q4NET SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ,PL,"Wrocław al. Karkonoska 59, 53-015 Wrocław, PL",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,q4net spolka z ograniczona odpowiedzialnoscia,,PL,,ORG-QSZO4-RIPE,,1
@@ -10026,7 +10032,7 @@ SPAN d.d.,747800L0D5F39CX8NA43,SPAN dioničko društvo za projektiranje informac
 SSM Health Care,5493000QP6H63JFPC580,SSM Health Care Corporation,US,"10101 Woodfield Lane, 63132 Saint Louis, US",ACTIVE,GENERAL,LAPSED,other_name_exact,0.95,ssm health care,,US,,SHC-4-ARIN,,1
 STANBIC IBTC BANK PLC,549300NIVXF92ZIOVW61,STANBIC IBTC BANK LTD,NG,,ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,stanbic ibtc bank plc,,NG,,ORG-SIBP1-AFRINIC,,1
 STO AS,636700TNT60IPWD5P990,STØ AS,NO,"Biskop Gunnerus' gate 14A, 0185 Oslo, NO",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,sto as,,NO,,ORG-BBA146-RIPE,,1
-STOPANSKA BANKA AD SKOPJE,549300YJCGVJY9R30103,СТОПАНСКА БАНКА АД - СКОПЈЕ,MK,"11 OKTOMVRI 7, 1000 SKOPJE, MK",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,stopanska banka ad skopje,,MK,,ORG-SBAS10-RIPE,,1
+STOPANSKA BANKA AD SKOPJE,549300YJCGVJY9R30103,СТОПАНСКА БАНКА АД - СКОПЈЕ,MK,"11 OKTOMVRI 7, 1000 SKOPJE, MK",ACTIVE,GENERAL,PENDING_ARCHIVAL,other_name_exact,0.95,stopanska banka ad skopje,,MK,,ORG-SBAS10-RIPE,,1
 STUDENAC d.o.o.,747800C0A976LZT2F635,STUDENAC društvo s ograničenom odgovornošću za trgovinu i proizvodnju,HR,"Četvrt Ribnjak 17, 21310 Omiš, HR",ACTIVE,GENERAL,LAPSED,other_name_exact,0.95,studenac d o o,,HR,,ORG-SD354-RIPE,,1
 SUHYUP BANK,9884007XHIYD533HQV15,수협은행,KR,"서울특별시 송파구 오금로 62 (신천동), 05510 Seoul, KR",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,suhyup bank,,KR,,@aut-18294-APNIC,,1
 SUNRISE COMPUTERS,984500BBA4C2D7E5CA57,LAL KUMAR SINGH,IN,"201, 110019 Delhi, IN",ACTIVE,SOLE_PROPRIETOR,ISSUED,other_name_exact,0.95,sunrise computers,,IN,,@aut-138303-APNIC,,1
@@ -10069,7 +10075,7 @@ Soka University,5493008RCT2Z2FK4C276,学校法人　創価大学,JP,"1-236 Tangi
 Sonangol,254900JSN3Z8XJUIC270,"Sociedade Nacional de Combustíveis de Angola, Empresa Pública – Sonangol, E.P.",AO,"Rua Rainha Ginga, 29-31, 1316 Luanda, AO",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,sonangol,,AO,13896,ORG-SA61-AFRINIC,,1
 Sony Corporation of Hong Kong Limited,213800WIQT3UIJRW6491,新力(香港)有限公司,HK,,ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,sony corporation of hong kong limited,,HK,,ORG-SCOH1-AP-APNIC,,1
 South Florida Educational Federal Credit Union,549300GL556PQ7WG0G08,EDUCATIONAL FEDERAL CREDIT UNION,US,"7800 SW 117th Avenue, 33183 Miami, US",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,south florida educational federal credit union,,US,,SFEFCU-ARIN,,1
-Southeast Bank Limited,254900ZKUGDRQBO9MT80,SOUTHEAST BANK PLC.,BD,,ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,southeast bank limited,,BD,,ORG-SBL1-AP-APNIC,,1
+Southeast Bank Limited,254900ZKUGDRQBO9MT80,SOUTHEAST BANK PLC.,BD,,ACTIVE,GENERAL,LAPSED,other_name_exact,0.95,southeast bank limited,,BD,,ORG-SBL1-AP-APNIC,,1
 Spartan Stores Inc.,549300TV3QCCSQLF5X16,SPARTANNASH COMPANY,US,"3410 BELLE CHASE WAY, 48911 LANSING, US",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,spartan stores inc,,US,,SPARTA-ARIN,,1
 Special Broadcasting Services Corporation,984500AC4071CZEX4F97,SPECIAL BROADCASTING SERVICE CORPORATION,AU,"14 HERBERT STREET, 2064 ARTARMON, AU",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,special broadcasting services corporation,,AU,,ORG-SBSC1-AP-APNIC,,1
 Spectrum Health,5493002M6WR7Y63L2862,COREWELL HEALTH,US,"100 COREWELL DRIVE NW, 49503 GRAND RAPIDS, US",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,spectrum health,,US,,SPECT-19-ARIN,,1
@@ -10190,6 +10196,7 @@ Wojskowa Akademia Techniczna im. Jaroslawa Dabrowskiego,2594003OY9A0EURHGS11,WOJ
 Woodruff Arts Center,2549004QO3D2Y2O71396,"ROBERT W. WOODRUFF ARTS CENTER, INC.",US,"1280 Peachtree Street, NE, 30309-3502 Atlanta, US",ACTIVE,GENERAL,LAPSED,other_name_exact,0.95,woodruff arts center,,US,,RWWAC-ARIN,,1
 "World Kitchen, LLC",549300SCJSB2CIKJI662,"Corelle Brands, LLC",US,"9525 West Bryn Mawr Avenue, 60018 Rosemont, US",ACTIVE,GENERAL,LAPSED,other_name_exact,0.95,world kitchen llc,,US,,WORLD-79-ARIN,,1
 Wyzsza Szkola Przedsiebiorczosci i Administracji w Lublinie,2594005QIH3G2PJS4N50,WYŻSZA SZKOŁA PRZEDSIĘBIORCZOŚCI I ADMINISTRACJI W LUBLINIE,PL,"LUBLIN BURSAKI 12, 20-150 LUBLIN, PL",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,wyzsza szkola przedsiebiorczosci i administracji w lublinie,,PL,,ORG-WSPA1-RIPE,,1
+XP Investimentos CCTVM S/A,549300CO4Q7A6U0PDU26,"XP INVESTIMENTOS CORRETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS S/A",BR,"PR BOTAFOGO 00501, 22250-911 RIO DE JANEIRO, BR",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,xp investimentos cctvm s a,,BR,23693,,https://www.xpi.com.br/,1
 XPO LOGISTICS INC,54930096DB9LCLPN7H13,"XPO, INC.",US,"5 American Lane, 06831 Greenwich, US",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,xpo logistics inc,,US,,XL-90-ARIN,,1
 ZIM INTEGRATED SHIPPING SERVICES LTD,21380089EIJRELKAIL21,"צים שירותי ספנות משולבים בע""מ",IL,"9 SAKHAROV ANDRE, 3190500 HAIFA, IL",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,zim integrated shipping services ltd,,IL,,ORG-ZISS2-RIPE,,1
 Zagrebacka banka d.d.,PRNXTNXHBI0TSY1V8P17,ZAGREBAČKA BANKA DIONIČKO DRUŠTVO,HR,"Trg bana Josipa Jelačića 10, 10000 Zagreb, HR",ACTIVE,GENERAL,ISSUED,other_name_exact,0.95,zagrebacka banka d d,,HR,,ORG-ZBD1-RIPE,,1
@@ -10274,6 +10281,7 @@ Voneus Ltd,25490011UMF455LY2D93,Voneus Limited,GB,,ACTIVE,GENERAL,LAPSED,legal_c
 Web Werks India Pvt. Ltd.,335800L9D3JK7OEDDO27,WEB WERKS INDIA PRIVATE LIMITED,IN,,ACTIVE,GENERAL,ISSUED,legal_core,0.9,web werks india,,IN,,@family-28128,,8
 Athenahealth,5493004JZ4RQIZBHP241,"ATHENAHEALTH, INC.",US,"311 Arsenal Street, 02472 Watertown, US",ACTIVE,GENERAL,LAPSED,legal_core,0.9,athenahealth,,US,,ATHEN-1-ARIN,,7
 Atman Sp. z o.o.,259400FHXBM2CTPXPQ87,"""ATMAN"" SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",PL,"Warszawa Grochowska 21 A, 04-186 Warszawa, PL",ACTIVE,GENERAL,ISSUED,legal_core,0.9,atman,,PL,1540,ORG-AS25-RIPE,https://atman.pl,7
+"CDK Global, LLC",5493000L10CYRTHIJ385,CDK GLOBAL II LLC,US,"1950 Hassell Road, 60169 Hoffman Estates, US",ACTIVE,GENERAL,LAPSED,legal_core,0.9,cdk global,,US,,ADS-17-ARIN,,7
 Claranet SAS,969500VV80DM5ZLBG717,CLARANET,FR,"2 RUE DES LANDELLES, 35510 CESSON-SEVIGNE, FR",ACTIVE,GENERAL,ISSUED,legal_core,0.9,claranet,,FR,34245,ORG-CF1-RIPE,,7
 CoreSite,549300PBIMJB4H4UCK56,"CORESITE, L.P.",US,"1001 17th Street, 80202 Denver, US",ACTIVE,GENERAL,LAPSED,legal_core,0.9,coresite,,US,34,COWIL-ARIN,http://www.coresite.com,7
 Cyber_Folks S.A.,259400I7J8I4F638KS93,CYBER_FOLKS SPÓŁKA AKCYJNA,PL,"POZNAŃ WIERZBIĘCICE 1B, 61-569 POZNAŃ, PL",ACTIVE,GENERAL,ISSUED,legal_core,0.9,cyber_folks,active_only,PL,,ORG-OSZO10-RIPE,,7
@@ -10605,7 +10613,7 @@ MBH Bank Nyrt.,3H0Q3U74FVFED2SHZT16,MBH Bank Nyilvánosan Működő Részvényt�
 MEMX,254900ZJZM9RSYHE7D79,MEMX LLC,US,"525 Washington Blvd., 07310 Jersey City, US",ACTIVE,GENERAL,ISSUED,legal_core,0.9,memx,,US,,MHL-173-ARIN,,2
 MERCY MEDICAL CENTER,549300EOGE63CO475F54,"Mercy Medical Center, Inc.",US,,ACTIVE,GENERAL,LAPSED,legal_core,0.9,mercy medical center,,US,,MMC-118-ARIN,,2
 ML Consultancy,724500TPHPUEEK12GT61,ML Consultancy B.V.,NL,"Lintermansstraat 17, 5211ZW 's-Hertogenbosch, NL",ACTIVE,GENERAL,ISSUED,legal_core,0.9,ml consultancy,,NL,,ORG-MC3-RIPE,,2
-MSC Inc,5493004YAVTRAU6GC643,MSC LLC,US,"1288 Ala Moana Boulevard, 96814 Honolulu, US",ACTIVE,GENERAL,LAPSED,legal_core,0.9,msc,,US,,MSCIN-1-ARIN,,2
+MSC Inc,5493004YAVTRAU6GC643,MSC LLC,US,"1288 ALA MOANA, SUITE 208, 96814 HONOLULU, US",ACTIVE,GENERAL,ISSUED,legal_core,0.9,msc,,US,,MSCIN-1-ARIN,,2
 Macquarie Bank,4ZHCHI4KYZG2WVRT8631,MACQUARIE BANK LIMITED,AU,"Level 1, 1 Elizabeth Street, 2000 SYDNEY, AU",ACTIVE,GENERAL,ISSUED,legal_core,0.9,macquarie bank,general_entity,AU,,ORG-MB2-AP-APNIC,,2
 Marex Financial Ltd,5493003EETVWYSIJ5A20,MAREX FINANCIAL,GB,"155 Bishopsgate, EC2M 3TQ London, GB",ACTIVE,GENERAL,ISSUED,legal_core,0.9,marex financial,,GB,,ORG-MFL12-RIPE,,2
 Margo Networks Pvt Ltd,335800HLKEDW4IY8TK06,MARGO NETWORKS PRIVATE LIMITED,IN,"118, VEENA DALWAI, INDUSTRIAL ESTATE,, 400102 MUMBAI, IN",ACTIVE,GENERAL,LAPSED,legal_core,0.9,margo networks,,IN,20450,@family-70535,https://sugarboxnetworks.com/,2
@@ -10749,7 +10757,7 @@ i2k2 Networks Pvt Ltd,648800R4CCDHCBR29K23,I2K2 NETWORKS PRIVATE LIMITED,IN,"B-5
 """Forcom Sp. z o.o.""",259400TB0BC3RJWHUA65,"""FORCOM"" SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",PL,"POZNAŃ GAJOWA 6, 60-815 POZNAŃ, PL",ACTIVE,GENERAL,ISSUED,legal_core,0.9,forcom,,PL,,ORG-SZO9-RIPE,,1
 """NOWA ERA"" Sp. z o.o.",259400OTTGZEP93DWU98,"""NOWA ERA"" SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",PL,"Warszawa Aleje Jerozolimskie 146D, 02-305 Warszawa, PL",ACTIVE,GENERAL,ISSUED,legal_core,0.9,nowa era,,PL,,ORG-NA1253-RIPE,,1
 """OPONEO.pl S.A.""",2594002C0DGL8KBA5491,OPONEO.PL Spółka Akcyjna,PL,"Bydgoszcz Podleśna 17, 85-145 Bydgoszcz, PL",ACTIVE,GENERAL,ISSUED,legal_core,0.9,oponeo pl,,PL,,ORG-OA235-RIPE,,1
-"""T-Systems Polska Sp. z o.o.""",5299004R3VM1MWMFG855,T - SYSTEMS POLSKA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ,PL,"ŚWIĘTEGO ANTONIEGO 7, 50-073 WROCŁAW, PL",ACTIVE,GENERAL,LAPSED,legal_core,0.9,t systems polska,,PL,,ORG-TA83-RIPE,,1
+"""T-Systems Polska Sp. z o.o.""",5299004R3VM1MWMFG855,T - SYSTEMS POLSKA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ,PL,"ŚWIĘTEGO ANTONIEGO 7, 50-073 WROCŁAW, PL",INACTIVE,GENERAL,RETIRED,legal_core,0.9,t systems polska,,PL,,ORG-TA83-RIPE,,1
 24/7 Customer Pvt. Ltd.,33580027LUSB82G7E603,24/7 CUSTOMER PRIVATE LIMITED,IN,"PRESTIGE TECH PLATINA -2, 560087 BANGALORE, IN",ACTIVE,GENERAL,ISSUED,legal_core,0.9,24 7 customer,,IN,,@aut-133228-APNIC,,1
 24sata doo,52990020S5YXVDLZHP40,24sata d.o.o.,HR,"Oreskoviceva 6H/1, 10000 Zagreb, HR",ACTIVE,GENERAL,LAPSED,legal_core,0.9,24sata,,HR,,ORG-AA465-RIPE,,1
 "280, Inc.",254900CKS1MNVKU3VG07,THE 280 LLC,US,"28 BRIDGESIDE BLVD, 29464 MT PLEASANT, US",ACTIVE,GENERAL,LAPSED,legal_core,0.9,280,,US,,280INC-ARIN,,1
@@ -10903,7 +10911,7 @@ Afriso Sp. z o.o.,259400YM35PABSULPM40,"""AFRISO"" SPÓŁKA Z OGRANICZONĄ ODPOW
 Agdas Adapazari Gaz Dagitim A.S.,789000LS35YPGPPPBQ91,AGDAŞ ADAPAZARI GAZ DAĞITIM ANONİM ŞİRKETİ,TR,,ACTIVE,GENERAL,ISSUED,legal_core,0.9,agdas adapazari gaz dagitim,,TR,,ORG-AAGD1-RIPE,,1
 Agesa Hayat Ve Emeklilik AS,78900039UA9CL3ISP888,AGESA HAYAT VE EMEKLİLİK ANONİM ŞİRKETİ,TR,"Barbaros Mah. Ihlamur Bulvarı No: 3 C / 229 Ataşehir, 34758 İSTANBUL, TR",ACTIVE,GENERAL,ISSUED,legal_core,0.9,agesa hayat ve emeklilik,,TR,,ORG-AEVH3-RIPE,,1
 Agfa Gevaert NV,549300IHBDUTUNQJJB79,AGFA-GEVAERT,BE,"SEPTESTRAAT 27, 2640 MORTSEL, BE",ACTIVE,GENERAL,ISSUED,legal_core,0.9,agfa gevaert,,BE,,ORG-AGN1-RIPE,,1
-Agisko BV,699400C1ZZTDSTHZ0O72,AGISKO,BE,"Junostraat 21, 2600 Antwerpen, BE",ACTIVE,GENERAL,LAPSED,legal_core,0.9,agisko,,BE,,ORG-AB368-RIPE,,1
+Agisko BV,699400C1ZZTDSTHZ0O72,AGISKO,BE,"Junostraat 21, 2600 Antwerpen, BE",ACTIVE,GENERAL,PENDING_TRANSFER,legal_core,0.9,agisko,,BE,,ORG-AB368-RIPE,,1
 Agora,259400E54CE0AFAK0F30,AGORA SPÓŁKA AKCYJNA,PL,"WARSZAWA CZERSKA 8/10, 00-732 WARSZAWA, PL",ACTIVE,GENERAL,ISSUED,legal_core,0.9,agora,,PL,2081,,http://www.agora.pl,1
 Agrani Bank Limited,5493006E5MYMOUBR7M83,Agrani Bank PLC.,BD,"9/D, DILKUSHA, C/A, 1000 DHAKA, BD",ACTIVE,GENERAL,ISSUED,legal_core,0.9,agrani bank,,BD,,ORG-ABL7-AP-APNIC,,1
 Agricultural Development Bank Ltd,254900OU97NW4EGDR914,Agricultural Development Bank Limited,NP,,ACTIVE,RESIDENT_GOVERNMENT_ENTITY,ISSUED,legal_core,0.9,agricultural development bank,,NP,,ORG-ADBL1-AP-APNIC,,1
@@ -11004,7 +11012,6 @@ Arrow Electronics,549300YNNLBXT8N8R512,"ARROW ELECTRONICS, INC.",US,"9151 E PANO
 Arte France SA,969500N85DRY6A00FD42,ARTE FRANCE,FR,"10 BOULEVARD DES FRERES VOISIN, 92130 ISSY-LES-MOULINEAUX, FR",ACTIVE,RESIDENT_GOVERNMENT_ENTITY,ISSUED,legal_core,0.9,arte france,,FR,15979,,https://www.arte.tv/fr/,1
 Arteria S.A.,2594000SB2E0H8OC1W21,ARTERIA SPÓŁKA AKCYJNA,PL,"WARSZAWA STAWKI 2A, 00-193 WARSZAWA, PL",ACTIVE,GENERAL,ISSUED,legal_core,0.9,arteria,,PL,,ORG-AS325-RIPE,,1
 Arts Alliance Media Ltd,213800EA9ZAJ5DY5VE90,ARTS ALLIANCE MEDIA LIMITED,GB,,ACTIVE,GENERAL,LAPSED,legal_core,0.9,arts alliance media,,GB,,ORG-AAML1-RIPE,,1
-Artus,259400UO597LP542PT33,ARTUS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ,PL,"Toruń Marii Skłodowskiej-Curie 75, 87-100 Toruń, PL",ACTIVE,GENERAL,ISSUED,legal_core,0.9,artus,,PL,21395,,https://artus.net.pl,1
 Asac Comunicaciones S.L.,959800KVUKJKRW5M7Z68,ASAC COMUNICACIONES SL,ES,,ACTIVE,GENERAL,ISSUED,legal_core,0.9,asac comunicaciones,,ES,,ORG-ACS29-RIPE,,1
 Ascend,549300E1PJPTI4YS7H26,ASCEND FEDERAL CREDIT UNION,US,"520 Airpark Drive, 37388 Tullahoma, US",ACTIVE,GENERAL,ISSUED,legal_core,0.9,ascend,,US,,ATL-676-ARIN,,1
 Ascot Racecourse Ltd,894500JWW8YSALX20K13,ASCOT RACECOURSE LIMITED,GB,,ACTIVE,GENERAL,ISSUED,legal_core,0.9,ascot racecourse,,GB,,ORG-ARL9-RIPE,,1
@@ -11064,7 +11071,7 @@ BASSAC SA,9695009OW5BFZN8NCX45,BASSAC,FR,"113 AVENUE DE VERDUN, 92130 ISSY-LES-M
 BDP International,5493007BWF4TIXRD3224,"BDP International, Inc.",US,,ACTIVE,GENERAL,LAPSED,legal_core,0.9,bdp international,,US,,BDPINT-ARIN,,1
 BELCENTER SA,875500CP7ETRGC34HP94,BELCENTER,BE,"Boulevard de France 7, 1420 Braine-l'Alleud, BE",ACTIVE,GENERAL,ISSUED,legal_core,0.9,belcenter,,BE,,ORG-MS1-RIPE,,1
 BELIEVE SAS,969500WGEAZ8YE4UAI86,BELIEVE,FR,"24 RUE TOULOUSE LAUTREC, 75017 PARIS, FR",ACTIVE,GENERAL,ISSUED,legal_core,0.9,believe,,FR,,ORG-BS120-RIPE,,1
-BGC Limited,549300UPR7YUWMWE6S19,"BGC, LLC",US,"3201 Enterprise Parkway, Suite 420, 44122 Beachwood, US",ACTIVE,GENERAL,LAPSED,legal_core,0.9,bgc,,US,,ORG-BL27-AP-APNIC,,1
+BGC Limited,549300UPR7YUWMWE6S19,"BGC, LLC",US,"3201 Enterprise Parkway, Suite 420, 44122 Beachwood, US",ACTIVE,GENERAL,LAPSED,legal_core,0.9,bgc,legal_form,US,,ORG-BL27-AP-APNIC,,1
 "BGRS, LLC",5493009HXC5SLX4CT298,BGRS LIMITED,CA,"39 Wynford Drive, M3C 3K5 Toronto, CA",ACTIVE,GENERAL,LAPSED,legal_core,0.9,bgrs,,CA,,BL-1039-ARIN,,1
 BGS DIVIZIA DE SECURITATE SRL,549300S3VDJ55EKGB822,BGS DIVIZIA DE SECURITATE S.R.L,RO,"67 CUZA VODA STREET, 040282 BUCHAREST, RO",ACTIVE,GENERAL,LAPSED,legal_core,0.9,bgs divizia de securitate,,RO,,ORG-BDDS1-RIPE,,1
 BI,549300NZFBZV28EN6E03,BI INVESTMENTS LLC,US,"8801 brickyard road, 20854 potomac, US",ACTIVE,GENERAL,LAPSED,legal_core,0.9,bi,,US,,BPS-72-ARIN,,1
@@ -11112,7 +11119,7 @@ Banco Keve,254900DZDVNHG6BFX358,"BANCO KEVE,S.A",AO,,ACTIVE,GENERAL,ISSUED,legal
 Banco Millennium Atlantico S.A.,213800JDA8GXK9UN7Z19,BANCO MILLENNIUM ATLANTICO,AO,,ACTIVE,GENERAL,LAPSED,legal_core,0.9,banco millennium atlantico,,AO,,ORG-BMAS1-AFRINIC,,1
 Banco Sol,8755002ST2Q191ME4W74,"BANCO SOL, S.A.",AO,"Rua Lourenço Mendes da Conceição, n.° 7, Bairro Maculusso Luanda, AO",ACTIVE,GENERAL,ISSUED,legal_core,0.9,banco sol,,AO,,ORG-BS1-AFRINIC,,1
 Banco YETU S.A.,254900GWSJRD83J6FF09,"Banco Yetu, SA",AO,,ACTIVE,GENERAL,LAPSED,legal_core,0.9,banco yetu,,AO,,ORG-BYS1-AFRINIC,,1
-"Banco de Investimento Rural, S.A",25490096PEYULAWR0I22,"BANCO DE INVESTIMENTO RURAL, SA",AO,,ACTIVE,GENERAL,LAPSED,legal_core,0.9,banco de investimento rural,,AO,,ORG-BDIR1-AFRINIC,,1
+"Banco de Investimento Rural, S.A",25490096PEYULAWR0I22,"BANCO DE INVESTIMENTO RURAL, SA",AO,,ACTIVE,GENERAL,ISSUED,legal_core,0.9,banco de investimento rural,,AO,,ORG-BDIR1-AFRINIC,,1
 Banco di Desio e della Brianza SPA,81560026D234790EB288,BANCO DI DESIO E DELLA BRIANZA SOCIETA' PER AZIONI,IT,"VIA ROVAGNATI, 0001, 20832 DESIO, IT",ACTIVE,GENERAL,ISSUED,legal_core,0.9,banco di desio e della brianza,,IT,,ORG-BA109-RIPE,,1
 Bangalore Metro Rail Corporation Ltd.,98450062C981FCXAC054,BANGALORE METRO RAIL CORPORATION LIMITED,IN,,ACTIVE,GENERAL,ISSUED,legal_core,0.9,bangalore metro rail,,IN,,@aut-147228-APNIC,,1
 Bank Alfalah Ltd.,254900LDYRNZ8O4YGP23,Bank Alfalah Limited,BD;PK,"168 Gulshan Avenue, Dhaka, 1212 Dhaka, BD",ACTIVE,BRANCH,LAPSED,legal_core,0.9,bank alfalah,,BD,,ORG-BAL6-AP-APNIC,,1
@@ -11213,6 +11220,7 @@ Burgan Bank A.S.,78900002R7HQKQX0CS57,BURGAN BANK ANONİM ŞİRKETİ,TR,,ACTIVE,
 Burlington Coat Factory Warehouse,549300SIFDMGE3Y2SW49,BURLINGTON COAT FACTORY WAREHOUSE CORPORATION,US,,ACTIVE,GENERAL,ISSUED,legal_core,0.9,burlington coat factory warehouse,,US,,BCFW-1-ARIN,,1
 Business Connexion (PTY) LTD,9845000Q157EVA898F65,BUSINESS CONNEXION,ZA,"1021 LENCHEN AVENUE NORTH, 0157 CENTURION, ZA",ACTIVE,GENERAL,LAPSED,legal_core,0.9,business connexion,,ZA,,ORG-BCL4-AFRINIC,,1
 Butler Snow,549300BEHEOBPKRWLN31,BUTLER SNOW LLP,US,"1020 Highland Colony Parkway, Ste 1400, 39157 Ridgeland, US",ACTIVE,GENERAL,ISSUED,legal_core,0.9,butler snow,,US,,BSL-439-ARIN,,1
+Butterfly Inc,9845008FD1A3DE395D87,"BUTTERFLY II, LP",US,"9595 Wilshire Blvd, Suite 510, 90212 Beverly Hills, US",ACTIVE,GENERAL,ISSUED,legal_core,0.9,butterfly,,US,,BUTTE-8-ARIN,,1
 CA Indosuez Wealth (Europe) S.A.,549300UA2M7UCJX8SE64,CA INDOSUEZ WEALTH (EUROPE),LU,"39, Allée Scheffer, L-2520 Luxembourg, LU",ACTIVE,GENERAL,ISSUED,legal_core,0.9,ca indosuez wealth,issued_only,LU,,ORG-CIWS1-RIPE,,1
 CABEL INDUSTRY SPA,8156001DDCD4D3586F06,CABEL INDUSTRY S.P.A.,IT,"VIA PIOVOLA VILLANOVA, 138, 50053 EMPOLI, IT",INACTIVE,GENERAL,RETIRED,legal_core,0.9,cabel industry,,IT,,ORG-CIS12-RIPE,,1
 CACI Ltd,648800DGUSL0RA4ZJE06,CACI LIMITED,GB,,ACTIVE,GENERAL,ISSUED,legal_core,0.9,caci,,GB,,ORG-CL580-RIPE,,1
@@ -11318,7 +11326,6 @@ Centris Information Services,894500C7QSKV83YC8N32,"CENTRIS INFORMATION SERVICES,
 Centrum Zaawansowanych Technologii sp. z o.o.,2594007IFSW0IF8O3663,CENTRUM ZAAWANSOWANYCH TECHNOLOGII SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ,PL,"POZNAŃ DĄBROWSKIEGO 77A, 60-529 POZNAŃ, PL",ACTIVE,GENERAL,LAPSED,legal_core,0.9,centrum zaawansowanych technologii,,PL,,ORG-CZTS1-RIPE,,1
 Century Yuasa Batteries Pty Ltd,89450062SQXQ3ADDAI06,CENTURY YUASA BATTERIES PTY. LIMITED,AU,"49 COBALT STREET, 4300 CAROLE PARK, AU",ACTIVE,GENERAL,ISSUED,legal_core,0.9,century yuasa batteries,,AU,,ORG-CYBP1-AP-APNIC,,1
 Ceramika Paradyz Sp. z o.o.,259400DL4FTEI0IXMH91,"""CERAMIKA PARADYŻ"" SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",PL,"Opoczno Piotrkowska 61, 26-300 Opoczno, PL",ACTIVE,GENERAL,ISSUED,legal_core,0.9,ceramika paradyz,,PL,,ORG-CPSZ3-RIPE,,1
-Cerberus Capital Management LP,N77SNR5PJCXH58YZC794,"CERBERUS CAPITAL MANAGEMENT, L.P.",US,"875 THIRD AVENUE, 10022 NEW YORK, US",ACTIVE,GENERAL,ISSUED,legal_core,0.9,cerberus capital management,,US,,CERBE-7-ARIN,,1
 Cetelem Servicios Informaticos AIE,95980020140005971497,"CETELEM SERVICIOS INFORMATICOS, A.I.E.",ES,"Paseo de los Melancólicos 14 A, 28005 Madrid, ES",ACTIVE,GENERAL,ISSUED,legal_core,0.9,cetelem servicios informaticos,,ES,,ORG-CSI8-RIPE,,1
 Challenger Group Services Ltd,5493005O4YX1ELFKST70,CHALLENGER GROUP SERVICES PTY. LTD.,AU,"Level 2, 5 Martin Place, 2000 Sydney, AU",ACTIVE,GENERAL,ISSUED,legal_core,0.9,challenger group services,,AU,,ORG-CGSL1-AP-APNIC,,1
 Champion Infometrics Pvt Ltd,894500PIG2QQX8V1IT56,CHAMPION INFOMETRICS PRIVATE LIMITED,IN,"JS TOWERS, L-32, 2nd A MAIN ROAD , AGARA, 560102 BANGALORE, IN",ACTIVE,GENERAL,ISSUED,legal_core,0.9,champion infometrics,,IN,,@aut-142479-APNIC,,1
@@ -11465,6 +11472,7 @@ DNB Bank Polska S.A.,259400CNE07XXF17VJ03,DNB BANK POLSKA SPÓŁKA AKCYJNA,PL,"W
 DOCENTRIS SRL,984500F5D8EBODEEA109,DOCENTRIS S.A.,RO,"Str. NICOLAE CARAMFIL, Nr. 71-73, 014145 Bucureşti, RO",ACTIVE,GENERAL,LAPSED,legal_core,0.9,docentris,,RO,,ORG-DS76-RIPE,,1
 DOLSAT sp. z o.o.,259400BL35QXVCRSR260,DOLSAT SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ,PL,"BEŁCHATÓW WOJSKA POLSKIEGO 23 C, 97-400 BEŁCHATÓW, PL",ACTIVE,GENERAL,ISSUED,legal_core,0.9,dolsat,,PL,,ORG-DSZO4-RIPE,,1
 DPG Media Group NV,549300FGAUM8O133ZW65,DPG Media Group,BE,"Mediaplein 1, 2018 Antwerpen, BE",ACTIVE,GENERAL,ISSUED,legal_core,0.9,dpg media group,,BE,,ORG-VMMN1-RIPE,,1
+DRIVE,254900RE83MJ7IY0SC80,Drive Investments II,US,"P.O. BOX 789, 37187 WHITE BLUFF, US",ACTIVE,GENERAL,LAPSED,legal_core,0.9,drive,,US,,DEDCG-ARIN,,1
 DRUTEX S.A.,648800AZRKL2EBR34F14,DRUTEX SPÓŁKA AKCYJNA,PL,"ul. Leszka Gierszewskiego 1, 77-100 Bytów, PL",ACTIVE,GENERAL,ISSUED,legal_core,0.9,drutex,,PL,,ORG-DS67-RIPE,,1
 DUNE TECHNOLOGY SL,959800MC84G9KXWAK325,DUNE TECHNOLOGY S.L,ES,"AVENIDA PRESIDENTE CARMONA 7 LOCAL, 28020 Madrid, ES",ACTIVE,GENERAL,ISSUED,legal_core,0.9,dune technology,,ES,23867,ORG-DTS9-RIPE,http://www.dunetechnology.com,1
 DYNAMIX NETWORK SARL,6488E4RH62Q98D4JC605,DYNAMIX NETWORK,FR,"338 ROUTE DE LA SAINTE BAUME, 13390 AURIOL, FR",ACTIVE,GENERAL,ISSUED,legal_core,0.9,dynamix network,,FR,,ORG-PCMC1-RIPE,,1
@@ -11512,7 +11520,7 @@ Dimensional Fund Advisors,S31KDR2I4VDC432ELJ36,DIMENSIONAL FUND ADVISORS LP,US,,
 DinaHosting S.L.,9598008X7ADZ8YGNFL08,DINAHOSTING SL,ES,"RUA DAS SALVADAS 41 BAJO, 15705 Santiago de Compostela, ES",ACTIVE,GENERAL,ISSUED,legal_core,0.9,dinahosting,,ES,,ORG-DS2-RIPE,,1
 Dinova Srl,815600A2F4DEE57D7B98,DINOVA S.R.L.,IT,"VIA FRANCESCO ZANARDI, 51, 40131 BOLOGNA, IT",ACTIVE,GENERAL,ISSUED,legal_core,0.9,dinova,,IT,22922,ORG-ES303-RIPE,https://www.dinova.one,1
 Directi Internet Solutions Pvt. Ltd.,984500D55749E7B45039,DIRECTI INTERNET SOLUTIONS PRIVATE LIMITED,IN,,ACTIVE,GENERAL,ISSUED,legal_core,0.9,directi internet solutions,,IN,,ORG-DISP1-AP-APNIC,,1
-DocuSign,549300Q7PVDWRZ39JG09,"DOCUSIGN, INC.",US,"221 Main Street, 94105 San Francisco, US",ACTIVE,GENERAL,LAPSED,legal_core,0.9,docusign,,US,,DOCUS-9-ARIN,,1
+DocuSign,549300Q7PVDWRZ39JG09,"DOCUSIGN, INC.",US,"221 Main Street, 94105 San Francisco, US",ACTIVE,GENERAL,ISSUED,legal_core,0.9,docusign,,US,,DOCUS-9-ARIN,,1
 Dollar Tree,549300PMSTQITB1WHR43,"DOLLAR TREE, INC.",US,"500 Volvo Parkway, 23320 Chesapeake, US",ACTIVE,GENERAL,LAPSED,legal_core,0.9,dollar tree,,US,,DTML-1-ARIN,,1
 Dom Inwestycyjny Xelion sp. z o.o.,2594004T9A1XU3MELU71,DOM INWESTYCYJNY XELION SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ,PL,"WARSZAWA PUŁAWSKA 107, 02-595 WARSZAWA, PL",ACTIVE,GENERAL,ISSUED,legal_core,0.9,dom inwestycyjny xelion,,PL,,ORG-XDFS1-RIPE,,1
 Dom Maklerski Banku Ochrony Srodowiska SA,2594003MRRL1L5OVRZ44,DOM MAKLERSKI BANKU OCHRONY ŚRODOWISKA SPÓŁKA AKCYJNA,PL,"WARSZAWA MARSZAŁKOWSKA 78/80, 00-517 WARSZAWA, PL",ACTIVE,GENERAL,ISSUED,legal_core,0.9,dom maklerski banku ochrony srodowiska,,PL,,ORG-DMBO1-RIPE,,1
@@ -11689,7 +11697,7 @@ FLOWBIRD SAS,969500XXHGDBEVO7JD10,FLOWBIRD,FR,"2T RUE DU CHATEAU, 92200 NEUILLY-
 FLUIDRA SA,95980020140005026620,FLUIDRA S.A.,ES,"Av. Alcalde Barnils 69, 08174 Sant Cugat del Vallès, ES",ACTIVE,GENERAL,ISSUED,legal_core,0.9,fluidra,,ES,,ORG-FS336-RIPE,,1
 FLYNET SRL,8156006BDDC8EB5B5125,FLYNET S.R.L.,IT,"CAMILLO OLIVETTI, 8, 10015 IVREA, IT",ACTIVE,GENERAL,ISSUED,legal_core,0.9,flynet,,IT,23781,ORG-DNDS2-RIPE,https://www.flynet.it,1
 FOCUS Brands,549300WXUMS9P7YB8565,FOCUS Brands Inc.,US,"5620 Glenridge Drive North East, 30342 Atlanta, US",ACTIVE,GENERAL,LAPSED,legal_core,0.9,focus brands,,US,,FBL-79-ARIN,,1
-FORUM Credit Union,549300S4PNXPKYHHRE82,FORUM,US,"11313 USA Parkway, 46037 Fishers, US",ACTIVE,GENERAL,ISSUED,legal_core,0.9,forum,,US,,FCU-18-ARIN,,1
+FORUM Credit Union,549300S4PNXPKYHHRE82,FORUM,US,"11313 USA Parkway, 46037 Fishers, US",ACTIVE,GENERAL,ISSUED,legal_core,0.9,forum,issued_only,US,,FCU-18-ARIN,,1
 FRANCE MEDIAS MONDE SA,9695003BC4V99C26KV63,FRANCE MEDIAS MONDE,FR,"80 RUE CAMILLE DESMOULINS, 92130 ISSY-LES-MOULINEAUX, FR",ACTIVE,GENERAL,ISSUED,legal_core,0.9,france medias monde,,FR,,ORG-FMMS1-RIPE,,1
 FRANSABANK SAL,213800QT1MN517VCZK32,FRANSABANK S.A.L.,LB,,ACTIVE,GENERAL,ISSUED,legal_core,0.9,fransabank,,LB,,ORG-FS17-RIPE,,1
 "FROG HOLDINGS, LLC",213800CAQBMDEVHYRR60,FROG HOLDINGS LP,US,,ACTIVE,GENERAL,ISSUED,legal_core,0.9,frog holdings,,US,,FHL-96-ARIN,,1
@@ -12285,7 +12293,7 @@ Mandelbit SRL,9845005115998E59OA80,MANDELBIT S.R.L.,IT,"VIA ROBERTO DA SANSEVERI
 Manhattan Associates (India) Development Centre Pvt. Ltd.,335800XFGO2HFFOWXS35,MANHATTAN ASSOCIATES (INDIA) DEVELOPMENT CENTRE PRIVATE LIMITED,IN,,ACTIVE,GENERAL,ISSUED,legal_core,0.9,manhattan associates development centre,,IN,,ORG-MADC1-AP-APNIC,,1
 Manitou BF S.A.,9695008SHP3XTT9QCM25,MANITOU BF,FR,"430 RUE DE L AUBINIERE, 44150 ANCENIS-SAINT-GEREON, FR",ACTIVE,GENERAL,ISSUED,legal_core,0.9,manitou bf,,FR,,ORG-MBS10-RIPE,,1
 Mannai Trading Company LLC,254900O9EWXJNMHVBL69,MANNAI TRADING CO. WLL,QA,,ACTIVE,GENERAL,LAPSED,legal_core,0.9,mannai trading,,QA,,ORG-MTCL10-RIPE,,1
-Mapfre Sigorta AS,984500DA3T3C07994412,MAPFRE SİGORTA ANONİM ŞİRKETİ,TR,,ACTIVE,GENERAL,ISSUED,legal_core,0.9,mapfre sigorta,,TR,,ORG-TGSA2-RIPE,,1
+Mapfre Sigorta AS,984500DA3T3C07994412,MAPFRE SİGORTA ANONİM ŞİRKETİ,TR,,ACTIVE,GENERAL,LAPSED,legal_core,0.9,mapfre sigorta,,TR,,ORG-TGSA2-RIPE,,1
 Marat Sp. z o.o.,259400IUPPT1JRJWC886,MARAT SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ,PL,"RYBNIK BRZEZIŃSKA 8A, 44-203 RYBNIK, PL",ACTIVE,GENERAL,LAPSED,legal_core,0.9,marat,,PL,,ORG-MSZ4-RIPE,,1
 Marignan SAS,9695001Y8R1NM8KHJ160,MARIGNAN,FR,"130 avenue Pierre Brossolette, 92240 MALAKOFF, FR",ACTIVE,GENERAL,ISSUED,legal_core,0.9,marignan,,FR,,ORG-MGNA1-RIPE,,1
 MarkWest Energy Partners LP,210GZIHHNYKR02ESUS53,"MarkWest Energy Partners, L.P.",US,"Tower 1, 80202 Denver, US",ACTIVE,GENERAL,LAPSED,legal_core,0.9,markwest energy partners,,US,,MEPL-2-ARIN,,1
@@ -12417,6 +12425,7 @@ NPO TORINO SRL,815600A4EB1C89578B05,NPO TORINO S.R.L.,IT,"VIA VINCENZO LANCIA, 2
 NRT Inc.,2549002MGNXXJU93M313,"NRT Investments, LLC",US,"728 Shades Creek Parkway, 35209 Birmingham, US",ACTIVE,GENERAL,LAPSED,legal_core,0.9,nrt,,US,,NRTIN-ARIN,,1
 NTS NETWORK SPA,8156003F9E2B4CE9D675,NTS NETWORK S.P.A.,IT,"CORSO MONFORTE, 2, 20122 MILANO, IT",ACTIVE,GENERAL,ISSUED,legal_core,0.9,nts network,,IT,,ORG-NNS22-RIPE,,1
 NTT Belgium SA,213800Y769WW21RP5L59,NTT BELGIUM,BE,"RUE DE LA FUSÉE 66 RAKETSTRAAT, 1130 BRUSSELS, BE",ACTIVE,GENERAL,ISSUED,legal_core,0.9,ntt belgium,,BE,,ORG-SDDB1-RIPE,,1
+NXT Initiative SAS,969500FORN4HAZ38T009,NXT INITIATIVE,FR,"106 RUE DE PATAY, 75013 PARIS, FR",ACTIVE,GENERAL,ISSUED,legal_core,0.9,nxt initiative,,FR,22196,ORG-NIS31-RIPE,https://nextmap.io,1
 National Bank of Kenya,98450017E0010D4B7E04,NATIONAL BANK OF KENYA LIMITED,KE,"National Bank Building, Harambee Avenue P.O Box 72866-00200, 00300 Nairobi, KE",ACTIVE,GENERAL,LAPSED,legal_core,0.9,national bank of kenya,,KE,,ORG-NBK1-AFRINIC,,1
 National Cement Company,549300F6ONXR0E7EYG96,"NATIONAL CEMENT COMPANY, INC.",US,"15821 Ventura Boulevard, 91436 Los Angeles, US",ACTIVE,GENERAL,LAPSED,legal_core,0.9,national cement,,US,,NATION-11-ARIN,,1
 National Farmers Union Mutual Insurance Society Ltd,2138007R6SO8SJRB9Z36,NATIONAL FARMERS UNION MUTUAL INSURANCE SOCIETY LIMITED(THE),GB,,ACTIVE,GENERAL,ISSUED,legal_core,0.9,national farmers union mutual insurance society,,GB,,ORG-NFUM1-RIPE,,1
@@ -12600,7 +12609,7 @@ Pason Systems Corp,984500DC6T2FLR969F65,PASON SYSTEMS INC.,CA,"6130-3RD STREET S
 Passepartout s.p.a.,894500W53Z6ABV9QQ503,Passepartout SPA,SM,"Via Consiglio dei Sessanta 99, 47891 Dogana, SM",ACTIVE,GENERAL,ISSUED,legal_core,0.9,passepartout,,SM,,ORG-PS29-RIPE,,1
 PayPal Pvt Ltd,549300ZO4GNVXIBGHK94,PAYPAL PTE. LTD.,SG,"5 TEMASEK BOULEVARD, 038985 SINGAPORE, SG",ACTIVE,GENERAL,ISSUED,legal_core,0.9,paypal,,SG,,ORG-PPL5-RIPE,,1
 Paytel S.A.,259400TEXE7S9F22FN10,PAYTEL SPÓŁKA AKCYJNA,PL,"WARSZAWA ŻWIRKI I WIGURY 14, 02-092 WARSZAWA, PL",ACTIVE,GENERAL,ISSUED,legal_core,0.9,paytel,,PL,,ORG-PSZO15-RIPE,,1
-Paytm Payments Bank Ltd,335800PXW9GTY4MSQJ80,PAYTM PAYMENTS BANK LIMITED,IN,"136, 1ST FLOOR, DEVIKA TOWER,, 110019 NEW DELHI, IN",ACTIVE,GENERAL,ISSUED,legal_core,0.9,paytm payments bank,,IN,,@aut-140142-APNIC,,1
+Paytm Payments Bank Ltd,335800PXW9GTY4MSQJ80,PAYTM PAYMENTS BANK LIMITED,IN,"B-121, SECTOR-5, NOIDA, 201301 GAUTAMBUDDHA NAGAR, IN",ACTIVE,GENERAL,ISSUED,legal_core,0.9,paytm payments bank,,IN,,@aut-140142-APNIC,,1
 Payworks,2549009YWW4FRK49QH22,PAYWORKS INC.,CA,"1700 - 360 Main Street, R3C 3Z3 Winnipeg, CA",INACTIVE,GENERAL,RETIRED,legal_core,0.9,payworks,,CA,,PAYWO-1-ARIN,,1
 Pc Solutions Pvt. Ltd.,335800NZMS7XAB9H7745,PC SOLUTIONS PRIVATE LIMITED,IN,"A-72-73,FIEE COMPLEX OKHLA INDUSTRIAL AREA PHASE-II NEW DELHI SOUTH DELHI, 110020 NEW DELHI, IN",ACTIVE,GENERAL,ISSUED,legal_core,0.9,pc solutions,,IN,,@aut-135179-APNIC,,1
 "Pegaso PCS, S.A. de C.V.",4469000001BQV38J5254,PEGASO PCS SA DE CV,MX,"PROL. PASEO DE LA REFORMA 1200 PISO 14, 05349 Ciudad de México, MX",ACTIVE,GENERAL,ISSUED,legal_core,0.9,pegaso pcs,,MX,18358,,http://www.movistar.com.mx/,1
@@ -12628,7 +12637,7 @@ Pluxee Polska sp. z o.o.,2594002FV4EHI9S8BL45,PLUXEE POLSKA SPÓŁKA Z OGRANICZO
 "Point72 Asset Management, LP",549300GHZ48Y72I6HZ24,"POINT72 ASSET MANAGEMENT, L.P.",US,"72 CUMMINGS POINT ROAD, 06902 STAMFORD, US",ACTIVE,GENERAL,ISSUED,legal_core,0.9,point72 asset management,active_only,US,,PAML-9-ARIN,,1
 Pojazdy Szynowe PESA Bydgoszcz S.A.,259400ZPSGWBSZYW4J81,POJAZDY SZYNOWE PESA BYDGOSZCZ SPÓŁKA AKCYJNA,PL,"BYDGOSZCZ ZYGMUNTA AUGUSTA 11, 85-082 BYDGOSZCZ, PL",ACTIVE,GENERAL,ISSUED,legal_core,0.9,pojazdy szynowe pesa bydgoszcz,,PL,,ORG-PSPB1-RIPE,,1
 Polska Grupa Gornicza S.A.,259400V6LGFMR10QOW02,POLSKA GRUPA GÓRNICZA SPÓŁKA AKCYJNA,PL,"Katowice Powstańców 30, 40-039 Katowice, PL",ACTIVE,GENERAL,ISSUED,legal_core,0.9,polska grupa gornicza,,PL,,ORG-PGGS2-RIPE,,1
-Polskie Elektrownie Jadrowe sp. z o.o.,259400WGMRU1FJY6X747,POLSKIE ELEKTROWNIE JĄDROWE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ,PL,"WARSZAWA ALEJE JEROZOLIMSKIE 132/136, 02-305 WARSZAWA, PL",ACTIVE,GENERAL,ISSUED,legal_core,0.9,polskie elektrownie jadrowe,,PL,,ORG-PEJS1-RIPE,,1
+Polskie Elektrownie Jadrowe sp. z o.o.,259400WGMRU1FJY6X747,POLSKIE ELEKTROWNIE JĄDROWE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ,PL,"GDAŃSK JANA Z KOLNA 11, 80-864 GDAŃSK, PL",ACTIVE,GENERAL,ISSUED,legal_core,0.9,polskie elektrownie jadrowe,,PL,,ORG-PEJS1-RIPE,,1
 "Polskie Linie Lotnicze ""LOT"" S.A.",259400KZU0WWDJF79E54,"POLSKIE LINIE LOTNICZE ""LOT"" SPÓŁKA AKCYJNA",PL,"Warszawa Komitetu Obrony Robotników 43, 02-146 Warszawa, PL",ACTIVE,GENERAL,ISSUED,legal_core,0.9,polskie linie lotnicze lot,,PL,,ORG-PLLL1-RIPE,,1
 Poornam Info Vision Pvt Ltd,6488A12TO7RB38WO9345,POORNAM INFO VISION PRIVATE LIMITED,IN,"10/110 B1 P B NO. 5406 C SEZ P O KAKKANAD, 682037 ERNAKULAM, IN",ACTIVE,GENERAL,ISSUED,legal_core,0.9,poornam info vision,,IN,,@aut-149613-APNIC,,1
 Port Lotniczy Lublin SA,259400XDH0CVI1IUJP39,Port Lotniczy Lublin Spółka Akcyjna,PL,"Świdnik Króla Jana III Sobieskiego 1, 21-040 Świdnik, PL",ACTIVE,GENERAL,ISSUED,legal_core,0.9,port lotniczy lublin,,PL,,ORG-PLLS1-RIPE,,1
@@ -12705,8 +12714,8 @@ RAINBOW TOURS S.A,25940062QUG3WEUEGE88,RAINBOW TOURS SPÓŁKA AKCYJNA,PL,"Łód�
 REA Group,894500KA4UBDATOFPN36,REA GROUP LTD,AU,"511 Church Street, 3121 Richmond, AU",ACTIVE,GENERAL,ISSUED,legal_core,0.9,rea group,,AU,19064,,http://www.rea-group.com,1
 REDSYS SERVICIOS DE PROCESAMIENTO SL,959800FQE2N6NPJ20084,"REDSYS SERVICIOS DE PROCESAMIENTO, S.L.",ES,"FRANCISCO SANCHA 12, 28034 Madrid, ES",ACTIVE,GENERAL,ISSUED,legal_core,0.9,redsys servicios de procesamiento,,ES,,ORG-RSDP4-RIPE,,1
 RENTA 4 BANCO S.A.,213800IMKAUV5KW28586,RENTA 4 BANCO SA,ES,"PASEO HABANA, 74, 28036 MADRID, ES",ACTIVE,GENERAL,ISSUED,legal_core,0.9,renta 4 banco,,ES,,ORG-RBS10-RIPE,,1
-REPSOL S.A.,BSYCX13Y0NOTV14V9N85,REPSOL SA,ES,"calle Méndez Alvaro 44, 28045 Madrid, ES",ACTIVE,GENERAL,ISSUED,legal_core,0.9,repsol,,ES,18496,ORG-RS180-RIPE,,1
-RESINVEST ENERGY POLSKA Sp. z o.o.,259400AHEIUIJ634TX80,RESINVEST ENERGY POLSKA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ,PL,"WARSZAWA AL. JEROZOLIMSKIE 63, 00-697 WARSZAWA, PL",ACTIVE,GENERAL,ISSUED,legal_core,0.9,resinvest energy polska,,PL,,ORG-CEZP1-RIPE,,1
+REPSOL S.A.,BSYCX13Y0NOTV14V9N85,REPSOL SA,ES,"calle Méndez Alvaro 44, 28045 Madrid, ES",ACTIVE,GENERAL,ISSUED,legal_core,0.9,repsol,legal_form,ES,18496,ORG-RS180-RIPE,,1
+RESINVEST ENERGY POLSKA Sp. z o.o.,259400AHEIUIJ634TX80,RESINVEST ENERGY POLSKA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ,PL,"WARSZAWA AL. JEROZOLIMSKIE 98, 00-807 WARSZAWA, PL",ACTIVE,GENERAL,ISSUED,legal_core,0.9,resinvest energy polska,,PL,,ORG-CEZP1-RIPE,,1
 RESO' SRL,9845006A8860BFE56C31,RESO' S.R.L.,IT,"VIA SIMONE GRIBAUDO 10, 10034 CHIVASSO, IT",ACTIVE,GENERAL,ISSUED,legal_core,0.9,reso,,IT,,ORG-RS17-RIPE,,1
 RESOURCE AMERICA,549300J52VPPSEV2W025,RESOURCE AMERICA LLC,US,"1 Crescent Drive, 19112 Philadelphia, US",ACTIVE,GENERAL,LAPSED,legal_core,0.9,resource america,,US,,RESOUR-24-ARIN,,1
 RFNow,549300Z91C12LLEJL490,RFNow Inc.,CA,"297 Nelson St W, R0M 2C0 Virden, CA",ACTIVE,GENERAL,ISSUED,legal_core,0.9,rfnow,,CA,12902,,http://rfnow.com,1
@@ -12836,7 +12845,7 @@ SSH Communications Security Corporation,7437007N96FK4N3WHT09,SSH Communications 
 SSIF BRK FINANCIAL GROUP SA,213800T6MAORDNXLY818,SSIF BRK FINANCIAL GROUP S.A.,RO,,ACTIVE,GENERAL,ISSUED,legal_core,0.9,ssif brk financial group,,RO,,ORG-SDSD1-RIPE,,1
 "ST. LUKE'S HEALTH SYSTEM, LTD.",549300GYQIZ58I2T6J16,ST. LUKE'S HEALTH SYSTEM CORPORATION,US,"3100 MAIN ST STE 815, 77002 HOUSTON, US",ACTIVE,GENERAL,LAPSED,legal_core,0.9,st luke s health system,,US,,SLHSL-ARIN,,1
 STAMPS.COM,5299008VAXLEGU4Y4038,"Stamps.com, Inc.",US,"1990 E. Grand Avenue, 90245 El Segundo, US",ACTIVE,GENERAL,LAPSED,legal_core,0.9,stamps com,,US,,STMP-ARIN,,1
-STATE STREET,549300ZFEEJ2IP5VME73,STATE STREET CORPORATION,US,"155 FEDERAL ST., SUITE 700, 02110 BOSTON, US",ACTIVE,GENERAL,ISSUED,legal_core,0.9,state street,,US,,STATES-5-ARIN,,1
+STATE STREET,549300ZFEEJ2IP5VME73,STATE STREET CORPORATION,US,"155 FEDERAL ST., SUITE 700, 02110 BOSTON, US",ACTIVE,GENERAL,ISSUED,legal_core,0.9,state street,active_only,US,,STATES-5-ARIN,,1
 STELLAR INFORMATION TECHNOLOGY PVT LTD,3358003QBXEPMYZQG453,STELLAR INFORMATION TECHNOLOGY PRIVATE LIMITED,IN,"D-16, 122001 GURGAON, IN",ACTIVE,GENERAL,ISSUED,legal_core,0.9,stellar information technology,,IN,,@aut-151136-APNIC,,1
 STEP CG,254900YIU3XNHYUPT586,"STEP CG, LLC",US,"525 W. Fifth Street, 41011 Covington, US",ACTIVE,GENERAL,ISSUED,legal_core,0.9,step cg,,US,,SC-3908-ARIN,,1
 STERLITE TECHNOLOGIES LTD,2549009PLGZR1CDA6F81,STERLITE TECHNOLOGIES LIMITED,IN,,ACTIVE,GENERAL,ISSUED,legal_core,0.9,sterlite technologies,legal_form,IN,,ORG-STL6-AP-APNIC,,1
@@ -12922,7 +12931,7 @@ Sklepy Komfort S.A.,259400AC7GTCB7HH8005,SKLEPY KOMFORT SPÓŁKA AKCYJNA,PL,"Ł�
 Sky Fi,254900669O6KLR47PN95,Sky KS LLC,US,"425 E 52nd St, 10022 New York, US",ACTIVE,GENERAL,ISSUED,legal_core,0.9,sky,,US,,SF-250-ARIN,,1
 Skynet Sp. z o.o.,259400GUAWCNK6MK7M90,SKYNET SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ,PL,"Zielonki Warszawska 410, 05-082 Zielonki, PL",ACTIVE,GENERAL,LAPSED,legal_core,0.9,skynet,,PL,15880,,http://www.skynet.net.pl,1
 Skynet sp. z o.o.,259400GUAWCNK6MK7M90,SKYNET SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ,PL,"Zielonki Warszawska 410, 05-082 Zielonki, PL",ACTIVE,GENERAL,LAPSED,legal_core,0.9,skynet,,PL,,ORG-SSJK1-RIPE,,1
-Skyware Sp. z o.o.,9845007FEGD44ED79F53,SKYWARE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ,PL,"ul. SIEMIEŃSKIEGO 14, 35-203 RZESZÓW, PL",ACTIVE,GENERAL,LAPSED,legal_core,0.9,skyware,,PL,10658,ORG-SSZO46-RIPE,http://www.skyware.pl,1
+Skyware Sp. z o.o.,9845007FEGD44ED79F53,SKYWARE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ,PL,"ul. SIEMIEŃSKIEGO 14, 35-203 RZESZÓW, PL",ACTIVE,GENERAL,PENDING_TRANSFER,legal_core,0.9,skyware,,PL,10658,ORG-SSZO46-RIPE,http://www.skyware.pl,1
 Slaska Siec Metropolitalna Sp. z o.o.,259400L5N31V5FS8SX25,ŚLĄSKA SIEĆ METROPOLITALNA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ,PL,"Gliwice Bojkowska 37P, 44-100 Gliwice, PL",ACTIVE,GENERAL,ISSUED,legal_core,0.9,slaska siec metropolitalna,,PL,,ORG-SSMS7-RIPE,,1
 Sleep Country Canada,9845005A794F97BDZ459,Sleep Country Canada Inc.,CA,"7920 Airport Road, L6T 4N8 Brampton, CA",ACTIVE,GENERAL,LAPSED,legal_core,0.9,sleep country canada,active_only,CA,,SCC-696-ARIN,,1
 Sligro Food Group Nederland BV,724500E9ZG6JMH6E2I14,Sligro Food Group Nederland B.V.,NL,"Corridor 11, 5466RB Veghel, NL",ACTIVE,GENERAL,ISSUED,legal_core,0.9,sligro food group nederland,,NL,,ORG-SFGN1-RIPE,,1
@@ -13129,6 +13138,7 @@ The Children's Place,549300BGVK2OO5O7TC19,"THE CHILDREN'S PLACE, INC.",US,"500 P
 "The Clark Construction Group, Inc.",54930090GR68FXTFYW08,"CLARK CONSTRUCTION GROUP, LLC",US,"7500 Old Georgetown Road, 20814 Bethesda, US",ACTIVE,GENERAL,ISSUED,legal_core,0.9,clark construction group,,US,,CCG-9-ARIN,,1
 The Dial Corp,549300ZPAEMKHDLLIQ46,The Dial Corporation,DE;US,"Henkelstrasse 67, 40589 Duesseldorf, DE",INACTIVE,GENERAL,RETIRED,legal_core,0.9,dial,,US,,THEDIA-4-ARIN,,1
 The Echo Group,549300V1AYP0TGTH2K33,"ECHO GROUP, INC.",US,,ACTIVE,GENERAL,LAPSED,legal_core,0.9,echo group,,US,,ECS-238-ARIN,,1
+"The Empire Company, Inc.",549300P3DEB177FQ9R43,"EMPIRE II, LLC",US,"12302 EXPOSITION BOULEVARD, 90064 LOS ANGELES, US",ACTIVE,GENERAL,LAPSED,legal_core,0.9,empire,,US,,THEEM-5-ARIN,,1
 The Federal Bank Ltd.,335800J8VWGE2HGWF417,THE FEDERAL BANK LIMITED,IN,,ACTIVE,GENERAL,ISSUED,legal_core,0.9,federal bank,,IN,,@aut-136350-APNIC,,1
 The Football Association Ltd.,213800NL4U5T31D8VH53,FOOTBALL ASSOCIATION LIMITED,GB,,ACTIVE,GENERAL,ISSUED,legal_core,0.9,football association,,GB,,ORG-WL29-RIPE,,1
 The Infrastructure Company GmbH,5299004I8X5A2TACCE36,Infrastructure,DE,"Apianstraße 5, 85774 Unterföhring, DE",INACTIVE,FUND,RETIRED,legal_core,0.9,infrastructure,,DE,30774,ORG-TICG4-RIPE,https://as208016.net/,1
@@ -13404,7 +13414,7 @@ secunet Security Networks AG,391200N3TQNVUCU8N039,secunet Security Networks Akti
 stow International nv,5493004IZPX4NMHBCM29,STOW INTERNATIONAL,BE,"Industriepark 6B, 8587 Spiere-Helkijn, BE",ACTIVE,GENERAL,ISSUED,legal_core,0.9,stow international,,BE,,ORG-SIN5-RIPE,,1
 telent Technology Services Ltd,2138003QVU3NTTL2PX16,TELENT TECHNOLOGY SERVICES LIMITED,GB,,ACTIVE,GENERAL,ISSUED,legal_core,0.9,telent technology services,,GB,,ORG-TTSL4-RIPE,,1
 thyssenkrupp Presta AG,549300SOM1AMPLBCF541,thyssenkrupp Presta Aktiengesellschaft,DE;LI,"THYSSENKRUPP ALLEE 1, 45143 Essen, DE",ACTIVE,GENERAL,ISSUED,legal_core,0.9,thyssenkrupp presta,,LI,30849,ORG-TPA16-RIPE,http://www.thyssenkrupp-presta.com,1
-twopeaks digital GmbH,9845009459657U0D0D45,twopeaks digital e.U.,AT,"Neue Schanze 22/6, 6900 Lochau, AT",ACTIVE,SOLE_PROPRIETOR,ISSUED,legal_core,0.9,twopeaks digital,,AT,32990,,https://twopeaks.digital,1
+twopeaks digital GmbH,9845009459657U0D0D45,twopeaks digital e.U.,AT,"Neue Schanze 22/6, 6900 Lochau, AT",INACTIVE,SOLE_PROPRIETOR,RETIRED,legal_core,0.9,twopeaks digital,,AT,32990,,https://twopeaks.digital,1
 tyntec GmbH,391200K13ZW9ZYE55Y96,TYNTEC LIMITED,GB,,ACTIVE,GENERAL,ISSUED,legal_core,0.9,tyntec,,DE;GB,26109,ORG-TG32-RIPE,https://www.tyntec.com,1
 united-domains GmbH,529900P6R161O110YN35,united-domains AG,DE,"Gautinger Str. 10, 82319 Starnberg, DE",ACTIVE,GENERAL,LAPSED,legal_core,0.9,united domains,,DE,,ORG-UA77-RIPE,,1
 vestra ICT Ltd.,5067009G4Y2K62QF0658,vestra ICT AG,LI,"Landstrasse 107, 9490 Vaduz, LI",ACTIVE,GENERAL,ISSUED,legal_core,0.9,vestra ict,,LI,25689,ORG-VIL24-RIPE,https://www.vestra-ict.net,1
@@ -13488,7 +13498,7 @@ SGT S.A.,2594009G7TYWC1XICB48,SGT Spółka Akcyjna,PL,"Katowice Ligocka 103/8, 4
 STT Global Data Centres India Pvt Ltd,335800KYU1W1G7WSOT57,STT GLOBAL DATA CENTRES INDIA PRIVATE LIMITED,IN,,ACTIVE,GENERAL,ISSUED,legal_core,0.9,stt global data centres india,,IN,29693,,https://www.sttelemediagdc.com/in-en/,0
 "Scan Sat Network, S.L.",959800J2K7BDJ7UFLP49,SCAN SAT NETWORK SL,ES,"AV. DE DELFINA VIUDES 30-32, 03183 Torrevieja, ES",INACTIVE,GENERAL,RETIRED,legal_core,0.9,scan sat network,,ES,17087,,http://www.scansat-network.net,0
 Schneeweiss,529900151RDPNUIF3873,schneeweiss AG,DE,"Im Schloßgarten 1, 77971 Kippenheim, DE",ACTIVE,GENERAL,LAPSED,legal_core,0.9,schneeweiss,,DE,23955,,Http://www.schneeweiss.de,0
-Slovanet/Radiolan,097900CAKA0000122292,"Slovanet, a. s.",SK,"Galvaniho 19, 82104 Bratislava - mestská časť Ružinov, SK",ACTIVE,GENERAL,ISSUED,legal_core,0.9,slovanet,alt_name,SK,16740,,http://www.slovanet.net,0
+Slovanet/Radiolan,097900CAKA0000122292,"Slovanet, a. s.",SK,"Galvaniho 19, 821 04 Bratislava - mestská časť Ružinov, SK",ACTIVE,GENERAL,ISSUED,legal_core,0.9,slovanet,alt_name,SK,16740,,http://www.slovanet.net,0
 Snuggle,984500FF2DF44E9F4B08,SNUGGLE LIMITED,GB,"12 Holkham Road, PE2 6TE Peterborough, GB",ACTIVE,GENERAL,LAPSED,legal_core,0.9,snuggle,,GB,44756,,,0
 Societatea Naţională de Radiocomunicaţii S.A.,315700JM5EWY75FKI216,SOCIETATEA NATIONALA DE RADIOCOMUNICATII SA,RO,,ACTIVE,GENERAL,LAPSED,legal_core,0.9,societatea nationala de radiocomunicatii,,RO,25863,,http://www.radiocom.ro/,0
 Sungard Availability Services,984500DDABT9E15IEE27,"Sungard Availability Services, LP",US,"680 E SWEDESFORD RD, 19087 WAYNE, US",ACTIVE,GENERAL,LAPSED,legal_core,0.9,sungard availability services,,US,697,,https://www.sungardas.com/,0
@@ -13522,7 +13532,6 @@ Sberbank of Russia PJSC,549300WE6TAF5EEWQS81,"Публичное акционе�
 Bangladesh Telegraph & Telephone Board,254900TOIQCAA9IA5272,Bangladesh Bank,BD,,ACTIVE,GENERAL,ISSUED,as_name_exact,0.85,bangladesh bank,as_name,BD,,ORG-BTTB1-AP-APNIC,,8
 Dimension Data,213800V23ME9KZV4RQ36,NTT DATA SOUTH AFRICA (PTY) LTD,ZA,,ACTIVE,GENERAL,ISSUED,other_name_core,0.85,dimension data,,ZA,,ORG-DD1-AFRINIC,,8
 21vianet(China) Inc.,529900672GYJQ3T38I58,"VNET GROUP, INC.",CN;KY,,ACTIVE,GENERAL,ISSUED,as_name_exact,0.85,vnet group inc,as_name,CN,,@family-49542,,7
-"CDK Global, LLC",5493000L10CYRTHIJ385,CDK GLOBAL II LLC,US,"1950 Hassell Road, 60169 Hoffman Estates, US",ACTIVE,GENERAL,LAPSED,other_name_core,0.85,cdk global,,US,,ADS-17-ARIN,,7
 NTT Communications Corporation,3538006JBG7K58DJHS20,NTTドコモビジネス株式会社,JP,"大手町2-3-1, 100-8019 東京都 千代田区, JP",ACTIVE,GENERAL,ISSUED,as_name_exact,0.85,ntt docomo business inc,as_name,JP,,@aut-131155-APNIC;@aut-18259-APNIC;@aut-23779-APNIC;@aut-24265-APNIC;@aut-59130-APNIC;@family-71400,,7
 TM TECHNOLOGY SERVICES SDN BHD,254900SNFPTSDGGVEK77,TELEKOM MALAYSIA BERHAD,MY,,ACTIVE,GENERAL,ISSUED,as_name_exact,0.85,telekom malaysia berhad,as_name,MY,,ORG-WDSB1-AP-APNIC,,7
 CERN - European Organization for Nuclear Research,8945001PQCC375ANAQ33,CERN Organisation Européenne pour la Recherche Nucléaire,CH,"Esplanade des Particules 1, 1217 Meyrin, CH",ACTIVE,GENERAL,ISSUED,as_name_exact,0.85,european organization for nuclear research,as_name,CH,,ORG-CEOF1-RIPE,,6
@@ -13717,7 +13726,7 @@ Central Cooperative Bank JSC,5299002142DS5ONT5540,ЦЕНТРАЛНА КООПЕ�
 Chimimport Plc,549300GB265U3RQEQC54,ХИМИМПОРТ,BG,"ул. Стефан Караджа 2, 1000 София, BG",ACTIVE,GENERAL,ISSUED,other_name_core,0.85,chimimport,,BG,,ORG-HIM1-RIPE,,1
 China Guangfa Bank,549300WZTQIHZUPFYM20,广发银行股份有限公司,CN,,ACTIVE,GENERAL,LAPSED,other_name_core,0.85,china guangfa bank,,CN,,@aut-137799-APNIC,,1
 "Cisco Systems, Inc. - Talos",549300LKFJ962MZ46593,"CISCO SYSTEMS, INC.",US,"251 LITTLE FALLS DRIVE, 19808 WILMINGTON, US",ACTIVE,GENERAL,ISSUED,as_name_exact,0.85,cisco systems inc,"as_name,active_only",US,12808,,http://www.talosintel.com,1
-"Citadel Investment Group, L.L.C.",549300YY2DLUAENFBW67,CITADEL ENTERPRISE AMERICAS LLC,US,,ACTIVE,GENERAL,ISSUED,as_name_exact,0.85,citadel enterprise americas llc,as_name,US,30997,,https://citadel.com,1
+"Citadel Investment Group, L.L.C.",254900YGLRI5LX1DVN73,CITADEL GP LLC,US,,ACTIVE,GENERAL,ISSUED,other_name_core,0.85,citadel investment group,,US,30997,,https://citadel.com,1
 Citibank Korea,745P3MMS7E8CUVXDRJ82,주식회사 한국씨티은행,KR,,ACTIVE,GENERAL,ISSUED,other_name_core,0.85,citibank korea,,KR,,@aut-23564-APNIC,,1
 Cliffs Natural Resources,549300TM2WLI2BJMDD86,CLEVELAND-CLIFFS INC.,US,"200 PUBLIC SQUARE, 44114 CLEVELAND, US",ACTIVE,GENERAL,ISSUED,other_name_core,0.85,cliffs natural resources,,US,,CNR-17-ARIN,,1
 "Cloudflare Hong Kong, LLC",5493007DY18BGNLDWU14,"CLOUDFLARE, INC.",US,"101 Townsend Street, 94107 San Francisco, US",ACTIVE,GENERAL,ISSUED,as_name_exact,0.85,cloudflare inc,as_name,US,,ORG-CHKL1-AP-APNIC,,1
@@ -13725,7 +13734,7 @@ Coinstar,549300YPRJTKSH93RD71,Outerwall Inc.,US,"PO Box 91258, 98009 Bellevue, U
 "Columbia/HCA Healthcare, Inc.",L3CJ6J7LJ2DX62FTXD46,HCA INC.,US,,ACTIVE,GENERAL,ISSUED,other_name_core,0.85,columbia hca healthcare,,US,,COLUMB-89-ARIN,,1
 Comet Electronics OOD,984500DB5940P9704968,КОМЕТ ЕЛЕКТРОНИКС,BG,"ж.к. Дружба-2, бул./ул. Обиколна № 47, 1582 Столична, BG",ACTIVE,GENERAL,ISSUED,other_name_core,0.85,comet electronics,,BG,,ORG-CE8-RIPE,,1
 "Commercial Bank ""Renaissance Credit"" LLC",2534001KQ4N137FALS60,"Коммерческий банк ""Ренессанс Кредит"" (Общество с ограниченной ответственностью)",RU,"ул. Кожевническая, д. 14, 115114 Москва, RU",ACTIVE,GENERAL,ISSUED,other_name_core,0.85,commercial bank renaissance credit,,RU,,ORG-RCCF1-RIPE,,1
-"Commercial Bank ""STROYLESBANK"" LLC",253400J19F8SERH6VS44,"КОММЕРЧЕСКИЙ БАНК ""СТРОЙЛЕСБАНК"" ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ",RU,"ул. Республики, д.65, 625000 Тюмень, RU",ACTIVE,GENERAL,ISSUED,other_name_core,0.85,commercial bank stroylesbank,,RU,,ORG-CBL21-RIPE,,1
+"Commercial Bank ""STROYLESBANK"" LLC",253400J19F8SERH6VS44,"КОММЕРЧЕСКИЙ БАНК ""СТРОЙЛЕСБАНК"" ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ",RU,"ул. Республики, д.65, 625000 Тюмень, RU",ACTIVE,GENERAL,LAPSED,other_name_core,0.85,commercial bank stroylesbank,,RU,,ORG-CBL21-RIPE,,1
 Commercial Bank Moskommertsbank JSC,253400KDCJH4J89WM664,"Коммерческий банк ""Москоммерцбанк"" (акционерное общество)",RU,"ул. М. Ордынка, д. 20, стр. 1, 119017 Москва, RU",ACTIVE,GENERAL,ISSUED,other_name_core,0.85,commercial bank moskommertsbank,,RU,,ORG-MKB1-RIPE,,1
 Compal Electronics,529900ZPKWFDL21LW166,仁寶電腦工業股份有限公司,TW,,ACTIVE,GENERAL,ISSUED,other_name_core,0.85,compal electronics,,TW,,@aut-131680-APNIC,,1
 Concorde Capital Ltd.,9845007F4386ED3BF952,ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ КОНКОРД КЕПІТАЛ,UA,,ACTIVE,GENERAL,ISSUED,other_name_core,0.85,concorde capital,,UA,,ORG-CCL22-RIPE,,1
@@ -13842,7 +13851,7 @@ Korea Asset Pricing,988400VSHVYY7UQYOW04,한국자산평가 주식회사,KR,"서
 Korea Investment Management CO.,988400P9TPBNDZQI1R54,한국투자신탁운용 (주),KR,"서울특별시 영등포구 여의대로 24 (여의도동, 전국경제인연합회회관), 07321 Seoul, KR",ACTIVE,GENERAL,ISSUED,other_name_core,0.85,korea investment management,,KR,,@aut-131843-APNIC,,1
 Korean Air Lines,988400C2UFBF4B660C58,(주)대한항공,KR,"서울특별시 강서구 하늘길 260 (공항동), 07505 Seoul, KR",ACTIVE,GENERAL,ISSUED,other_name_core,0.85,korean air lines,,KR,,@aut-152214-APNIC,,1
 Kujawsko-Pomorskie Centrum Kompetencji Cyfrowych Sp. z o.o.,25940004RJE1NFCGXS15,KUJAWSKO-POMORSKIE CENTRUM KOMPETENCJI CYFROWYCH SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ W LIKWIDACJI,PL,"TORUŃ WŁOCŁAWSKA 167, 87-100 TORUŃ, PL",ACTIVE,GENERAL,LAPSED,other_name_core,0.85,kujawsko pomorskie centrum kompetencji cyfrowych,,PL,,ORG-KPSI1-RIPE,,1
-L. Perrigo Company,6UBEZRWZ2YF7GIBY6C92,PERRIGO COMPANY,US,"3410 BELLE CHASE WAY, 48911 LANSING, US",ACTIVE,GENERAL,LAPSED,as_name_exact,0.85,perrigo company,as_name,US,,LPERR-ARIN,,1
+L. Perrigo Company,6UBEZRWZ2YF7GIBY6C92,PERRIGO COMPANY,US,"3410 BELLE CHASE WAY, 48911 LANSING, US",ACTIVE,GENERAL,ISSUED,as_name_exact,0.85,perrigo company,as_name,US,,LPERR-ARIN,,1
 LEUKEMIA & LYMPHOMA SOCIETY,254900WLSNSSMFQH6G37,"BLOOD CANCER UNITED, INC.",US,"3 INTERNATIONAL DRIVE, 10573 RYE BROOK, US",ACTIVE,GENERAL,ISSUED,other_name_core,0.85,leukemia and lymphoma society,,US,,LLS-40-ARIN,,1
 LUKOIL Neftohim Burgas AD,485100TJJ5MAH4VCVF30,ЛУКОЙЛ Нефтохим Бургас,BG,,ACTIVE,GENERAL,ISSUED,other_name_core,0.85,lukoil neftohim burgas,,BG,,ORG-LNBA2-RIPE,,1
 Lactalis Vostok JSC,253400A2NYC1EERGDA27,"Акционерное общество ""Лакталис Восток""",RU,"Павло-Слободское п.о. деревня Лешково, дом 180, 143581 Истра, RU",ACTIVE,GENERAL,LAPSED,other_name_core,0.85,lactalis vostok,,RU,,ORG-LACT1-RIPE,,1
@@ -14035,13 +14044,11 @@ Unwired Planet,549300EGSCCDHJ89P871,"Great Elm Capital Group, Inc.",US,"800 Sout
 Urban Networks Inc,254900VJBCFR9CJI8C82,BEANFIELD TECHNOLOGIES INC.,CA,"418-67 Mowat Ave., M6K 3E3 Toronto, CA",ACTIVE,GENERAL,LAPSED,as_name_exact,0.85,beanfield technologies inc,as_name,CA,10652,,http://www.urbanfibre.ca,1
 VELOSTING,335800J8PTTVCC59FS02,VP BROADBAND PRIVATE LIMITED,IN,,ACTIVE,GENERAL,LAPSED,as_name_exact,0.85,vp broadband private limited,as_name,IN,40773,,https://www.velosting.com,1
 VSK LLC,253400V1AGWF7XC07Y03,"Страховое акционерное общество ""ВСК""",RU,"ул. Островная, д. 4, 121552 Москва, RU",ACTIVE,GENERAL,LAPSED,other_name_core,0.85,vsk,,RU,,ORG-VSCL1-RIPE,,1
-VWS Connect B.V.,724500WHJT4Q803AX478,Connect B.V.,NL,"Marie Heinekenplein 404, 1072ML Amsterdam, NL",ACTIVE,GENERAL,ISSUED,as_name_exact,0.85,connect b v,as_name,NL,,ORG-VISB1-RIPE,,1
 Via SP,984500F4BB82D0AB8237,GRUPO CASAS BAHIA S.A.,BR,"AV REBOUCAS 3970, 05402-600 São Paulo, BR",ACTIVE,GENERAL,LAPSED,other_name_core,0.85,via,,BR,34916,,https://viasp.com.br,1
 Vietcombank securities Company limited,2549005EDRD72VJ2O895,Công Ty TNHH Chứng Khoán Vietcombank,VN,"Tầng 5-6-7-8, Tòa Nhà Capital, 10000 Hanoi, VN",ACTIVE,GENERAL,ISSUED,other_name_core,0.85,vietcombank securities,,VN,,@aut-63751-APNIC,,1
 Vodafone Americas,2138009YX5W5DK2G3106,VERIZON AMERICAS INC.,US,"1675 BRAODWAY, SUITE 1200, 80202 DOVER, US",ACTIVE,GENERAL,LAPSED,other_name_core,0.85,vodafone americas,,US,,VU-52-ARIN,,1
 VytlOne,549300WZDG94R7LS2F94,"Maxor National Pharmacy Services, LLC",US,"320 S POLK ST, 79101 AMARILLO, US",ACTIVE,GENERAL,LAPSED,as_name_exact,0.85,maxor national pharmacy services llc,as_name,US,,MNPSC-ARIN,,1
 WALLTOPIA AD,984500D0B93984550A59,Уолтопия,BG,,ACTIVE,GENERAL,ISSUED,other_name_core,0.85,walltopia,,BG,,ORG-WA553-RIPE,,1
-WI - Connect B.V.,724500WHJT4Q803AX478,Connect B.V.,NL,"Marie Heinekenplein 404, 1072ML Amsterdam, NL",ACTIVE,GENERAL,ISSUED,as_name_exact,0.85,connect b v,as_name,NL,,ORG-WB25-RIPE,,1
 WIND HELLAS TELECOMMUNICATIONS SA,98450090FLFADF77EF33,NOVA TELECOMMUNICATIONS & MEDIA ΜΟΝΟΠΡΟΣΩΠΗ Α.Ε.,GR,"Λ. ΑΘΗΝΩΝ 106, 10442 ΚΕΝΤΡΙΚΟΥ ΤΟΜΕΑ ΑΘΗΝΩΝ, GR",ACTIVE,GENERAL,ISSUED,as_name_exact,0.85,nova telecommunications and media single member s a,as_name,GR,15423,,http://www.wind.gr,1
 WOORI Investment @ Securities,9884009L2X3JOW0SF364,주식회사 우리투자증권,KR,"서울특별시 영등포구 의사당대로 96 (여의도동), 07321 Seoul, KR",ACTIVE,GENERAL,ISSUED,other_name_core,0.85,woori investment securities,,KR,,@aut-9856-APNIC,,1
 Washington University in Saint Louis,2V765680J33YAZOYW441,THE WASHINGTON UNIVERSITY,US,"1 BROOKINGS DR, 63130 SAINT LOUIS, US",ACTIVE,GENERAL,ISSUED,as_name_exact,0.85,washington university,as_name,US,21179,,http://wustl.edu,1
@@ -14115,6 +14122,8 @@ U.S. Department of the Interior,2549003ZYZM7FHPZV590,DEPARTMENT OF THE INTERIOR 
 D-Vois Broadband Pvt Ltd,3358004RHM7UDAQTGT92,D-VOIS COMMUNICATIONS PRIVATE LIMITED,IN,"NO.11/1 KHR HOUSE, PALACE ROAD,, 560052 BANGALORE, IN",INACTIVE,GENERAL,RETIRED,as_name_core,0.75,d vois communications,as_name,IN,,@aut-45769-APNIC,,2
 DE-CIX Singapore PTE LTD,5493003852R13BE2DV52,SINGAPORE GP PTE. LTD.,SG,"50 CUSCADEN ROAD #08-01 HPL HOUSE, 249724 SINGAPORE, SG",ACTIVE,GENERAL,LAPSED,as_name_core,0.75,singapore pte ltd,as_name,SG,,ORG-DSPL11-AP-APNIC,,2
 ICT FUTURE Sp. z o.o.,259400AVXAB4SJWJZ307,FUTURE INVESTMENTS FUNDACJA RODZINNA,PL,"Bełchatów Jurajska 2, 97-400 Bełchatów, PL",ACTIVE,GENERAL,ISSUED,as_name_core,0.75,future sp z o o,"as_name,issued_only",PL,40798,ORG-IFSZ2-RIPE,https://ictfuture.pl/,2
+"International Institute of Information Technology (IIIT), Bhubaneshwar",894500B53P2PX92G0960,INTERNATIONAL INSTITUTE OF INFORMATION TECHNOLOGY,IN,,ACTIVE,GENERAL,ISSUED,as_name_core,0.75,international institute of information technology ii,as_name,IN,,@family-67932,,2
+"International Institute of Information Technology (IIIT), Raipur",894500B53P2PX92G0960,INTERNATIONAL INSTITUTE OF INFORMATION TECHNOLOGY,IN,,ACTIVE,GENERAL,ISSUED,as_name_core,0.75,international institute of information technology ii,as_name,IN,,@family-68568,,2
 Ishan's Network,984500A73D98847U8643,ISHAN NETSOL PRIVATE LIMITED,IN,"B-11, PRIVILON, ISKCON CROSS ROAD, 380054 AHMEDABAD, IN",ACTIVE,GENERAL,ISSUED,as_name_core,0.75,ishan netsol; ishan netsol pvt ltd,as_name,IN,,@aut-45117-APNIC,,2
 KIO,5493000VGOF3UCTUXW26,SIXSIGMA NETWORKS MEXICO SA DE CV,MX,"PASEO DE LA REFORMA 5287, 05000 Ciudad de México, MX",ACTIVE,GENERAL,LAPSED,as_name_core,0.75,sixsigma networks mexico; sixsigma networks mexico s a de c v,as_name,MX,17983,,http://www.kio.tech,2
 Kenyan Post & Telecommunications Company / Telkom Kenya Ltd,213800CCL1BXEV95S445,TELKOM KENYA LIMITED,KE,,ACTIVE,GENERAL,LAPSED,as_name_core,0.75,telkom kenya,as_name,KE,,ORG-KPTC1-AFRINIC,,2
@@ -14212,7 +14221,7 @@ JBN telephone Co Inc.,254900WC34B2CGAX7017,"TALERIS CREDIT UNION, INC.",US,"7435
 "JSC ""First Asset Management""",2534001Q3UJR6JXPFU59,"Акционерное общество ""Управляющая компания ""Первая""",RU,"наб. Пресненская, д. 12, 123112 Москва, RU",ACTIVE,GENERAL,ISSUED,as_name_core,0.75,first asset management,as_name,RU,,ORG-CAMC2-RIPE,,1
 "JSC ""Home Credit Bank""",2534009JTH2EJ2710B06,"""Home Credit Bank"" АҚ (""ForteBank"" АҚ ЕБ)",KZ,"1/1 Shashkina Street, 050040 Almaty, KZ",ACTIVE,GENERAL,ISSUED,as_name_core,0.75,home credit bank,as_name,KZ,,ORG-JCB7-RIPE,,1
 JSC Altyn Bank (SB of China Citic Bank Corporation Ltd),213800YHAR3DBH4BPS22,Акционерное общество «Altyn Bank»,KZ,"109B Abay Ave, A05A1B9 Almaty, KZ",ACTIVE,GENERAL,ISSUED,as_name_core,0.75,altyn bank,as_name,KZ,,ORG-JABO2-RIPE,,1
-JSC Bank 131,253400N5M7H6X6F5ZF78,"Акционерное общество ""Банк 131""",RU,"улица Некрасова, д. 38, 420012 Казань, RU",ACTIVE,GENERAL,LAPSED,as_name_core,0.75,bank 131,as_name,RU,,ORG-JB172-RIPE,,1
+JSC Bank 131,253400N5M7H6X6F5ZF78,"Акционерное общество ""Банк 131""",RU,"УЛ. КАРЛА МАРКСА, ЗД. 28, 420012 Казань, RU",ACTIVE,GENERAL,ISSUED,as_name_core,0.75,bank 131,as_name,RU,,ORG-JB172-RIPE,,1
 JSC Freedom Finance,254900UPJMM9MYAALA27,"АО ""Фридом Финанс""",KZ,,ACTIVE,GENERAL,ISSUED,as_name_core,0.75,freedom finance,as_name,KZ,,ORG-JFF1-RIPE,,1
 JSC IVA Partners,253400RCUN54AJW68Q86,"Акционерное общество ""ИВА Партнерс""",RU,"Пресненская набережная, дом 8, строение 1, 123112 Москва, RU",ACTIVE,GENERAL,ISSUED,as_name_core,0.75,iva partners,"as_name,active_only",RU,,ORG-IPL30-RIPE,,1
 JSC Kaspi Bank,2549008W9QK6DLKQJ765,Kaspi Bank JSC,KZ,"154A, A15E1Y3 Almaty, KZ",ACTIVE,GENERAL,ISSUED,as_name_core,0.75,kaspi bank,as_name,KZ,,ORG-JKB2-RIPE,,1
@@ -14242,7 +14251,6 @@ Mobitel Sri Lanka,984500DA64C3WF602A85,MOBITEL (PRIVATE) LIMITED,LK,"No.148/15, 
 NORMHOST SARL,8945005MBFV0UT4H9U18,VOIP TELECOM,FR,"105 rue jules guesde, 92300 levallois-perret, FR",ACTIVE,GENERAL,LAPSED,as_name_core,0.75,voip telecom sas,as_name,FR,22494,,https://www.voip-telecom.com/,1
 "NT Spark, LLC",5493000GIQF3CT5DAR18,SPARK L.P.,US,,ACTIVE,GENERAL,LAPSED,as_name_core,0.75,spark llc,as_name,US,,NSL-375-ARIN,,1
 NTT Security (US) Inc.,5493005RSCVBUTB80M24,SECURITY CREDIT UNION,US,"5255 Security Park Boulevard, 48439 Grand Blanc, US",ACTIVE,GENERAL,LAPSED,as_name_core,0.75,security inc,as_name,US,,NSU-41-ARIN,,1
-NXT Initiative SAS,894500OO9BX9Z8MNP342,INITIATIVE,FR,"ROUTE DE LA SIROLE 7, 06100 NICE, FR",ACTIVE,GENERAL,ISSUED,as_name_core,0.75,initiative sas,as_name,FR,22196,ORG-NIS31-RIPE,https://nextmap.io,1
 NYC Mesh Inc.,984500FFF2EV5CP6E404,"MESH, LLC",US,"5603 36TH PL, 20782 HYATTSVILLE, US",ACTIVE,GENERAL,ISSUED,as_name_core,0.75,mesh inc,as_name,US,,NM-920-ARIN,,1
 NYCMesh,984500FFF2EV5CP6E404,"MESH, LLC",US,"5603 36TH PL, 20782 HYATTSVILLE, US",ACTIVE,GENERAL,ISSUED,as_name_core,0.75,mesh inc,as_name,US,15980,,https://nycmesh.net/,1
 Net-Admin S.r.l.,81560082E75513E14437,PLANETEL S.P.A.,IT,"VIA BOFFALORA, 4, 24048 TREVIOLO, IT",ACTIVE,GENERAL,ISSUED,as_name_core,0.75,planetel spa,as_name,IT,30560,,https://www.net-admin.it/,1
@@ -14292,7 +14300,7 @@ TK Telekom sp. z o.o.,259400UVVVV5CTJCBZ44,"""TELEKOM"" SPÓŁKA Z OGRANICZONĄ 
 Television Costa Blanca S.L.,959800MFD55JAC280X72,AVATEL TELECOM S.A.,ES,"Avenida de la Transición Española Parque Empresarial Omega 26 Edificio F, 28108 Alcobendas, ES",ACTIVE,GENERAL,ISSUED,as_name_core,0.75,avatel telecom sa,as_name,ES,10610,,https://www.tvt.es,1
 Thai Airways International,2549006AD13IKWER8227,บริษัท การบินไทย จำกัด (มหาชน),TH,"89 ถนนวิภาวดีรังสิต แขวงจอมพล, 10900 กรุงเทพมหานคร, TH",ACTIVE,GENERAL,ISSUED,as_name_core,0.75,thai airways international public company,as_name,TH,,ORG-TAI1-AP-APNIC,,1
 Tikona Digital Networks,335800V7T4F7OMUMRD97,TIKONA INFINET PRIVATE LIMITED,IN,"3A, 3RD FLOOR, CORPORA,, 400078 MUMBAI, IN",ACTIVE,GENERAL,ISSUED,as_name_core,0.75,tikona infinet ltd,as_name,IN,3624,,http://www.tikona.in,1
-Tom Hatzer trading as twopeaks digital e.U.,9845009459657U0D0D45,twopeaks digital e.U.,AT,"Neue Schanze 22/6, 6900 Lochau, AT",ACTIVE,SOLE_PROPRIETOR,ISSUED,as_name_core,0.75,twopeaks digital gmbh,as_name,AT,,ORG-TWOP1-RIPE,,1
+Tom Hatzer trading as twopeaks digital e.U.,9845009459657U0D0D45,twopeaks digital e.U.,AT,"Neue Schanze 22/6, 6900 Lochau, AT",INACTIVE,SOLE_PROPRIETOR,RETIRED,as_name_core,0.75,twopeaks digital gmbh,as_name,AT,,ORG-TWOP1-RIPE,,1
 "UC Health, LLC",5493001SHNGOL7L6PV15,"NaeroDynamics, Inc.",US,,ACTIVE,GENERAL,LAPSED,as_name_core,0.75,health llc,as_name,US,,HAGC-2-ARIN,,1
 "VAINAVI INDUSTIES LTD, INTERNET SERVICE PROVIDER, INDIA",6488DQ376K8I05U6AX65,D-ATUM VILCOM PRIVATE LIMITED,IN,"1-8-741 Prakash Nagar, Begumpet, 500016 Hyderabad, IN",ACTIVE,GENERAL,ISSUED,as_name_core,0.75,d atum vilcom pvt ltd,as_name,IN,,@aut-45582-APNIC,,1
 VEV Romerike AS,5967007LIEEXZXF29443,ROMERIKE SPAREBANK,NO,"Torvet 5, 2000 LILLESTRØM, NO",ACTIVE,GENERAL,ISSUED,as_name_core,0.75,romerike as,as_name,NO,28908,ORG-RBA3-RIPE,http://www.romerikebb.no,1
@@ -14303,6 +14311,7 @@ VNG Singapore PTE. LTD.,5493003852R13BE2DV52,SINGAPORE GP PTE. LTD.,SG,"50 CUSCA
 W Key srl,815600EB2CEEDE444139,KEY S.R.L.,IT,,ACTIVE,GENERAL,ISSUED,as_name_core,0.75,key srl,"as_name,legal_form",IT,,ORG-WKS1-RIPE,,1
 "WIIT Group (IT, DE, CH)",815600AB2BDB42BC0E81,WIIT S.P.A.,IT,"VIA DEI MERCANTI, 12, 20121 MILANO, IT",ACTIVE,GENERAL,ISSUED,as_name_core,0.75,wiit ag,as_name,IT,7459,,https://www.wiit.cloud,1
 WPM Software Ltd,9845003F1A3B6A4C8551,SOFTWARE A S LIMITED,GB,"84 Stafford Road, SM6 9AY Wallington, GB",ACTIVE,GENERAL,ISSUED,as_name_core,0.75,software ltd,"as_name,active_only,issued_only",GB,,ORG-WSL4-RIPE,,1
+WWW Passport Inc,549300LVTBPPSMWM6317,"Passport II, LP",US,,ACTIVE,GENERAL,LAPSED,as_name_core,0.75,passport inc,as_name,US,,WWWPAS-ARIN,,1
 Watchever Group,9695005QTEOY4P3FW612,DAILYMOTION,FR,"50 RUE CAMILLE DESMOULINS, 92130 ISSY-LES-MOULINEAUX, FR",ACTIVE,GENERAL,LAPSED,as_name_core,0.75,dailymotion s a,as_name,FR,8617,,http://www.watchever-group.com/,1
 Wiber,959800MFD55JAC280X72,AVATEL TELECOM S.A.,ES,"Avenida de la Transición Española Parque Empresarial Omega 26 Edificio F, 28108 Alcobendas, ES",ACTIVE,GENERAL,ISSUED,as_name_core,0.75,avatel telecom sa,as_name,ES,16819,,https://www.wiber.es,1
 Wico Comunicarse Es Facil,9598003PV3C2NK3PAP61,FREE TECHNOLOGIES EXCOM SL,ES,"Avenida de Bruselas 16 P1 1I, 28108 Alcobendas, ES",ACTIVE,GENERAL,ISSUED,as_name_core,0.75,free technologies excom s l,as_name,ES,29580,,https://grupowico.es/,1
@@ -14334,7 +14343,7 @@ DSM Grup Danismanlik Iletisim ve Satis Ticaret Anonim Sirketi,78900093SK2WUJDTEL
 "Dhirubhai Ambani Institute of Information and communication Technology, Gandhinagar",335800HJKD5VYJD99160,DHIRUBHAI AMBANI UNIVERSITY,IN,,ACTIVE,GENERAL,ISSUED,fuzzy,0.7,dhirubhai ambani institute of information and communication technology,score=92,IN,,@family-68455,,2
 "EUGENE INVESTMENT FUTURES Co.,Ltd.",549300QJINQQJ6TTT232,유진투자선물 주식회사,KR,"서울특별시 영등포구 국제금융로 39 (여의도동, 브라이튼 여의도), 07339 Seoul, KR",ACTIVE,GENERAL,ISSUED,fuzzy,0.7,eugene investment and futures,score=93,KR,,@aut-131852-APNIC,,2
 Euronext Athens Holding S.A.,549300GSRN07MNENPL97,EURONEXT ATHENS HOLDING A.E,GR,"ATHINON AVENUE 110, 104 42 ATHENS, GR",ACTIVE,GENERAL,ISSUED,fuzzy,0.7,euronext athens holding ae,score=94,GR,,ORG-HLX1-RIPE,,2
-"Far EastTone Telecommunication Co., Ltd.",529900L7W7BWDLVZL253,FAR EASTONE TELECOMMUNICATIONS CO. LTD,TW,,ACTIVE,GENERAL,PENDING_TRANSFER,fuzzy,0.7,far eastone telecommunications,score=97,TW,,@aut-18412-APNIC,,2
+"Far EastTone Telecommunication Co., Ltd.",529900L7W7BWDLVZL253,FAR EASTONE TELECOMMUNICATIONS CO. LTD,TW,,ACTIVE,GENERAL,PENDING_ARCHIVAL,fuzzy,0.7,far eastone telecommunications,score=97,TW,,@aut-18412-APNIC,,2
 Financial Database Services,5493005MOTNOE3CPOE23,"FINANCIAL DATA SERVICES, LLC",US,"4800 DEER LAKE DRIVE EAST, 32246 JACKSONVILLE, US",ACTIVE,GENERAL,ISSUED,fuzzy,0.7,financial data services,score=92,US,,FDS-25-ARIN,,2
 Foundation of Research and Technology Hellas,213800ANFZIS1H2S2G51,ΙΔΡΥΜΑ ΤΕΧΝΟΛΟΓΙΑΣ ΚΑΙ ΕΡΕΥΝΑΣ,GR,"100, PLASTIRA AVENUE-VASSILIKA VOUTON, 70013 HERAKLION, GR",ACTIVE,GENERAL,LAPSED,fuzzy,0.7,foundation for research and technology hellas,score=92,GR,15096,ORG-FORA4-RIPE,http://www.forth.gr,2
 GDV Dienstleistung GmbH,529900NOTG1MAAKUXV85,GDV Dienstleistungs-GmbH,DE,"Frankenstraße 18, 20097 Hamburg, DE",ACTIVE,GENERAL,ISSUED,fuzzy,0.7,gdv dienstleistungs,score=97,DE,,ORG-GDCK1-RIPE,,2
@@ -14345,7 +14354,6 @@ ITEAM 10 AS,984500BUF42DF7A7C912,ITEAM 1 AS,NO,"Kongens gate 51, 8514 NARVIK, NO
 "Indian Institute of Information Technology Design and Manufacturing (IIIT), Jabalpur",335800NM4FB5F34MXJ56,INDIAN INSTITUTE OF INFORMATION TECHNOLOGY DESIGN AND MANUFACTURING KANCHEEPURAM,IN,,ACTIVE,RESIDENT_GOVERNMENT_ENTITY,ISSUED,fuzzy,0.7,indian institute of information technology design and manufacturing kancheepuram,score=92,IN,,@family-68130,,2
 "Indian Institute of Management, Raipur",984500BFDE895FB7A292,INDIAN INSTITUTE OF MANAGEMENT UDAIPUR,IN,,ACTIVE,GENERAL,ISSUED,fuzzy,0.7,indian institute of management udaipur,score=96,IN,,@family-68572,,2
 "Indian Institute of Technology (IIT), Mandi",335800JRWLBDZSBGEB86,INDIAN INSTITUTE OF TECHNOLOGY MADRAS,IN,,ACTIVE,GENERAL,ISSUED,fuzzy,0.7,indian institute of technology madras,score=93,IN,,@family-68356,,2
-"International Institute of Information Technology (IIIT), Raipur",894500B53P2PX92G0960,INTERNATIONAL INSTITUTE OF INFORMATION TECHNOLOGY,IN,,ACTIVE,GENERAL,ISSUED,fuzzy,0.7,international institute of information technology,score=93,IN,,@family-68568,,2
 "Jaypee University of Engineering & Technology, Guna",335800THVSCD5UJTRB08,JAYPEE UNIVERSITY OF ENGINEERING AND TECHNOLOGY,IN,"0, A B ROAD RAGHOGARH, GUNA, 473226 GUNA, IN",ACTIVE,GENERAL,ISSUED,fuzzy,0.7,jaypee university of engineering and technology,score=95,IN,,@family-68122,,2
 "Joint Stock Company ""BM-Bank""",253400MF70R9W1E92E58,ББР Банк (акционерное общество),RU,"1-ый Николощеповский пер., д. 6, стр. 1, 121099 Москва, RU",ACTIVE,GENERAL,ISSUED,fuzzy,0.7,joint stock company bbr bank,score=95,RU,,ORG-JSC15-RIPE,,2
 "Krishna Institute of Medical Sciences, Karad",254900JA6LS4UY2ZCR81,KRISHNA INSTITUTE OF MEDICAL SCIENCES LIMITED,IN,"D. NO. 1-8-31/1, MINISTER'S ROAD, SECUNDERABAD-3., 500003 SECUNDERABAD, IN",ACTIVE,GENERAL,ISSUED,fuzzy,0.7,krishna institute of medical sciences,score=92,IN,,@family-68041,,2
@@ -14578,7 +14586,7 @@ Metropolitan Transit Authority of Harris County,549300TNA5AE8R64TU89,"Metropolit
 Michael Stenz,391200IHTS9R9VGX0S59,Michael Sterz GmbH,DE,"Meisenweg 8, 84184 Tiefenbach, OT Ast, DE",ACTIVE,GENERAL,ISSUED,fuzzy,0.7,michael sterz,score=92,DE,,ORG-MS353-RIPE,,1
 Military commercial join stock bank,5493007XE88E8JRNTJ93,NGÂN HÀNG THƯƠNG MẠI CỔ PHẦN QUÂN ĐỘI,VN,"18 LE VAN LUONG, TRUNG HOA WARD, CAU GIAY DISTRICT, 12200 HA NOI, VN",ACTIVE,GENERAL,ISSUED,fuzzy,0.7,military commercial joint stock bank,score=99,VN,,@aut-131364-APNIC,,1
 "Millennium Technology Group, Inc.",984500E4674X85K76092,"PRIMEON, INC.",US,"18 Commerce Way, Suite 3000, 01801 Woburn, US",ACTIVE,GENERAL,ISSUED,fuzzy,0.7,millennium technologie group,score=95,US,,RMTG-ARIN,,1
-Moore & Van Allen PLCC,549300O4Z677LX6LJP79,MOORE & VAN ALLEN PLLC,US,,ACTIVE,GENERAL,ISSUED,fuzzy,0.7,moore and van allen pllc,score=96,US,,MVAP-ARIN,,1
+Moore & Van Allen PLCC,549300O4Z677LX6LJP79,MOORE & VAN ALLEN PLLC,US,,ACTIVE,GENERAL,PENDING_TRANSFER,fuzzy,0.7,moore and van allen pllc,score=96,US,,MVAP-ARIN,,1
 Mortgage Gauranty Insurance Corp,254900FCAQTSUG9PVS64,Mortgage Guaranty Insurance Corporation,US,"250 East Kilbourn Avenue, 53202 Milwaukee, US",ACTIVE,GENERAL,ISSUED,fuzzy,0.7,mortgage guaranty insurance,score=96,US,,MGIC-4-ARIN,,1
 Museum of New Zealand Te Papa Tongarewa,9845005MB0AA1F74F624,Museum of New Zealand Te Papa Tongarewa Board,NZ,"55 Cable Street, 6011 Wellington, NZ",ACTIVE,RESIDENT_GOVERNMENT_ENTITY,LAPSED,fuzzy,0.7,museum of new zealand te papa tongarewa board,score=93,NZ,,ORG-MONZ1-AP-APNIC,,1
 Mutuelle Assurance Instituteur France STE,9695004UZUXJ87SG4V19,MUTUELLE ASSURANCE INSTITUTEUR FRANCE,FR,"200 AVENUE SALVADOR ALLENDE, 79000 NIORT, FR",ACTIVE,GENERAL,ISSUED,fuzzy,0.7,mutuelle assurance instituteur france,score=95,FR,,ORG-MAIF1-RIPE,,1
@@ -14609,7 +14617,6 @@ POLSKIE RADIO-REGIONALNA ROZGLOSNIA W OLSZTYNIE RADIO OLSZTYN S.A.,25940048PJ064
 PORT LOTNICZY WROCLAW SA,2594002VPF3K6X0SG224,"""PORT LOTNICZY WROCŁAW"" SPÓŁKA AKCYJNA",PL,"WROCŁAW GRANICZNA 190, 54-530 WROCŁAW, PL",ACTIVE,GENERAL,ISSUED,fuzzy,0.7,port lotniczy wrocław,score=95,PL,,ORG-PLWS1-RIPE,,1
 PT Bank Rakyat Indonesia,254900SLQYK109C48E67,"PT BANK RAYA INDONESIA, Tbk",ID,"Gedung Menara BRILiaN lANTAI 2. Jl Gatot Subroto No 177A Menteng Dalam, Kecamatan Tebet, 12870 JAKARTA SELATAN, ID",ACTIVE,GENERAL,LAPSED,fuzzy,0.7,pt bank raya,score=92,ID,,@aut-133843-APNIC,,1
 PT Pelabuhan Indonesia I (Persero),254900Y6SH3NRN1A8R64,PT PELABUHAN INDONESIA III (PERSERO),ID,,ACTIVE,GENERAL,LAPSED,fuzzy,0.7,pt pelabuhan indonesia iii,score=96,ID,,@aut-135461-APNIC,,1
-PT Pelabuhan Indonesia II,254900Y6SH3NRN1A8R64,PT PELABUHAN INDONESIA III (PERSERO),ID,,ACTIVE,GENERAL,LAPSED,fuzzy,0.7,pt pelabuhan indonesia iii,score=98,ID,,@aut-131761-APNIC,,1
 Panstwowa Wyzsza Szkola Techniczno - Ekonomiczna im. ks. Bronislawa Markiewicza w Jaroslawiu,259400010R51J3H8N383,PAŃSTWOWA AKADEMIA NAUK STOSOWANYCH IM. KS. BRONISŁAWA MARKIEWICZA W JAROSŁAWIU,PL,"JAROSŁAW Stefana Czarnieckiego 16, 37-500 JAROSŁAW, PL",ACTIVE,GENERAL,ISSUED,fuzzy,0.7,panstwowa wyzsza szkoła techniczno ekonomiczna im ks bronisława markiewicza w jarosławiu,score=97,PL,,ORG-PWST2-RIPE,,1
 Pension Insurance Company UBB EAD,549300T9SPJU3RX5P754,Пенсионноосигурителна компания ОББ - ЕАД,BG,"89B, Vitosha blvd., Millennium Center, 16th Floor, 1463 Sofia, BG",ACTIVE,GENERAL,ISSUED,fuzzy,0.7,pension insurance company ubb,score=94,BG,,ORG-IPIC1-RIPE,,1
 Plasser und Theurer Export von Bahnbaumaschinen Gesellschaft m.b.H.,529900QF6F5IB9WQCL03,"Plasser & Theurer, Export von Bahnbaumaschinen, Gesellschaft m.b.H.",AT,"Johannesgasse 3, 1010 Wien, AT",ACTIVE,GENERAL,ISSUED,fuzzy,0.7,plasser and theurer export von bahnbaumaschinen gesellschaft m b h,score=94,AT,,ORG-PUTE1-RIPE,,1
@@ -14694,7 +14701,7 @@ Vodafone Portugal - Communicacoes Pessoais S.A.,213800IDK8UTYDSFOG74,VODAFONE PO
 WELCOME AIPORT SERVICES sp. z o.o.,2594005C9C3G3MCG7H39,WELCOME AIRPORT SERVICES SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ,PL,"WARSZAWA ŻWIRKI I WIGURY 1, 00-906 WARSZAWA, PL",ACTIVE,GENERAL,LAPSED,fuzzy,0.7,welcome airport services,score=98,PL,,ORG-WASS1-RIPE,,1
 Watani Investment Company KSC (closed),2138006Q9ECC6FOBPT48,شركة الوطني للإستثمار ش.م.ك.م,KW,,ACTIVE,GENERAL,ISSUED,fuzzy,0.7,watani investment company kscc,score=98,KW,,ORG-WICK1-RIPE,,1
 Wirtschaftskammer Kaernten,529900PG7HPRWDBQC263,Wirtschaftskammer Kärnten,AT,"Europaplatz 1, 9021 Klagenfurt am Wörthersee, AT",ACTIVE,GENERAL,ISSUED,fuzzy,0.7,wirtschaftskammer karnten,score=98,AT,,ORG-WK4-RIPE,,1
-Wojewodztwo Mazowiecki,259400VVTBE35T4B3F80,WOJEWÓDZTWO MAZOWIECKIE,PL,"WARSZAWA JAGIELLOŃSKA 26, 03-719 WARSZAWA, PL",ACTIVE,RESIDENT_GOVERNMENT_ENTITY,ISSUED,fuzzy,0.7,wojewodztwo mazowieckie,score=98,PL,,ORG-UMWM3-RIPE,,1
+Wojewodztwo Mazowiecki,259400VVTBE35T4B3F80,WOJEWÓDZTWO MAZOWIECKIE,PL,"WARSZAWA Chmielna 85/87, 00-805 WARSZAWA, PL",ACTIVE,RESIDENT_GOVERNMENT_ENTITY,ISSUED,fuzzy,0.7,wojewodztwo mazowieckie,score=98,PL,,ORG-UMWM3-RIPE,,1
 Wojewodztwo Podlaskie,25940012SRJPEZPPUQ91,Województwo Opolskie,PL,"Opole Ostrówek 5, 45-088 Opole, PL",ACTIVE,RESIDENT_GOVERNMENT_ENTITY,LAPSED,fuzzy,0.7,wojewodztwo opolskie,score=93,PL,,ORG-WP31-RIPE,,1
 Wolff & Mueller Holding GmbH & Co KG,8945008MV63U0I54ZY53,WOLFF & MÜLLER Holding GmbH & Co. KG,DE,"Schwiebedinger Str. 107, 70435 Stuttgart, DE",ACTIVE,GENERAL,ISSUED,fuzzy,0.7,wolff and muller holding,score=98,DE,,ORG-WMGC1-RIPE,,1
 Wolters Kluwer Canadian Limited,984500107NE1I1E88819,WOLTERS KLUWER CANADA LIMITED,CA,"90 Sheppard Avenue East, Suite 300, M2N 6X1 North York, CA",ACTIVE,GENERAL,ISSUED,fuzzy,0.7,wolters kluwer canada,score=95,CA,,CCL-41-ARIN,,1
@@ -14730,7 +14737,7 @@ Air Medical Group Holdings,254900O8UYOM9IR17A31,CHITRA HOLDINGS LLC,US,"209 STAT
 CEZNET s.r.o.,315700V9QTIHTNTDZB44,"ČEZ Energo, s.r.o.",CZ,"Duhová 1531/3, 140 00 Praha, CZ",ACTIVE,GENERAL,ISSUED,address_name,0.6,cez energo,"whois_address,score=62",CZ,10131,ORG-TBS13-RIPE,http://www.internext.cz,8
 Flexential Colorado Corp.,549300M6D163XS0DO113,FLEXENTIAL INTERMEDIATE CORPORATION,US,"8809 Lenox Pointe Drive, 28273 Charlotte, US",ACTIVE,GENERAL,LAPSED,address_name,0.6,flexential intermediate,"whois_address,score=69",US,,VINS-ARIN,,8
 Nostravant S.L.L.,959800KU1KPX38X2DZ04,NOSTRAVANT SLL,ES,"AVDA. CASTELL VELL 151, 12004 Castellón de la Plana/Castelló de la Plana, ES",ACTIVE,GENERAL,ISSUED,address_name,0.6,nostravant,"whois_address,score=100",ES,,ORG-NS244-RIPE;ORG-NS332-RIPE,,8
-PhoenixNAP LLC,549300AC0LNX8QT0G149,"PHOENIX NAP, LLC",US,"3402 East University Drive, 85034 Phoenix, US",ACTIVE,GENERAL,LAPSED,address_name,0.6,phoenix nap,"whois_address,score=67",US,,PHOEN-56-ARIN,,8
+PhoenixNAP LLC,549300AC0LNX8QT0G149,"PHOENIX NAP, LLC",US,"3402 East University Drive, 85034 Phoenix, US",ACTIVE,GENERAL,PENDING_TRANSFER,address_name,0.6,phoenix nap,"whois_address,score=67",US,,PHOEN-56-ARIN,,8
 Your Hosting B.V.,98450097BAEFA9F16881,Your.Online B.V.,NL,"Grote Voort 225, 8041BK Zwolle, NL",ACTIVE,GENERAL,LAPSED,address_name,0.6,your online,"whois_address,score=70",NL,,ORG-SCB10-RIPE,,8
 Eurofiber France SAS,969500QKYXF62Q5BWJ43,WE + HOLDING FRANCE,FR,"15 RUE ROUGET DE LISLE, 92130 ISSY-LES-MOULINEAUX, FR",ACTIVE,GENERAL,LAPSED,address_name,0.6,we holding france,"whois_address,score=61",FR,,ORG-EFS19-RIPE,,7
 FIBRAWORLD TELECOM S.A.U.,959800B32FGMQ7B6PZ28,FIBRAWORLD TELECOM SA,ES,"PLAZA SAGASTA 8, 03600 ELDA, ES",ACTIVE,GENERAL,LAPSED,address_name,0.6,fibraworld telecom,"whois_address,score=100",ES,18903,ORG-TS240-RIPE,https://www.cableworld.es,7
@@ -14980,7 +14987,6 @@ Alexander Hjelm,64884DR6H83VZP631Z60,HJELM ENTERPRISES AB,SE,"Sveavägen 5b, 711
 Alfred Talke GmbH & Co.KG,529900EQW9WG39970041,Grundstücksgesellschaft Alfred Talke GmbH & Co. KG,DE,"Max-Planck-Str. 20, 50354 Hürth, DE",ACTIVE,GENERAL,ISSUED,address_name,0.6,grundstucksgesellschaft alfred talke,"whois_address,score=100,legal_form",DE,,ORG-ATGC3-RIPE,,1
 Allegheny Technologies Incorporated,549300DENQ4BRQVUPQ97,Allegheny Technologies Holdings S.à r.l.,LU;US,"1000 6 PPG Place, 15222 Pittsburgh, US",ACTIVE,GENERAL,LAPSED,address_name,0.6,allegheny technologies holdings,"whois_address,score=100",US,,AT-1148-ARIN,,1
 Alliance Nationale des Mutualites Chretiennes,699400IYW4ETK9NHDV97,Alliance Nationale des Mutualités Chrétiennes - Landsbond der Christelijke Mutualiteiten,BE,"Haachtsesteenweg 579 bus 40, 1030 Schaarbeek, BE",ACTIVE,GENERAL,ISSUED,address_name,0.6,alliance nationale des mutualites chretiennes landsbond der christelijke mutualiteiten,"whois_address,score=100",BE,,ORG-ANDM2-RIPE,,1
-Almaviva S.p.A.,815600A862DA4DD9E211,ALMAVIVA - THE ITALIAN INNOVATION COMPANY S.P.A. IN BREVE ALMAVIVA S.P.A.,IT,"VIA DI CASAL BOCCONE, 188/190, 00137 ROMA, IT",ACTIVE,GENERAL,ISSUED,address_name,0.6,almaviva the italian innovation company s p a in breve almaviva,"whois_address,score=100,issued_only",IT,,ORG-AS212-RIPE,,1
 American Public University System,254900GZNX6TJQGM4S17,"AMERICAN PUBLIC EDUCATION, INC.",US,"111 WEST CONGRESS STREET, 25414 CHARLES TOWN, US",ACTIVE,GENERAL,ISSUED,address_name,0.6,american public education,"whois_address,score=75",US,,APUS-5-ARIN,,1
 American Solutions for Business,549300M5SLKFL63N5D88,"American Business Forms, Inc.",US,"31 East Minnesota Avenue, 56334 Glenwood, US",ACTIVE,GENERAL,LAPSED,address_name,0.6,american business forms,"whois_address,score=85",US,,AMERI-672-ARIN,,1
 "Americold Logistics, LLC",254900IVZS8LCA24EE61,"AMERICOLD ALLENTOWN PROPCO, LLC",US,"10 GLENLAKE PARKWAY, 30328 ATLANTA, US",ACTIVE,GENERAL,ISSUED,address_name,0.6,americold allentown propco,"whois_address,score=64,active_only,legal_form",US,,ALL-376-ARIN,,1
@@ -15064,7 +15070,7 @@ COAXIS ASP SAS,9695007Q28C89JXQW671,FINANCIERE COAXIS,FR,"2322 ROUTE DU LATERAL,
 "COHEN & STEERS CAPITAL MGMT., INC.",549300XXIA338A0X2K65,"COHEN & STEERS, INC.",US,"1166 AVENUE OF THE AMERICAS, 10036 NEW YORK, US",ACTIVE,GENERAL,ISSUED,address_name,0.6,cohen and steers,"whois_address,score=100",US,,CSCM-1-ARIN,,1
 COLLETTE VACATIONS,54930031CCOPNA1WNJ10,"COLLETTE TRAVEL SERVICE, INC.",US,"162 MIDDLE STREET, 02860 PAWTUCKET, US",ACTIVE,GENERAL,ISSUED,address_name,0.6,collette travel service,"whois_address,score=62",US,,CTS-157-ARIN,,1
 COLUMBUS NETWORKS COLOMBIA,254900TE7NTB80BX2M83,Astara Colombia SAS,CO,"AVENIDA CARRERA 45 108 27 TORRE 3, 111111 BOGOTA, CO",ACTIVE,GENERAL,ISSUED,address_name,0.6,astara colombia,"pdb_address,score=70",CO,22103,,http://www.cwnetworks.com,1
-"CONFIE ADMINISTRATIVE SERVICES, INC.",25490085LFM0B28DF835,CONFIE HOLDING II CO.,US,"7711 CENTER AVE, 92647 HUNTINGTON BEACH, US",ACTIVE,GENERAL,ISSUED,address_name,0.6,confie holding ii,"whois_address,score=52",US,,CAS-331-ARIN,,1
+"CONFIE ADMINISTRATIVE SERVICES, INC.",25490085LFM0B28DF835,CONFIE HOLDING II CO.,US,"7711 CENTER AVE, 92647 HUNTINGTON BEACH, US",ACTIVE,GENERAL,ISSUED,address_name,0.6,confie holding,"whois_address,score=60",US,,CAS-331-ARIN,,1
 COOPSERVICE S. COOP P.A.,815600C16630E893FB87,COOPSERVICE SOCIETA' COOPERATIVA PER AZIONI ABBREVIABILE IN COOPSERVICE S.COOP.P.A.,IT,"VIA ROCHDALE, 5, 42122 REGGIO EMILIA, IT",ACTIVE,GENERAL,ISSUED,address_name,0.6,coopservice societa cooperativa per azioni abbreviabile in coopservice s coop,"whois_address,score=100",IT,,ORG-CSCP1-RIPE,,1
 CPL CONCORDIA Soc. Coop.,815600A5C1DD6C3A8455,CPL CONCORDIA SOCIETA' COOPERATIVA IN FORMA ABBREVIATA CPL CONCORDIA SOC. COOP.,IT,"VIA A.GRANDI, 39, 41033 CONCORDIA SULLA SECCHIA, IT",ACTIVE,GENERAL,ISSUED,address_name,0.6,cpl concordia societa cooperativa in forma abbreviata cpl concordia soc coop,"whois_address,score=100",IT,,ORG-CCSC3-RIPE,,1
 CPS ENERGY,549300AYIIWTG4K3GC05,CPS Energy Pension Trust,US,"500 McCullough Ave, 78215 San Antonio, US",ACTIVE,GENERAL,ISSUED,address_name,0.6,cps energy pension trust,"whois_address,score=100",US,,CPSEN-1-ARIN,,1
@@ -15118,6 +15124,7 @@ Clark Pest Control,549300DOGER7ZTIK5E11,"Clark Pest Control of Stockton, Inc.",U
 Claus Plachetka trading as aipi e. K.,984500B36DFG88IC7761,aipi e. K.,DE,"Grenzstraße 4, 26919 Brake, DE",ACTIVE,SOLE_PROPRIETOR,ISSUED,address_name,0.6,aipi,"whois_address,score=100",DE,,ORG-CPTA1-RIPE,,1
 CleverIT B.V.,984500EC3BAV3DEC1T37,CleverEnable B.V.,NL,"Postbus 240, 5600 AE Eindhoven, NL",ACTIVE,GENERAL,LAPSED,address_name,0.6,cleverenable,"whois_address,score=60",NL,,ORG-CB113-RIPE,,1
 CloudCall LTD,213800CQVFAG2XRDDA80,CLOUDCALL GROUP PLC,GB,"1 COLTON SQUARE, LE1 1QH LEICESTER, GB",ACTIVE,GENERAL,LAPSED,address_name,0.6,cloudcall group,"whois_address,score=100",GB,,ORG-SL418-RIPE,,1
+CloudHosting SIA,984500D02F95AB2C4E51,"SIA ""CloudHosting""",LV,"Bērzaunes iela 1, LV-1039 Rīga, LV",ACTIVE,GENERAL,ISSUED,address_name,0.6,sia cloudhosting,"whois_address,score=100",LV,15150,ORG-ES141-RIPE,https://www.cloudhosting.lv,1
 "Cloudflare London, LLC",5493007DY18BGNLDWU14,"CLOUDFLARE, INC.",US,"101 Townsend Street, 94107 San Francisco, US",ACTIVE,GENERAL,ISSUED,address_name,0.6,cloudflare,"whois_address,score=100",US,,ORG-CLL6-RIPE,,1
 Coker University,549300MH11TYJMTMH166,Coker College,US,"300 East College Avenue, 29550 Hartsville, US",ACTIVE,GENERAL,LAPSED,address_name,0.6,coker college,"whois_address,score=56",US,,CU-398-ARIN,,1
 Collegio San Luigi,815600A32CD898614484,LUIGI LAVAZZA - SOCIETA' PER AZIONI ABBREVIABILE ANCHE NELLA SIGLA: LAVAZZA S.P.A.,IT,"VIA BOLOGNA, 32, 10152 TORINO, IT",ACTIVE,GENERAL,ISSUED,address_name,0.6,luigi lavazza societa per azioni abbreviabile anche nella sigla lavazza,"whois_address,score=43",IT,,ORG-AAGS1-RIPE,,1
@@ -15175,6 +15182,7 @@ Digital Commerce Bank,54930032SQVGM8QUYV23,DirectCash Bank,CA,"736 Meridian Road
 Digital Frankfurt GmbH,391200EKO73YDKZVVZ24,Digital Realty Germany GmbH,DE,"Hanauer Landstr. 298, 60314 Frankfurt am Main, DE",ACTIVE,GENERAL,ISSUED,address_name,0.6,digital realty germany,"whois_address,score=67",DE,,ORG-DFG3-RIPE,,1
 Digital Network Associates,549300238O0SJLE7QI51,"GOEHRING & ROZENCWAJG ASSOCIATES, LLC",US,"110 WALL STREET, 10005 NEW YORK, US",ACTIVE,GENERAL,ISSUED,address_name,0.6,goehring and rozencwajg associates,"whois_address,score=57",US,,DNA-5-ARIN,,1
 Digital Realty France SAS,894500LR3FVWYY93SH50,INTERXION FRANCE,FR,"129 boulevard Malesherbès, 75017 Paris, FR",ACTIVE,GENERAL,ISSUED,address_name,0.6,interxion france,"whois_address,score=55",FR,,ORG-IFS6-RIPE,,1
+Digital Realty Netherlands B.V.,549300551MVHKVGDBQ61,DIGITAL NETHERLANDS II B.V.,NL,"H.J.E. WENCKEBACHWEG 127, 1096 AM AMSTERDAM, NL",ACTIVE,GENERAL,LAPSED,address_name,0.6,digital netherlands,"whois_address,score=100",NL,,ORG-DRNB2-RIPE,,1
 Digital Telecommunication Services S.r.l.,98450038BC94A413FB86,"DIGITAL TELECOMMUNICATION SERVICES SOCIETA' A RESPONSABILITA' LIM ATA, CON SIGLA D.T.S. S.R.L.",IT,"PIAZZA MATTEOTTI 30, 53100 SIENA, IT",ACTIVE,GENERAL,LAPSED,address_name,0.6,digital telecommunication services societa a responsabilita lim ata con sigla d t s,"pdb_address,score=100",IT,7686,ORG-DTS5-RIPE,http://www.ivo.it,1
 DigitalFilm Tree LLC,254900LQ3AOYKBMAGV11,"Filmtree, LLC",US,"3475 Cahuenga, 90068 Los Angeles, US",ACTIVE,GENERAL,LAPSED,address_name,0.6,filmtree,"whois_address,score=67",US,26690,DFTL-6-ARIN,,1
 Dinit d.o.o.,485100DSE36TC6FB0A74,"DINIT razvoj, upravljanje in trženje informacijskih storitev d.o.o.",SI,"Industrijska cesta 023, 6310 IZOLA - ISOLA, SI",ACTIVE,GENERAL,ISSUED,address_name,0.6,dinit razvoj upravljanje in trzenje informacijskih storitev,"whois_address,score=100",SI,,ORG-DD269-RIPE,,1
@@ -15194,6 +15202,7 @@ ELRAD INTERNATIONAL d.o.o.,549300MB53FHFQQS4O16,ELRAD INTERNATIONAL razvoj in pr
 EMG The Netherlands,724500H08HS1JYTKH419,EMG N.V.,NL,"Frits Spitsstraat 3, 1217WC Hilversum, NL",ACTIVE,GENERAL,LAPSED,address_name,0.6,emg,"pdb_address,score=100",NL,5400,,https://www.emglive.com,1
 "EPIC Consolidated Operations, LLC",549300TTOB7LU4ZHIL80,"EPIC Y-GRADE SERVICES, LP",US,"18615 Tuscany Stone, 78258 San Antonio, US",ACTIVE,GENERAL,LAPSED,address_name,0.6,epic y grade services,"whois_address,score=49",US,,ECOL-6-ARIN,,1
 EPIC LTD,21380068IJJNTPSO3Y55,ΤΑΜΕΙΟ ΠΡΟΝΟΙΑΣ ΤΟΥ ΜΟΝΙΜΟΥ ΠΡΟΣΩΠΙΚΟΥ ΤΗΣ ΕΤΑΙΡΙΑΣ EPIC LTD,CY,"87 Keneti Avenue, 1077 Nicosia, CY",ACTIVE,GENERAL,ISSUED,address_name,0.6,ταμειο προνοιασ του μονιμου προσωπικου τησ εταιριασ epic,"whois_address,score=100",CY,,ORG-SL2-RIPE,,1
+EQM Holdings LLC,254900ZDKTPFYB54JO39,"Elton Multifamily Holdings, LLC",US,"1883 W. ROYAL HUNTE DR., 84720 CEDAR CITY, US",ACTIVE,GENERAL,ISSUED,address_name,0.6,elton multifamily holdings,"whois_address,score=80,issued_only",US,39246,EHL-83-ARIN,,1
 ETB - Colombia,529900FVYU52NSIV4N79,Fresenius Kabi Colombia SAS,CO,"AV CR 7 155 C 20 ED NORTH POINT TO E P 40, 110111 Bogotá, CO",ACTIVE,GENERAL,ISSUED,address_name,0.6,fresenius kabi colombia,"pdb_address,score=80",CO,14124,,https://www.etb.com,1
 ETC,254900MYX59SMOXRTS72,"ETC BROKERAGE SERVICES, LLC",US,"1 EQUITY WAY, 44145 WESTLAKE, US",ACTIVE,GENERAL,ISSUED,address_name,0.6,etc brokerage services,"whois_address,score=100",US,,ET-305-ARIN,,1
 ETSPUBLI RADIO-TELEVISION BELGE DE LA COMMUNAUTE FRANCAISE,875500DR8ZQK8KSF5022,Conseil International des Radios - Télévisions d'Expression Francaise,BE,"BOULEVARD AUGUSTE REYERS 52, 1044 Bruxelles, BE",ACTIVE,GENERAL,LAPSED,address_name,0.6,conseil international des radios televisions d expression francaise,"whois_address,score=64",BE,,ORG-ERBD1-RIPE,,1
@@ -15288,6 +15297,7 @@ Gallup Arteria Management Sp. z o.o. Sp. k.,2594000SB2E0H8OC1W21,ARTERIA SPÓŁK
 Gary and Mary West Wireless Health Institute,549300TCO8JDTI4J4B25,"GARY AND MARY WEST HEALTH ENDOWMENT, INC.",US,"10350 N. Torrey Pines Road, 92037 La Jolla, US",ACTIVE,GENERAL,LAPSED,address_name,0.6,gary and mary west health endowment,"whois_address,score=83",US,,GARYA-1-ARIN,,1
 Gebaeudeversicherung Bern (GVB),549300U9TWB3LNONJQ23,Gebäudeversicherung Bern (GVB),CH,"Papiermühlestrasse 130, 3063 Ittigen, CH",ACTIVE,GENERAL,ISSUED,address_name,0.6,gebaudeversicherung bern,"whois_address,score=98",CH,,ORG-GB187-RIPE,,1
 Gebrueder-Weiss GmbH,529900LOW4SAET952388,Gebrüder Weiss Gesellschaft m.b.H.,AT,"Bundesstraße 110, 6923 Lauterach, AT",ACTIVE,GENERAL,ISSUED,address_name,0.6,gebruder weiss gesellschaft m b h,"pdb_address,score=58",AT,40001,ORG-GG36-RIPE,https://www.gw-world.com,1
+Generali Investments d.o.o.,315700Z2GD229BQYV577,"Generali Vzhodna Evropa, delniški",SI,"Dunajska cesta 63, 1000 Ljubljana, SI",INACTIVE,FUND,RETIRED,address_name,0.6,generali vzhodna evropa delniski,"whois_address,score=100",SI,,ORG-GID1-RIPE,,1
 "Genesis Financial Solutions, Inc",549300IS05208KG25E14,"Genesis Consumer Funding, LLC",US,"15220 North West Greenbrier Parkway, 97006 Beaverton, US",ACTIVE,GENERAL,LAPSED,address_name,0.6,genesis consumer funding,"whois_address,score=51",US,,GFS-65-ARIN,,1
 Genesis Health System,5493003TW4F4MVEBVR22,Genesis Health System Pension Plan,US,"1227 East Rusholme Street, 52803 Davenport, US",ACTIVE,GENERAL,LAPSED,address_name,0.6,genesis health system pension plan,"whois_address,score=100",US,,GHS-46-ARIN,,1
 George Mason University,549300J1NHC8NNCGOW29,"George Mason University Foundation, Inc.",US,"4400 UNIVERSITY DR, 22030 Fairfax, US",ACTIVE,GENERAL,LAPSED,address_name,0.6,george mason university foundation,"whois_address,score=100",US,13540,GMU-ARIN,,1
@@ -15514,7 +15524,6 @@ Marcum LLP,549300M2Q1C3BVR52882,MARCUM NEW ENGLAND LLC,US,"10 MELVILLE PARK ROAD
 Maricopa County Government,254900LISQTYFRSUY951,Maricopa County,US,"301 West Jefferson St., 85003 Phoenix, US",ACTIVE,RESIDENT_GOVERNMENT_ENTITY,ISSUED,address_name,0.6,maricopa county,"whois_address,score=100",US,,MCG-14-ARIN,,1
 Markus Wipp,98450089BAA8B8548A09,Oliver Markus Wüstefeld,DE,"Altostraße 25f, 82319 Starnberg, DE",ACTIVE,SOLE_PROPRIETOR,ISSUED,address_name,0.6,oliver markus wustefeld,"pdb_address,score=71",DE,33391,ORG-MWI1-RIPE,https://wipp.bayern,1
 Markwins International,549300SBSO01DIZWCE94,"MARKWINS BEAUTY BRANDS, INC.",US,"22067 FERRERO PARKWAY, 91789 CITY OF INDUSTRY, US",ACTIVE,GENERAL,ISSUED,address_name,0.6,markwins beauty brands,"whois_address,score=59",US,,MARKWI-2-ARIN,,1
-Martin Brothers Distributing Co. Inc.,549300EBM6GTN5IALQ88,"MARTIN REALTY COMPANY, L.L.C.",US,"406 Viking Road, 50613 Cedar Falls, US",ACTIVE,GENERAL,ISSUED,address_name,0.6,martin realty,"whois_address,score=63",US,,MBD-13-ARIN,,1
 Martin Reinberger trading as FRITZ EGGER GmbH & Co. OG,5299007YSAL9B35MV912,Fritz Egger GmbH & Co. OG,AT,"Weiberndorf 20, 6380 St. Johann in Tirol, AT",ACTIVE,GENERAL,ISSUED,address_name,0.6,fritz egger gmbh and,"whois_address,score=100",AT,,ORG-MRTA4-RIPE,,1
 Maryland Live! Casino,549300V7J8TKP5KIS986,"PPE CASINO RESORTS MARYLAND, LLC",US,"7002 ARUNDEL MILLS CIRCLE, 21076 HANOVER, US",ACTIVE,GENERAL,ISSUED,address_name,0.6,ppe casino resorts maryland,"whois_address,score=86",US,,PCRML-ARIN,,1
 Maryland-National Capital Park and Planning Commission,549300KFDV4ZNRK6P823,Maryland-National Capital Park & Planning Commission Employees' Retirement System,US,"6611 Kenilworth Avenue, 20737 Riverdale, US",ACTIVE,GENERAL,ISSUED,address_name,0.6,maryland national capital park and planning commission employees retirement system,"whois_address,score=100",US,,MCPPC-ARIN,,1
@@ -15595,6 +15604,7 @@ OHB Information Technology Services GmbH,391200Y9EA2FRAPKRQ70,OHB SE,DE,"Manfred
 ON-X GROUPE SA,969500QI9BRZAPJVDE34,GROUPE AUDIT,FR,"15 RUE JEAN JAURES, 92800 PUTEAUX, FR",ACTIVE,GENERAL,ISSUED,address_name,0.6,groupe audit,"whois_address,score=71",FR,,ORG-OGS8-RIPE,,1
 ORION Versand GmbH & Co. KG,391200NEQBGKVHWFAH20,Orion Versand GmbH & Co Kommanditgesellschaft,DE,"Schäferweg 14, 24941 Flensburg, DE",ACTIVE,GENERAL,ISSUED,address_name,0.6,orion versand gmbh and co kommanditgesellschaft,"whois_address,score=100",DE,,ORG-OVGC1-RIPE,,1
 "OUTRIGGER ENTERPRISES, INC.",254900QPAHL4CTYZCJ54,OUTRIGGER EAST LLC,US,"2375 KUHIO AVE, 96815 HONOLULU, US",ACTIVE,GENERAL,ISSUED,address_name,0.6,outrigger east,"whois_address,score=78",US,,OUTRIG-1-ARIN,,1
+Ochrona Juwentus Sp. z o.o.,2594008BVSBR50XTSR37,"""JUWENTUS"" AGENCJA OCHRONY SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",PL,"Warszawa Poloneza 91, 02-826 Warszawa, PL",ACTIVE,GENERAL,ISSUED,address_name,0.6,juwentus agencja ochrony,"whois_address,score=75",PL,,ORG-OA152-RIPE,,1
 Oesia Networks SL,894500AKRT9TQ8KKMR17,OESIA NETWORKS SOCIEDAD LIMITADA,ES,"CALLE MARIE CURIE 19, 28521 RIVAS-VACIAMADRID, ES",ACTIVE,GENERAL,ISSUED,address_name,0.6,oesia networks sociedad,"whois_address,score=100",ES,,ORG-ISAS1-RIPE,,1
 Oesterreichische Lotterien GmbH,529900DPFCPFMXVRO747,Österreichische Lotterien Gesellschaft m.b.H.,AT,"Rennweg 44, 1038 Wien, AT",ACTIVE,GENERAL,ISSUED,address_name,0.6,osterreichische lotterien gesellschaft m b h,"whois_address,score=71",AT,,ORG-OLG1-RIPE,,1
 "Oesterreichisches Rotes Kreuz, Landesverband Tirol",529900W6M2VV76IP2119,"Österreichisches Rotes Kreuz, Landesverband Tirol",AT,"Steinbockallee 13, 6063 Rum, AT",ACTIVE,GENERAL,LAPSED,address_name,0.6,osterreichisches rotes kreuz landesverband tirol,"whois_address,score=99",AT,,ORG-ORKL3-RIPE,,1
@@ -15704,7 +15714,7 @@ Regione Autonoma Valle d'Aosta - Dipartimento Sistema Informativo,549300PMNXO84T
 Rely IT Norrtelje AB,549300TE24IQ7EWR5T82,Norrtälje North Finance AB,SE,"Kyrkogatan 11, 761 30 Norrtälje, SE",INACTIVE,GENERAL,RETIRED,address_name,0.6,norrtalje north finance,"whois_address,score=60",SE,,ORG-RINA4-RIPE,,1
 Renown Health,5493009PHCDEFLQQLT74,Renown Regional Medical Center,US,"1155 Mill Street, Z8, 89502 Reno, US",ACTIVE,GENERAL,LAPSED,address_name,0.6,renown regional medical center,"whois_address,score=63",US,,WHS-7-ARIN,,1
 Resona Glecom AB,549300TN2U8UL1Q3EU96,Resona Holding AB,SE,"BOX 4001, 182 04 Enebyberg, SE",ACTIVE,GENERAL,ISSUED,address_name,0.6,resona holding,"pdb_address,score=63",SE,30778,ORG-RGA20-RIPE,https://www.glecom.se/,1
-Revo Health,254900XG00YSDTCSB521,"Infinite Health Collaborative, P.A.",US,"3500 AMERICAN BLVD W, 55431 BLOOMINGTON, US",ACTIVE,GENERAL,ISSUED,address_name,0.6,infinite health collaborative,"whois_address,score=71",US,,RHL-160-ARIN,,1
+Revo Health,254900XG00YSDTCSB521,"INFINITE HEALTH COLLABORATIVE, P.A.",US,"3500 AMERICAN BLVD W, 55431 BLOOMINGTON, US",ACTIVE,GENERAL,ISSUED,address_name,0.6,infinite health collaborative,"whois_address,score=71",US,,RHL-160-ARIN,,1
 "Reworld Projects, LLC",VLQWS8OQ8LM4QMJ41H87,"REWORLD REC, LLC",US,"100 Park Ave, 07932 Florham Park, US",ACTIVE,GENERAL,ISSUED,address_name,0.6,reworld rec,"whois_address,score=81",US,,CP-ARIN,,1
 Rick van der Sterren trading as HostIn,724500CQTEV0Y4I9IL92,Van Onzen Personal Holding B.V.,NL,"Computerweg 22, 3542DR Utrecht, NL",ACTIVE,GENERAL,ISSUED,address_name,0.6,van onzen personal holding,"whois_address,score=44",NL,,ORG-RVDS1-RIPE,,1
 Ridgewood Power,549300NX8VSX5ELXF790,Ridgewood Energy Corporation,US,"14 Philips Parkway, 07645 Montvale, US",ACTIVE,GENERAL,ISSUED,address_name,0.6,ridgewood energy,"whois_address,score=77",US,,RIDGE-1-ARIN,,1
@@ -15733,13 +15743,12 @@ SIA Arena Riga,98450093FS4CD2OU5D96,SIA Artega,LV,"Grostonas iela 21 - 34, LV-10
 SIEVERS-SNC Beteiligungs GmbH,529900HNNUBQPI10WK10,SIEVERS-SNC Computer & Software GmbH & Co. KG.,DE,"Hans-Wunderlich-Straße 8, 49078 Osnabrück, DE",ACTIVE,GENERAL,ISSUED,address_name,0.6,sievers snc computer and software,"whois_address,score=63",DE,,ORG-UWTA1-RIPE,,1
 SITEL-VSAT sro,315700QBY0RRKSP4AL07,SITEL s.r.o.,SK,"Zemplínska 6, 040 01 Košice, SK",ACTIVE,GENERAL,ISSUED,address_name,0.6,sitel,"whois_address,score=100",SK,,ORG-SS301-RIPE,,1
 SMG Swiss Marketplace Group AG,506700302V28Y6O14985,TX Group AG,CH,"Werdstrasse 21, 8004 Zürich, CH",ACTIVE,GENERAL,ISSUED,address_name,0.6,tx group,"whois_address,score=77",CH,,ORG-SSA285-RIPE,,1
-SOCAR Energy Holdings AG,50670037AZE546637152,SOCAR Energy Switzerland GmbH,CH,"Nüschelerstrasse 24, 8001 Zürich, CH",ACTIVE,GENERAL,ISSUED,address_name,0.6,socar energy switzerland,"whois_address,score=73,issued_only",CH,,ORG-SEHA1-RIPE,,1
 SOMOS NETWORKS COLOMBIA S.A.S. BIC,549300DS5ELI36ZDTV63,MINEROS ALUVIAL S.A.S. BIC,CO,"Carrera 43 A 14 109 Piso 6, 050021 MEDELLÍN, CO",ACTIVE,GENERAL,ISSUED,address_name,0.6,mineros aluvial s a s bic,"pdb_address,score=63",CO,33907,,https://www.somosinternet.co/,1
 SPYR Network Ltd,549300Y5FP3D77DO8541,Hospitality Network Canada (2011) Inc.,CA,"2002 Victoria Avenue, S4P 0R7 Regina, CA",ACTIVE,GENERAL,LAPSED,address_name,0.6,hospitality network canada,"whois_address,score=74",CA,,SNL-95-ARIN,,1
 SPYR Network Ltd.,549300Y5FP3D77DO8541,Hospitality Network Canada (2011) Inc.,CA,"2002 Victoria Avenue, S4P 0R7 Regina, CA",ACTIVE,GENERAL,LAPSED,address_name,0.6,hospitality network canada,"pdb_address,score=74",CA,28916,,https://spyr.ca,1
 STARLAB MCHJ,894500IR5ZAAEGVJ4D53,STARLAB LLC,UZ,"Chilanzar E, 9., 100043 Tashkent, UZ",ACTIVE,GENERAL,LAPSED,address_name,0.6,starlab,"whois_address,score=100",UZ,,ORG-SM569-RIPE,,1
 STS Tire & Auto Centers,549300DEKUC15N9J1W30,Mavis Tire Express Services Corp.,US,"358 Saw Mill River Road, 10546 New Castle, US",ACTIVE,GENERAL,LAPSED,address_name,0.6,mavis tire express services,"whois_address,score=45,postcode",US,35699,STS-162-ARIN,,1
-"SUKUT CONSTRUCTION, INC",549300Z6UF2SS224O560,"Sukut Real Properties, LLC",US,"4010 West Chandler Avenue, 92704 Santa Ana, US",ACTIVE,GENERAL,LAPSED,address_name,0.6,sukut real properties,"whois_address,score=51",US,,SUKUT-ARIN,,1
+"SUKUT CONSTRUCTION, INC",549300Z6UF2SS224O560,"Sukut Real Properties, LLC",US,"4010 West Chandler Avenue, 92704 Santa Ana, US",ACTIVE,GENERAL,LAPSED,address_name,0.6,sukut real properties,"whois_address,score=51,postcode",US,,SUKUT-ARIN,,1
 SWPS UNIWERSYTET,259400PHXQIRE3MBJA29,UNIWERSYTET SWPS,PL,"WARSZAWA CHODAKOWSKA 19/31, 03-815 WARSZAWA, PL",ACTIVE,GENERAL,ISSUED,address_name,0.6,uniwersytet swps,"whois_address,score=100",PL,,ORG-SUH1-RIPE,,1
 SWU TeleNet GmbH,5299004CYKZUHAGJAB43,SWU Energie GmbH,DE,"Karlstr. 1-3, 89073 Ulm, DE",ACTIVE,GENERAL,ISSUED,address_name,0.6,swu energie,"pdb_address,score=64",DE,1269,ORG-STG2-RIPE,https://www.swu.de,1
 "SYNOT ICT Services, a.s.",315700ZRJGOJOREXKF26,"SYNOT W,a.s.",CZ,"Jaktáře 1475, 686 01 Uherské Hradiště, CZ",ACTIVE,GENERAL,ISSUED,address_name,0.6,synot w,"whois_address,score=83",CZ,,ORG-SA528-RIPE,,1
@@ -15847,7 +15856,7 @@ TUEV NORD Service GmbH & Co KG,529900RTN7E5NWOGRT72,TÜV NORD AG,DE,"Am TÜV 1, 
 TY INC,549300E9GYQ4D3EDZH70,"TY Mex Holdings, LLC",US,"280 Chestnut Avenue, 60559 Westmont, US",ACTIVE,GENERAL,LAPSED,address_name,0.6,ty mex holdings,"whois_address,score=100",US,,TYINC-ARIN,,1
 Talum d.d. Kidricevo,549300A1S48MPPTFDP07,TALUM Tovarna aluminija d.d. Kidričevo,SI,"Tovarniška cesta 010, 2325 Kidričevo, SI",ACTIVE,GENERAL,ISSUED,address_name,0.6,talum tovarna aluminija d d kidricevo,"whois_address,score=100",SI,,ORG-TD174-RIPE,,1
 Team Fishel,5493003JKDKD1UNQWL17,THE FISHEL COMPANY,US,"1366 DUBLIN ROAD, 43215 COLUMBUS, US",ACTIVE,GENERAL,ISSUED,address_name,0.6,fishel,"whois_address,score=100",US,,THEFIS-ARIN,,1
-Technische Universitaet Dresden,9845008E04QA37Y6AD73,Interessengemeinschaft Börse an der TU Dresden e.V.,DE,"Helmoltzstr. 10, 01069 Dresden, DE",ACTIVE,GENERAL,PENDING_TRANSFER,address_name,0.6,interessengemeinschaft borse an der tu dresden,"whois_address,score=49",DE,,ORG-TUD6-RIPE,,1
+Technische Universitaet Dresden,9845008E04QA37Y6AD73,Interessengemeinschaft Börse an der TU Dresden e.V.,DE,"Helmoltzstr. 10, 01069 Dresden, DE",ACTIVE,GENERAL,PENDING_ARCHIVAL,address_name,0.6,interessengemeinschaft borse an der tu dresden,"whois_address,score=49",DE,,ORG-TUD6-RIPE,,1
 Tecnotel Servizi Tecnologici srl,815600106629FCE38472,TECNOTEL SERVIZI TECNOLOGICI S.R.L. IN BREVITA' TECNOTEL ST S.R.L .,IT,"VIA SANDRO PENNA, 84 (SANT'ANDREA DELLE FRATTE), 06132 PERUGIA, IT",ACTIVE,GENERAL,ISSUED,address_name,0.6,tecnotel servizi tecnologici s r l in brevita tecnotel st,"whois_address,score=100",IT,15086,ORG-TSTS3-RIPE,,1
 "Telco 214, Inc.",549300589FSLIP39KN26,"Telco 214 US, Inc.",US,"2571 Kirby Circle North East, 32905 Palm Bay, US",ACTIVE,GENERAL,LAPSED,address_name,0.6,telco 214 us,"whois_address,score=100",US,,TELCO-17-ARIN,,1
 Telecomunicazioni Digitali Fastalp Srl,81560020CA6ACCE3BF90,TELECOMUNICAZIONI DIGITALI FASTALP S.R.L. SIGLABILE FASTALP SRL,IT,"VIA CARLO VIOLA, 70/L, 11026 PONT SAINT MARTIN, IT",ACTIVE,GENERAL,ISSUED,address_name,0.6,telecomunicazioni digitali fastalp s r l siglabile fastalp,"pdb_address,score=100",IT,17908,,https://www.fastalp.it,1
@@ -15876,6 +15885,7 @@ Three Ireland (Hutchison) Ltd,8945008NBLFKZZ6YYE24,The MSD Ireland CARE Retireme
 Tipsport.net a.s.,315700AKZHILBHBR7B74,TIPSPORT Holding a.s.,CZ,"Politických vězňů 156/21, 266 01 Beroun, CZ",ACTIVE,GENERAL,ISSUED,address_name,0.6,tipsport holding,"whois_address,score=80",CZ,,ORG-TA1734-RIPE,,1
 Tobacna Ljubljana d.o.o.,485100X5AM65P2B9CJ96,"SINDIKAT DELAVCEV TRGOVINE SLOVENIJE, SINDIKAT DRUŽB TOBAČNA LJUBLJANA",SI,"Cesta 24. junija 090, 1231 LJUBLJANA - ČRNUČE, SI",ACTIVE,GENERAL,ISSUED,address_name,0.6,sindikat delavcev trgovine slovenije sindikat druzb tobacna ljubljana,"whois_address,score=100",SI,,ORG-TLD1-RIPE,,1
 Toender Kommune,213800RYXRWFZ28PDO45,Tønder kommune,DK,"Wegners Plads 2, 6270 Tønder, DK",ACTIVE,GENERAL,ISSUED,address_name,0.6,tønder,"whois_address,score=77",DK,,ORG-TK83-RIPE,,1
+"Tokyo Electron U.S. Holdings, Inc.",254900LKFYR9MLWQUI43,"Palisades Holdings II, LLC",US,"401 S. 1st Street, 78704 Austin, US",ACTIVE,GENERAL,ISSUED,address_name,0.6,palisades holdings,"whois_address,score=62",US,,TEUH-ARIN,,1
 Toronto Hydro Electric System Limited,254900HUNKW9WEYT4J58,Toronto Hydro Corporation,CA,"14 Carlton St, M5B 1K5 Toronto, CA",ACTIVE,GENERAL,LAPSED,address_name,0.6,toronto hydro,"whois_address,score=100",CA,,THESL-5-ARIN,,1
 Touro Infirmary Hospital,549300ALC7WGT5WXDT03,TOURO INFIRMARY,US,"1401 Foucher Street, 70115 New Orleans, US",ACTIVE,GENERAL,LAPSED,address_name,0.6,touro infirmary,"whois_address,score=100",US,,TI-176-ARIN,,1
 Town of Concord MA,5493002DPBU272MF5N23,Concord Municipal Light Plant,US,"1175 Elm Street, 01742 Concord, US",ACTIVE,RESIDENT_GOVERNMENT_ENTITY,LAPSED,address_name,0.6,concord municipal light plant,"whois_address,score=56",US,,TCM-44-ARIN,,1
@@ -16242,7 +16252,7 @@ Retirement Systems of Alabama (RSA),5493008CEQ3LTS846X43,RETIREMENT SYSTEMS OF A
 SABRE ASIA PACIFIC PTE LTD,549300IJD0O8EGS77N62,SABRE ASIA PACIFIC PTE. LTD.,SG,"1 PAYA LEBAR LINK, #05-05, PAYA LEBAR QUARTER, 408533 SINGAPORE, SG",ACTIVE,GENERAL,ISSUED,legal_exact_nocountry,0.5,sabre asia pacific pte ltd,,,26085,,,0
 SCANA Corporation,V8HA8TAJG10VL0G7B254,SCANA CORPORATION,US,"220 Operation Way, 29033 Cayce, US",ACTIVE,GENERAL,ISSUED,legal_exact_nocountry,0.5,scana corporation,,,15705,,,0
 SCHAT,969500YYZPIH7Y6OQK55,SCHAT,FR,"4 RUE LAMANDE, 75017 PARIS, FR",ACTIVE,GENERAL,ISSUED,legal_exact_nocountry,0.5,schat,,,43475,,,0
-SGM,969500BKAPGN81UMDR81,SGM,FR,"5 RUE DU RENARD, 93460 GOURNAY-SUR-MARNE, FR",ACTIVE,GENERAL,LAPSED,legal_exact_nocountry,0.5,sgm,,,43058,,https://sgm.sh,0
+SGM,894500V1DCZNVJN1BS55,SGM,FR,"23 RUE FREDERIC MISTRAL, 26200 MONTELIMAR, FR",ACTIVE,GENERAL,ISSUED,legal_exact_nocountry,0.5,sgm,issued_only,,43058,,https://sgm.sh,0
 SHOPPERTRAK RCT CORPORATION,549300LMENZRMWDDNP94,ShopperTrak RCT Corporation,US,,ACTIVE,GENERAL,LAPSED,legal_exact_nocountry,0.5,shoppertrak rct corporation,,,18047,,,0
 SN-GLOBAL,724500LMV5Q8ZLJ6OS46,SN Global,NL,"Tweede van Swindenstraat 29A, 1093VG Amsterdam, NL",ACTIVE,SOLE_PROPRIETOR,ISSUED,legal_exact_nocountry,0.5,sn global,,,37637,,,0
 SNAP,969500FAPR5RCTFAJM56,SNAP,FR,"4 ALLEE MARYSE BASTIE, 92320 CHATILLON, FR",ACTIVE,GENERAL,ISSUED,legal_exact_nocountry,0.5,snap,,,7084,,,0

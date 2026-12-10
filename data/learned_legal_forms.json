@@ -561,7 +561,8 @@
   "inc"
  ],
  "A338": [
-  "imone"
+  "imone",
+  "ii"
  ],
  "A7G6": [
   "llc"
@@ -740,6 +741,10 @@
  "BSLM": [
   "partnership",
   "limited partnership"
+ ],
+ "BST2": [
+  "limited",
+  "ltd"
  ],
  "BSZ8": [
   "stiftung"
@@ -2157,8 +2162,8 @@
   "lllp"
  ],
  "WFYL": [
-  "limited",
   "llc",
+  "limited",
   "ltd"
  ],
  "WHGH": [
