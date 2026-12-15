@@ -42,6 +42,9 @@
  "1QMT": [
   "inc"
  ],
+ "1SL4": [
+  "sl"
+ ],
  "1WZP": [
   "partnership",
   "limited partnership",
@@ -194,8 +197,7 @@
  "4QRE": [
   "onkormanyzata",
   "kozseg onkormanyzata",
-  "varos onkormanyzata",
-  "onkormanyzat"
+  "varos onkormanyzata"
  ],
  "4RXL": [
   "nam",
@@ -397,7 +399,8 @@
  ],
  "7HY7": [
   "l p",
-  "lp"
+  "lp",
+  "associates l p"
  ],
  "7J3S": [
   "w v"
