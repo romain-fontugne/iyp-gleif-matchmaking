@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-15T00:30:38.903257+00:00",
-  "gleif_publish_date": "2026-12-14",
+  "generated": "2026-12-17T12:27:55.391141+00:00",
+  "gleif_publish_date": "2026-12-17",
   "iyp_uri": "neo4j://iyp-bolt.ihr.live:7687",
   "n_orgs": 97955,
-  "n_matched": 16299,
-  "n_ambiguous": 269,
-  "n_whois_enriched": 55525,
+  "n_matched": 16305,
+  "n_ambiguous": 267,
+  "n_whois_enriched": 55532,
   "fuzzy_threshold": 92
 }
