@@ -1,28 +1,28 @@
 # IYP ↔ GLEIF matching report
 
-- Generated: 2026-12-28 15:38 UTC
-- GLEIF golden copy publish date: 2026-12-28
+- Generated: 2026-12-31 13:58 UTC
+- GLEIF golden copy publish date: 2026-12-31
 - IYP organizations: 97955 (87220 manage at least one AS)
 - Organizations with a country in IYP: 90876
-- Organizations with registry (RDAP) data: 55551; matches that needed it: 1195 (see `hint` column)
+- Organizations with registry (RDAP) data: 55556; matches that needed it: 1196 (see `hint` column)
 
 ## Results
 
-- Matched: **16313** (16.7% of orgs)
+- Matched: **16317** (16.7% of orgs)
 - Ambiguous (needs manual review): 270
-- Unmatched: 81372
-- AS coverage: 25126 of 112618 AS→Organization links (22.3%) point to a matched organization
+- Unmatched: 81368
+- AS coverage: 25130 of 112618 AS→Organization links (22.3%) point to a matched organization
 
 ## Matches by method
 
 | method | confidence | count |
 |---|---|---|
-| legal_exact | 1.0 | 9131 |
-| legal_core | 0.9 | 3275 |
-| address_name | 0.6 | 1344 |
-| other_name_exact | 0.95 | 1128 |
+| legal_exact | 1.0 | 9132 |
+| legal_core | 0.9 | 3274 |
+| address_name | 0.6 | 1346 |
+| other_name_exact | 0.95 | 1129 |
 | fuzzy | 0.7 | 402 |
-| other_name_core | 0.85 | 331 |
+| other_name_core | 0.85 | 332 |
 | as_name_exact | 0.85 | 245 |
 | as_name_core | 0.75 | 232 |
 | legal_exact_nocountry | 0.5 | 225 |
@@ -32,7 +32,7 @@
 | country | count |
 |---|---|
 | US | 5909 |
-| DE | 1062 |
+| DE | 1063 |
 | IN | 921 |
 | GB | 631 |
 | PL | 628 |
@@ -64,22 +64,22 @@
 | MTS PJSC | 2534008FX8EXH1FMJA74 | Публичное акционерное общество "Мобильные ТелеСистемы" | other_name_exact |
 | Cogent Communications, LLC | 549300KFWFYF8Q1U0Y26 | COGENT COMMUNICATIONS GROUP, LLC | address_name |
 | Apogee Telecom Inc. | 5493004A58A6J83OF885 | APOGEE TELECOM, INC. | legal_exact |
-| Microsoft Corporation | INR2EJN1ERAN0W5ZP974 | MICROSOFT CORPORATION | legal_exact |
 | Vercara, LLC | 254900GFIR7U1E9IO007 | VERCARA, LLC | legal_exact |
+| Microsoft Corporation | INR2EJN1ERAN0W5ZP974 | MICROSOFT CORPORATION | legal_exact |
 | HP Inc. | WHKXQACZ14C5XRO8LW03 | HP INC. | legal_exact |
 | Orange S.A. | 969500MCOONR8990S771 | ORANGE | legal_core |
 | Credit Suisse Group | 549300506SI9CRFV9Z86 | CREDIT SUISSE GROUP AG | other_name_exact |
 | Comcast Cable Communications, LLC | 549300T2R1ZBGV1UVE31 | COMCAST CABLE COMMUNICATIONS, LLC | legal_exact |
 | Oracle Corporation | 1Z4GXXU7ZHVWFCD8TV52 | ORACLE CORPORATION | legal_exact |
-| VOCUS PTY LTD | 549300KWP0QLMVT5UD71 | VOCUS PTY LTD | legal_exact |
 | KGI Securities (Thailand) Public Company Limited | 529900UR8P8JDG3YZS51 | บริษัท หลักทรัพย์ เคจีไอ (ประเทศไทย) จำกัด (มหาชน) | other_name_exact |
+| VOCUS PTY LTD | 549300KWP0QLMVT5UD71 | VOCUS PTY LTD | legal_exact |
 | Equinix, Inc. | 549300EVUN2BTLJ3GT74 | EQUINIX, INC. | legal_exact |
 | Zayo Bandwidth | QKKPM5UA1HL7X4C5KD20 | Education Networks of America, Inc. | as_name_exact |
 | CS Loxinfo Public Company Limited | 549300HG5527UPZLTT69 | บริษัท ไทยออยล์ จำกัด (มหาชน) | as_name_exact |
 | GoDaddy.com, LLC | 54930014QNWWH8OAC930 | GODADDY.COM, LLC | legal_exact |
-| PJSC MegaFon | 213800HE6VDVJWT85874 | ПУБЛИЧНОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО "МЕГАФОН" | as_name_core |
-| TEGNA Inc. | 549300YC5EDBGX85AO10 | TEGNA INC. | legal_exact |
 | DE-CIX Management GmbH | 39120050QRC3PQ76LC82 | DE-CIX Management GmbH | legal_exact |
+| TEGNA Inc. | 549300YC5EDBGX85AO10 | TEGNA INC. | legal_exact |
+| PJSC MegaFon | 213800HE6VDVJWT85874 | ПУБЛИЧНОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО "МЕГАФОН" | as_name_core |
 | PJSC "Vimpelcom" | 253400C0ETXZ1NMZ3W36 | Публичное акционерное общество "Вымпел-Коммуникации" | other_name_exact |
 
 ## Matches from AS names (weakest evidence, review these)
